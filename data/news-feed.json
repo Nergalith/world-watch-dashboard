@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-11-28T03:57:43.703Z",
-  "checkedAt": "2026-11-28T03:57:43.703Z",
-  "lastLiveAt": "2026-11-28T03:57:43.703Z",
+  "generatedAt": "2026-11-28T13:10:14.749Z",
+  "checkedAt": "2026-11-28T13:10:14.749Z",
+  "lastLiveAt": "2026-11-28T13:10:14.749Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,100 +10,106 @@
   ],
   "items": [
     {
-      "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-      "link": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 03:00:00 +0000"
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 28 Nov 2026 13:02:39 GMT"
     },
     {
-      "title": "Bulgarians demand action by French after Marseille match violence",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
+      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 02:30:27 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 12:56:53 +0000"
     },
     {
-      "title": "Taiwan votes in local elections to choose mayors, other leaders",
-      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
+      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 02:05:27 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 12:36:19 +0000"
     },
     {
-      "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
+      "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 01:55:03 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 11:30:07 +0000"
     },
     {
-      "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-      "link": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss",
+      "title": "Israel unity government talks stall: What happens now?",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 01:00:00 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 11:29:21 +0000"
     },
     {
-      "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
+      "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+      "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 28 Nov 2026 00:00:00 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 11:27:34 +0000"
     },
     {
-      "title": "US disables ship attempting to breach Iran blockade",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
+      "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+      "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 23:55:16 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 10:36:41 +0000"
     },
     {
-      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-      "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 28 Nov 2026 10:34:58 GMT"
+    },
+    {
+      "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+      "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 23:09:04 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 10:32:42 +0000"
+    },
+    {
+      "title": "Gaza’s chess players survive a genocide and rebuild a community",
+      "link": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 09:41:45 +0000"
+    },
+    {
+      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
+      "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 09:35:15 +0000"
+    },
+    {
+      "title": "What can we learn from successful peace deals? | Episode 2",
+      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 08:30:00 +0000"
+    },
+    {
+      "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+      "link": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 07:22:17 +0000"
+    },
+    {
+      "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
+      "link": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 07:21:22 +0000"
+    },
+    {
+      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 28 Nov 2026 04:57:32 +0000"
+    },
+    {
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 28 Nov 2026 04:19:16 GMT"
     },
     {
       "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
       "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 27 Nov 2026 23:02:35 GMT"
-    },
-    {
-      "title": "US military says it disabled merchant ship trying to breach Iran blockade",
-      "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 22:22:02 +0000"
-    },
-    {
-      "title": "Why are families going hungry in northern Yemen even where food is on sale?",
-      "link": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 21:11:27 +0000"
-    },
-    {
-      "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-      "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 20:39:57 +0000"
-    },
-    {
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 27 Nov 2026 20:34:45 GMT"
-    },
-    {
-      "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 20:18:45 +0000"
-    },
-    {
-      "title": "UN Gaza rapporteur Francesca Albanese denied entry into Costa Rica",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 20:10:30 +0000"
-    },
-    {
-      "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-      "link": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 19:53:25 +0000"
     },
     {
       "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
@@ -118,18 +124,6 @@
       "publishedAt": "Fri, 27 Nov 2026 18:00:40 GMT"
     },
     {
-      "title": "Spanish rescuers treat migrants as hundreds arrive in Canary Islands",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 17:44:50 +0000"
-    },
-    {
-      "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
-      "link": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 27 Nov 2026 17:44:33 +0000"
-    },
-    {
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
       "source": "UN News",
@@ -140,12 +134,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 27 Nov 2026 06:09:31 GMT"
-    },
-    {
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 27 Nov 2026 06:04:51 GMT"
     },
     {
       "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
       "source": "UN News",
       "publishedAt": "Tue, 24 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168864",
+      "source": "UN News",
+      "publishedAt": "Tue, 24 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Gaza war has undone 77 years of human development, UN warns",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168862",
+      "source": "UN News",
+      "publishedAt": "Mon, 23 Nov 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-11-28T03:57:43.703Z"
+      "checkedAt": "2026-11-28T13:10:14.749Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 7,
-      "rawItems": 22,
+      "items": 8,
+      "rawItems": 24,
       "error": "",
-      "checkedAt": "2026-11-28T03:57:43.703Z"
+      "checkedAt": "2026-11-28T13:10:14.749Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-11-28T03:57:43.703Z"
+      "checkedAt": "2026-11-28T13:10:14.749Z"
     }
   ]
 }
