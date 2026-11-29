@@ -1,10 +1,10 @@
 {
   "mode": "live",
-  "generatedAt": "2026-11-29T02:12:00.302Z",
-  "checkedAt": "2026-11-29T02:12:00.302Z",
-  "lastLiveAt": "2026-11-29T02:12:00.302Z",
+  "generatedAt": "2026-11-29T10:34:33.300Z",
+  "checkedAt": "2026-11-29T10:34:33.300Z",
+  "lastLiveAt": "2026-11-29T10:34:33.300Z",
   "statusLabel": "Live public feeds",
-  "liveItemCount": 121,
+  "liveItemCount": 118,
   "events": [
     {
       "title": "Israel / Gaza: high-signal conflict watch",
@@ -15,12 +15,12 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Israel / Gaza is active on the public watch board with 23 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-      "seenDate": "Sat, 28 Nov 2026 22:01:23 +0000",
+      "summary": "Israel / Gaza is active on the public watch board with 24 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 09:39:27 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 4,
-      "reportCount": 23,
+      "reportCount": 24,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -30,20 +30,36 @@
       ],
       "reports": [
         {
-          "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+          "title": "Spanish journalist assaulted by Israeli settlers",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 22:01:23 +0000",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 09:39:27 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 18:48:52 +0000",
+          "title": "Israeli leadership rivals begin talks to break election deadlock",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sun, 29 Nov 2026 09:15:55 GMT",
           "category": "Conflict",
           "severity": "High"
+        },
+        {
+          "title": "Netanyahu proposes rotational govt as he fights for survival",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 03:07:13 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 20:57:51 GMT",
+          "category": "Infrastructure",
+          "severity": "Critical"
         },
         {
           "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -52,22 +68,6 @@
           "seenDate": "Sat, 28 Nov 2026 18:01:05 GMT",
           "category": "Conflict",
           "severity": "High"
-        },
-        {
-          "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 16:43:01 +0000",
-          "category": "Military Hotspots",
-          "severity": "High"
-        },
-        {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 10:34:58 GMT",
-          "category": "Uprisings/Protests",
-          "severity": "Critical"
         }
       ]
     },
@@ -80,12 +80,12 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Ukraine is active on the public watch board with 14 reports across 6 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-      "seenDate": "Sun, 29 Nov 2026 00:49:29 +0000",
+      "summary": "Ukraine is active on the public watch board with 12 reports across 6 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 08:30:03 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 6,
-      "reportCount": 14,
+      "reportCount": 12,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -97,19 +97,19 @@
       ],
       "reports": [
         {
-          "title": "Can the US regain influence in the Sahel?",
+          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-          "seenDate": "Sun, 29 Nov 2026 00:49:29 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 08:30:03 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 18:06:10 +0000",
-          "category": "Uprisings/Protests",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 03:03:48 +0000",
+          "category": "Conflict",
           "severity": "Critical"
         },
         {
@@ -121,20 +121,20 @@
           "severity": "Critical"
         },
         {
-          "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Fri, 27 Nov 2026 18:00:40 GMT",
+          "title": "Today's top news: Ukraine, Yemen, Sudan, Occupied Palestinian Territory, Democratic Republic of the Congo",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/todays-top-news-ukraine-yemen-sudan-occupied-palestinian-territory-democratic-republic-congo",
+          "seenDate": "Tue, 24 Nov 2026 17:05:17 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 26 Nov 2026 22:06:20 GMT",
+          "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168871",
+          "seenDate": "Tue, 24 Nov 2026 12:00:00 +0000",
           "category": "Conflict",
-          "severity": "High"
+          "severity": "Critical"
         }
       ]
     },
@@ -145,11 +145,11 @@
         43.33,
         12.58
       ],
-      "category": "Military Hotspots",
+      "category": "Uprisings/Protests",
       "severity": "Critical",
-      "summary": "Red Sea / Yemen is active on the public watch board with 10 reports across 4 sources. Category is currently assessed as Military Hotspots.",
-      "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "seenDate": "Sun, 29 Nov 2026 00:00:47 +0000",
+      "summary": "Red Sea / Yemen is active on the public watch board with 10 reports across 4 sources. Category is currently assessed as Uprisings/Protests.",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 09:05:49 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 4,
       "reportCount": 10,
@@ -162,11 +162,11 @@
       ],
       "reports": [
         {
-          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+          "title": "Saudi-led coalition strikes Houthi targets in Yemen",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-          "seenDate": "Sun, 29 Nov 2026 00:00:47 +0000",
-          "category": "Military Hotspots",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 09:05:49 +0000",
+          "category": "Uprisings/Protests",
           "severity": "Critical"
         },
         {
@@ -267,6 +267,72 @@
       ]
     },
     {
+      "title": "Sahel: high-signal conflict watch",
+      "location": "Sahel",
+      "coords": [
+        2.5,
+        15.6
+      ],
+      "category": "Conflict",
+      "severity": "Critical",
+      "summary": "Sahel is active on the public watch board with 9 reports across 5 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 07:13:32 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 5,
+      "reportCount": 9,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "BBC Africa",
+        "International Crisis Group",
+        "UN News - Global perspective Human stories",
+        "UN OCHA (Humanitarian)"
+      ],
+      "reports": [
+        {
+          "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 07:13:32 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
+          "title": "Has global jihadism failed, or is it simply changing shape?",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 21:38:05 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Nigeria's acting legend who was loved across Africa and beyond",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 01:20:35 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "“My children slept thirsty…”: Bringing clean water closer to people in north-east Nigeria",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/my-children-slept-thirsty-bringing-clean-water-closer-people-north-east-nigeria",
+          "seenDate": "Mon, 23 Nov 2026 14:22:09 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Nigerian youth have shown their power in the past - why aren't they shaping this election?",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sun, 22 Nov 2026 00:10:37 GMT",
+          "category": "Infrastructure",
+          "severity": "High"
+        }
+      ]
+    },
+    {
       "title": "Taiwan Strait: high-signal conflict watch",
       "location": "Taiwan Strait",
       "coords": [
@@ -276,9 +342,9 @@
       "category": "Infrastructure",
       "severity": "Critical",
       "summary": "Taiwan Strait is active on the public watch board with 8 reports across 5 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "seenDate": "Sun, 29 Nov 2026 00:25:48 +0000",
-      "sourceName": "Al Jazeera",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Sun, 29 Nov 2026 08:04:28 GMT",
+      "sourceName": "BBC World News",
       "sourceCount": 5,
       "reportCount": 8,
       "confidence": "High Signal",
@@ -291,26 +357,26 @@
       ],
       "reports": [
         {
-          "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-          "seenDate": "Sun, 29 Nov 2026 00:25:48 +0000",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Mo Salah’s red bus blunder leaves players amused",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 15:47:31 +0000",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
           "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 01:31:28 GMT",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sun, 29 Nov 2026 08:04:28 GMT",
+          "category": "Infrastructure",
+          "severity": "High"
+        },
+        {
+          "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 04:14:06 +0000",
+          "category": "Infrastructure",
+          "severity": "High"
+        },
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sun, 29 Nov 2026 02:17:31 GMT",
           "category": "Infrastructure",
           "severity": "High"
         },
@@ -342,8 +408,8 @@
       "category": "Conflict",
       "severity": "Critical",
       "summary": "Pakistan / Afghanistan is active on the public watch board with 6 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-      "seenDate": "Sat, 28 Nov 2026 20:41:24 +0000",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 09:40:14 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 4,
       "reportCount": 6,
@@ -356,18 +422,18 @@
       ],
       "reports": [
         {
-          "title": "Afghan school rocked by deadly blast",
+          "title": "Pakistan’s donkey trade to China puts rural livelihoods at risk",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 20:41:24 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/11/29/pakistans-donkey-trade-to-china-puts-rural-livelihoods-at-risk?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 09:40:14 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+          "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 17:07:44 +0000",
+          "sourceUrl": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 07:58:03 +0000",
           "category": "Conflict",
           "severity": "High"
         },
@@ -392,72 +458,6 @@
           "sourceName": "UN News - Global perspective Human stories",
           "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168852",
           "seenDate": "Sun, 22 Nov 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "Myanmar: high-signal conflict watch",
-      "location": "Myanmar",
-      "coords": [
-        96.1,
-        21.9
-      ],
-      "category": "Infrastructure",
-      "severity": "Critical",
-      "summary": "Myanmar is active on the public watch board with 6 reports across 5 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-      "seenDate": "Sat, 28 Nov 2026 17:29:28 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 5,
-      "reportCount": 6,
-      "confidence": "High Signal",
-      "sources": [
-        "Al Jazeera",
-        "BBC Africa",
-        "BBC World News",
-        "International Crisis Group",
-        "UN News - Global perspective Human stories"
-      ],
-      "reports": [
-        {
-          "title": "Dozens reported killed in series of Myanmar air attacks",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 17:29:28 +0000",
-          "category": "Infrastructure",
-          "severity": "Critical"
-        },
-        {
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 16:53:20 GMT",
-          "category": "Uprisings/Protests",
-          "severity": "Critical"
-        },
-        {
-          "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 15:59:08 +0000",
-          "category": "Uprisings/Protests",
-          "severity": "Critical"
-        },
-        {
-          "title": "World Court Finds Myanmar Committed Genocide against the Rohingya",
-          "sourceName": "International Crisis Group",
-          "sourceUrl": "https://www.crisisgroup.org/qna/asia-pacific/myanmar/world-court-finds-myanmar-committed-genocide-against-rohingya",
-          "seenDate": "Thu, 19 Nov 2026 23:39:20 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "At his final ASEAN Summit, Guterres upholds cooperation and action on Myanmar",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168809",
-          "seenDate": "Mon, 16 Nov 2026 12:00:00 +0000",
           "category": "Conflict",
           "severity": "High"
         }
@@ -535,23 +535,23 @@
       "category": "Conflict",
       "severity": "Critical",
       "summary": "Haiti is active on the public watch board with 4 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Thu, 26 Nov 2026 05:00:27 GMT",
-      "sourceName": "BBC World News",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+      "seenDate": "Sun, 29 Nov 2026 08:45:43 +0000",
+      "sourceName": "Al Jazeera",
       "sourceCount": 3,
       "reportCount": 4,
       "confidence": "High Signal",
       "sources": [
-        "BBC World News",
+        "Al Jazeera",
         "International Crisis Group",
         "UN News - Global perspective Human stories"
       ],
       "reports": [
         {
-          "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 26 Nov 2026 05:00:27 GMT",
+          "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss",
+          "seenDate": "Sun, 29 Nov 2026 08:45:43 +0000",
           "category": "Conflict",
           "severity": "High"
         },
@@ -576,6 +576,63 @@
           "sourceName": "International Crisis Group",
           "sourceUrl": "https://www.crisisgroup.org/rpt/latin-america-caribbean/haiti/113-force-pieces-security-complex-fighting-haitis-gangs",
           "seenDate": "Tue, 17 Nov 2026 10:55:51 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        }
+      ]
+    },
+    {
+      "title": "Myanmar: high-signal conflict watch",
+      "location": "Myanmar",
+      "coords": [
+        96.1,
+        21.9
+      ],
+      "category": "Uprisings/Protests",
+      "severity": "Critical",
+      "summary": "Myanmar is active on the public watch board with 4 reports across 4 sources. Category is currently assessed as Uprisings/Protests.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Sat, 28 Nov 2026 16:53:20 GMT",
+      "sourceName": "BBC World News",
+      "sourceCount": 4,
+      "reportCount": 4,
+      "confidence": "High Signal",
+      "sources": [
+        "BBC Africa",
+        "BBC World News",
+        "International Crisis Group",
+        "UN News - Global perspective Human stories"
+      ],
+      "reports": [
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 16:53:20 GMT",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
+        },
+        {
+          "title": "World Court Finds Myanmar Committed Genocide against the Rohingya",
+          "sourceName": "International Crisis Group",
+          "sourceUrl": "https://www.crisisgroup.org/qna/asia-pacific/myanmar/world-court-finds-myanmar-committed-genocide-against-rohingya",
+          "seenDate": "Thu, 19 Nov 2026 23:39:20 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "At his final ASEAN Summit, Guterres upholds cooperation and action on Myanmar",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168809",
+          "seenDate": "Mon, 16 Nov 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Watch: Who is Nobel Peace Prize winner Navi Pillay?",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/videos/cq8ezdww6w0do?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Fri, 09 Oct 2026 15:26:33 GMT",
           "category": "Conflict",
           "severity": "High"
         }
@@ -624,36 +681,6 @@
           "sourceName": "UN News - Global perspective Human stories",
           "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168814",
           "seenDate": "Mon, 16 Nov 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        }
-      ]
-    },
-    {
-      "title": "Iraq: critical conflict watch",
-      "location": "Iraq",
-      "coords": [
-        43.7,
-        33.2
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Iraq is active on the public watch board with 1 report across 1 source. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-      "seenDate": "Sat, 28 Nov 2026 23:57:47 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 1,
-      "reportCount": 1,
-      "confidence": "Single Source",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "reports": [
-        {
-          "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-          "seenDate": "Sat, 28 Nov 2026 23:57:47 +0000",
           "category": "Conflict",
           "severity": "Critical"
         }
@@ -718,71 +745,6 @@
           "sourceName": "BBC Africa",
           "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmvg2v0rlzeko?at_medium=RSS&at_campaign=rss",
           "seenDate": "Mon, 23 Nov 2026 15:12:52 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "Sahel: high-signal conflict watch",
-      "location": "Sahel",
-      "coords": [
-        2.5,
-        15.6
-      ],
-      "category": "Conflict",
-      "severity": "High",
-      "summary": "Sahel is active on the public watch board with 8 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Sat, 28 Nov 2026 21:38:05 GMT",
-      "sourceName": "BBC Africa",
-      "sourceCount": 4,
-      "reportCount": 8,
-      "confidence": "High Signal",
-      "sources": [
-        "BBC Africa",
-        "International Crisis Group",
-        "UN News - Global perspective Human stories",
-        "UN OCHA (Humanitarian)"
-      ],
-      "reports": [
-        {
-          "title": "Has global jihadism failed, or is it simply changing shape?",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 21:38:05 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Nigeria's acting legend who was loved across Africa and beyond",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 01:20:35 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "“My children slept thirsty…”: Bringing clean water closer to people in north-east Nigeria",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/my-children-slept-thirsty-bringing-clean-water-closer-people-north-east-nigeria",
-          "seenDate": "Mon, 23 Nov 2026 14:22:09 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Nigerian youth have shown their power in the past - why aren't they shaping this election?",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sun, 22 Nov 2026 00:10:37 GMT",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "High Stakes in Iraq’s Push to Reclaim Jurf al-Sakhar",
-          "sourceName": "International Crisis Group",
-          "sourceUrl": "https://www.crisisgroup.org/qna/middle-east-north-africa/iraq/high-stakes-iraqs-push-reclaim-jurf-al-sakhar",
-          "seenDate": "Fri, 20 Nov 2026 19:40:21 +0000",
           "category": "Conflict",
           "severity": "High"
         }
@@ -901,7 +863,7 @@
       "items": 0,
       "rawItems": null,
       "error": "No API key configured (optional)",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "GDELT",
@@ -909,8 +871,8 @@
       "status": "failed",
       "items": 0,
       "rawItems": null,
-      "error": "HTTP 429",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "error": "Unexpected token 'A', \"A maximum \"... is not valid JSON",
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "UN News Peace and Security",
@@ -919,7 +881,7 @@
       "items": 22,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "UN News Africa",
@@ -928,7 +890,7 @@
       "items": 21,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "International Crisis Group",
@@ -937,7 +899,7 @@
       "items": 9,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "BBC Africa",
@@ -946,7 +908,7 @@
       "items": 15,
       "rawItems": 33,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "BBC Middle East",
@@ -955,16 +917,16 @@
       "items": 22,
       "rawItems": 27,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "Al Jazeera",
       "kind": "conflict",
       "status": "up",
-      "items": 13,
+      "items": 10,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "UN OCHA (Humanitarian)",
@@ -973,16 +935,16 @@
       "items": 8,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     },
     {
       "name": "BBC World News",
       "kind": "conflict",
       "status": "up",
       "items": 11,
-      "rawItems": 26,
+      "rawItems": 21,
       "error": "",
-      "checkedAt": "2026-11-29T02:12:00.302Z"
+      "checkedAt": "2026-11-29T10:34:33.300Z"
     }
   ]
 }
