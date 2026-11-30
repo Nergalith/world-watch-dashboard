@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-11-30T01:58:34.009Z",
-  "checkedAt": "2026-11-30T01:58:34.009Z",
-  "lastLiveAt": "2026-11-30T01:58:34.009Z",
+  "generatedAt": "2026-11-30T11:46:32.539Z",
+  "checkedAt": "2026-11-30T11:46:32.539Z",
+  "lastLiveAt": "2026-11-30T11:46:32.539Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,112 +10,124 @@
   ],
   "items": [
     {
-      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+      "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+      "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 30 Nov 2026 01:39:59 +0000"
+      "publishedAt": "Mon, 30 Nov 2026 11:07:01 +0000"
     },
     {
-      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 30 Nov 2026 00:47:55 +0000"
+      "publishedAt": "Mon, 30 Nov 2026 10:53:11 +0000"
     },
     {
-      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 30 Nov 2026 00:14:34 +0000"
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 30 Nov 2026 10:37:42 GMT"
     },
     {
-      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
-      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
+      "link": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 30 Nov 2026 00:02:34 +0000"
+      "publishedAt": "Mon, 30 Nov 2026 10:15:12 +0000"
     },
     {
-      "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0000"
+      "publishedAt": "Mon, 30 Nov 2026 09:54:06 +0000"
     },
     {
-      "title": "Pedro Sanchez concedes defeat in Spanish election",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 23:57:36 +0000"
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 30 Nov 2026 09:53:36 GMT"
     },
     {
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 30 Nov 2026 09:52:09 GMT"
+    },
+    {
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 09:43:01 +0000"
+    },
+    {
+      "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+      "link": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 09:20:14 +0000"
+    },
+    {
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 30 Nov 2026 09:12:54 GMT"
+    },
+    {
+      "title": "Trump hails Sanchez’s defeat as world reacts to Spain’s shift to the right",
+      "link": "https://www.aljazeera.com/news/2026/11/30/trump-hails-sanchezs-defeat-as-world-reacts-to-spains-shift-to-the-right?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 09:05:50 +0000"
+    },
+    {
+      "title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+      "link": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 07:51:28 +0000"
+    },
+    {
+      "title": "Bangladesh must not let political violence take over",
+      "link": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 06:21:23 +0000"
+    },
+    {
+      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 05:47:11 +0000"
+    },
+    {
+      "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 05:41:56 +0000"
+    },
+    {
+      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+      "link": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 04:47:46 +0000"
+    },
+    {
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 03:57:40 +0000"
+    },
+    {
+      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 03:56:57 +0000"
+    },
+    {
+      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
       "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 29 Nov 2026 23:19:35 GMT"
-    },
-    {
-      "title": "Spain’s conservative People’s Party celebrates election victory",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 23:19:13 +0000"
-    },
-    {
-      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 22:59:53 +0000"
     },
     {
       "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 29 Nov 2026 21:25:49 GMT"
-    },
-    {
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 21:14:23 +0000"
-    },
-    {
-      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 20:17:47 +0000"
-    },
-    {
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 19:34:45 +0000"
-    },
-    {
-      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
-      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 19:34:45 +0000"
-    },
-    {
-      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 19:32:45 +0000"
-    },
-    {
-      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 19:30:23 +0000"
-    },
-    {
-      "title": "Saudi-led coalition urges Houthis to return to negotiations",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 19:14:13 +0000"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 29 Nov 2026 14:09:46 GMT"
     },
     {
       "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
@@ -130,46 +142,10 @@
       "publishedAt": "Sun, 29 Nov 2026 08:41:47 GMT"
     },
     {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 29 Nov 2026 02:17:31 GMT"
-    },
-    {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 29 Nov 2026 02:00:28 GMT"
-    },
-    {
       "title": "Watch: Flight aborts landing at LAX due to earthquake",
       "link": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 29 Nov 2026 00:15:37 GMT"
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 28 Nov 2026 23:14:55 GMT"
-    },
-    {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 28 Nov 2026 20:57:51 GMT"
-    },
-    {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 28 Nov 2026 18:01:05 GMT"
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 28 Nov 2026 16:53:20 GMT"
     },
     {
       "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
@@ -178,16 +154,40 @@
       "publishedAt": "Sat, 28 Nov 2026 12:00:00 +0000"
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 28 Nov 2026 10:34:58 GMT"
-    },
-    {
       "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168893",
       "source": "UN News",
       "publishedAt": "Fri, 27 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
+      "source": "UN News",
+      "publishedAt": "Fri, 27 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
+      "source": "UN News",
+      "publishedAt": "Thu, 26 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168879",
+      "source": "UN News",
+      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
+      "source": "UN News",
+      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168872",
+      "source": "UN News",
+      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-11-30T01:58:34.009Z"
+      "checkedAt": "2026-11-30T11:46:32.539Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 12,
-      "rawItems": 28,
+      "items": 8,
+      "rawItems": 24,
       "error": "",
-      "checkedAt": "2026-11-30T01:58:34.009Z"
+      "checkedAt": "2026-11-30T11:46:32.539Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-11-30T01:58:34.009Z"
+      "checkedAt": "2026-11-30T11:46:32.539Z"
     }
   ]
 }
