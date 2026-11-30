@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-11-29T19:22:10.463Z",
-  "checkedAt": "2026-11-29T19:22:10.463Z",
-  "lastLiveAt": "2026-11-29T19:22:10.463Z",
+  "generatedAt": "2026-11-30T01:58:34.009Z",
+  "checkedAt": "2026-11-30T01:58:34.009Z",
+  "lastLiveAt": "2026-11-30T01:58:34.009Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,46 +10,106 @@
   ],
   "items": [
     {
+      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 01:39:59 +0000"
+    },
+    {
+      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 00:47:55 +0000"
+    },
+    {
+      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 00:14:34 +0000"
+    },
+    {
+      "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 00:02:34 +0000"
+    },
+    {
+      "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Pedro Sanchez concedes defeat in Spanish election",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 23:57:36 +0000"
+    },
+    {
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 29 Nov 2026 23:19:35 GMT"
+    },
+    {
+      "title": "Spain’s conservative People’s Party celebrates election victory",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 23:19:13 +0000"
+    },
+    {
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 22:59:53 +0000"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 29 Nov 2026 21:25:49 GMT"
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 21:14:23 +0000"
+    },
+    {
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 20:17:47 +0000"
+    },
+    {
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 19:34:45 +0000"
+    },
+    {
+      "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "link": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 19:34:45 +0000"
+    },
+    {
+      "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 19:32:45 +0000"
+    },
+    {
+      "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 29 Nov 2026 19:30:23 +0000"
+    },
+    {
       "title": "Saudi-led coalition urges Houthis to return to negotiations",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sun, 29 Nov 2026 19:14:13 +0000"
-    },
-    {
-      "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 18:27:24 +0000"
-    },
-    {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 17:32:53 +0000"
-    },
-    {
-      "title": "What voters in Madrid say they want from Spain’s election",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 16:51:23 +0000"
-    },
-    {
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 16:04:53 +0000"
-    },
-    {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 15:30:13 +0000"
-    },
-    {
-      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-      "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 15:13:09 +0000"
     },
     {
       "title": "Switzerland votes to ease strict arms export rules",
@@ -58,22 +118,10 @@
       "publishedAt": "Sun, 29 Nov 2026 14:09:46 GMT"
     },
     {
-      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-      "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 13:45:06 +0000"
-    },
-    {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 13:40:35 +0000"
-    },
-    {
-      "title": "Sudan’s disappeared: Displacement and detentions tear families apart",
-      "link": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 29 Nov 2026 13:14:03 +0000"
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "source": "UN News",
+      "publishedAt": "Sun, 29 Nov 2026 12:00:00 +0000"
     },
     {
       "title": "Why Spain's election is so important",
@@ -140,54 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168893",
       "source": "UN News",
       "publishedAt": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-      "source": "UN News",
-      "publishedAt": "Fri, 27 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-      "source": "UN News",
-      "publishedAt": "Thu, 26 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-      "source": "UN News",
-      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-      "source": "UN News",
-      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-      "source": "UN News",
-      "publishedAt": "Wed, 25 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-      "source": "UN News",
-      "publishedAt": "Tue, 24 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "source": "UN News",
-      "publishedAt": "Tue, 24 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-      "source": "UN News",
-      "publishedAt": "Tue, 24 Nov 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 10,
+      "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-11-29T19:22:10.463Z"
+      "checkedAt": "2026-11-30T01:58:34.009Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
-      "rawItems": 25,
+      "items": 12,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-11-29T19:22:10.463Z"
+      "checkedAt": "2026-11-30T01:58:34.009Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-11-29T19:22:10.463Z"
+      "checkedAt": "2026-11-30T01:58:34.009Z"
     }
   ]
 }
