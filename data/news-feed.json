@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-04T19:45:16.584Z",
-  "checkedAt": "2026-12-04T19:45:16.584Z",
-  "lastLiveAt": "2026-12-04T19:45:16.584Z",
+  "generatedAt": "2026-12-05T02:29:21.425Z",
+  "checkedAt": "2026-12-05T02:29:21.425Z",
+  "lastLiveAt": "2026-12-05T02:29:21.425Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,70 @@
   ],
   "items": [
     {
+      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 01:21:19 +0000"
+    },
+    {
+      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 23:47:16 +0000"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 04 Dec 2026 19:07:37 GMT"
+      "publishedAt": "Fri, 04 Dec 2026 22:26:29 GMT"
     },
     {
-      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 18:47:22 +0000"
+      "publishedAt": "Fri, 04 Dec 2026 21:35:44 +0000"
+    },
+    {
+      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 21:30:18 +0000"
+    },
+    {
+      "title": "Colombia arrests three linked to bombing attacks on media outlets",
+      "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 21:12:19 +0000"
+    },
+    {
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 21:04:24 +0000"
+    },
+    {
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 20:33:25 +0000"
+    },
+    {
+      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 20:21:51 +0000"
+    },
+    {
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 04 Dec 2026 20:05:19 +0000"
     },
     {
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -28,82 +82,16 @@
       "publishedAt": "Fri, 04 Dec 2026 18:34:47 GMT"
     },
     {
-      "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-      "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 18:31:20 +0000"
-    },
-    {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 04 Dec 2026 18:19:52 GMT"
     },
     {
-      "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 18:12:02 +0000"
-    },
-    {
-      "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-      "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 18:00:30 +0000"
-    },
-    {
-      "title": "Israeli army kills six people near southern Syria buffer zone",
-      "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 17:37:57 +0000"
-    },
-    {
-      "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 17:14:47 +0000"
-    },
-    {
-      "title": "NSA releases unprecedented alert about cyber security",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 16:44:09 +0000"
-    },
-    {
-      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 16:16:53 +0000"
-    },
-    {
-      "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling",
-      "link": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 15:11:15 +0000"
-    },
-    {
       "title": "What we know about deadly accident at Russian nuclear centre",
       "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 04 Dec 2026 14:19:25 GMT"
-    },
-    {
-      "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 14:06:02 +0000"
-    },
-    {
-      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 13:40:23 +0000"
-    },
-    {
-      "title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 13:32:28 +0000"
     },
     {
       "title": "Young Africans increasingly keen to study and work in China, report shows",
@@ -148,12 +136,6 @@
       "publishedAt": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 14:55:41 GMT"
-    },
-    {
       "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
       "source": "UN News",
@@ -172,12 +154,6 @@
       "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "link": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 07:15:29 GMT"
-    },
-    {
       "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
       "source": "UN News",
@@ -188,6 +164,30 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
       "source": "UN News",
       "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+      "source": "UN News",
+      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+      "source": "UN News",
+      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+      "source": "UN News",
+      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+      "source": "UN News",
+      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 12,
+      "items": 10,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-04T19:45:16.584Z"
+      "checkedAt": "2026-12-05T02:29:21.425Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 13,
-      "rawItems": 36,
+      "items": 11,
+      "rawItems": 37,
       "error": "",
-      "checkedAt": "2026-12-04T19:45:16.584Z"
+      "checkedAt": "2026-12-05T02:29:21.425Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-04T19:45:16.584Z"
+      "checkedAt": "2026-12-05T02:29:21.425Z"
     }
   ]
 }
