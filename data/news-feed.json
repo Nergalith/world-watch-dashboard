@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-05T02:29:21.425Z",
-  "checkedAt": "2026-12-05T02:29:21.425Z",
-  "lastLiveAt": "2026-12-05T02:29:21.425Z",
+  "generatedAt": "2026-12-05T12:09:20.990Z",
+  "checkedAt": "2026-12-05T12:09:20.990Z",
+  "lastLiveAt": "2026-12-05T12:09:20.990Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,70 +10,82 @@
   ],
   "items": [
     {
-      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 01:21:19 +0000"
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 11:46:11 GMT"
     },
     {
-      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
+      "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 11:08:45 +0000"
     },
     {
-      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+      "title": "Gaza families face winter storms in fragile, flooded tents",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 23:47:16 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 10:54:13 +0000"
+    },
+    {
+      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 10:42:21 +0000"
+    },
+    {
+      "title": "Stopping war in Trump’s age of hard power | Episode 3",
+      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 10:39:19 +0000"
+    },
+    {
+      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+      "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 09:27:29 +0000"
+    },
+    {
+      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+      "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 08:57:59 +0000"
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 08:54:40 GMT"
+    },
+    {
+      "title": "Why Europe is struggling to contain the rise of the far right",
+      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 06:08:25 +0000"
+    },
+    {
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 06:05:38 GMT"
+    },
+    {
+      "title": "At least four people killed in Russian missile attacks on Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 05:28:55 +0000"
+    },
+    {
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 04:42:38 +0000"
     },
     {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 04 Dec 2026 22:26:29 GMT"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 21:35:44 +0000"
-    },
-    {
-      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 21:30:18 +0000"
-    },
-    {
-      "title": "Colombia arrests three linked to bombing attacks on media outlets",
-      "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 21:12:19 +0000"
-    },
-    {
-      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 21:04:24 +0000"
-    },
-    {
-      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 20:33:25 +0000"
-    },
-    {
-      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 20:21:51 +0000"
-    },
-    {
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 04 Dec 2026 20:05:19 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -92,42 +104,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 04 Dec 2026 14:19:25 GMT"
-    },
-    {
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 04 Dec 2026 09:59:28 GMT"
-    },
-    {
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 22:57:43 GMT"
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 22:21:29 GMT"
-    },
-    {
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 19:10:57 GMT"
-    },
-    {
-      "title": "China seeks to regulate relationships between humans and robots",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 18:53:03 GMT"
-    },
-    {
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 18:48:17 GMT"
     },
     {
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
@@ -188,6 +164,30 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
       "source": "UN News",
       "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+      "source": "UN News",
+      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+      "source": "UN News",
+      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "source": "UN News",
+      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "source": "UN News",
+      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 10,
+      "items": 9,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-05T02:29:21.425Z"
+      "checkedAt": "2026-12-05T12:09:20.990Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 11,
-      "rawItems": 37,
+      "items": 8,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-05T02:29:21.425Z"
+      "checkedAt": "2026-12-05T12:09:20.990Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-05T02:29:21.425Z"
+      "checkedAt": "2026-12-05T12:09:20.990Z"
     }
   ]
 }
