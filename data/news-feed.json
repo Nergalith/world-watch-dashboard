@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-05T12:09:20.990Z",
-  "checkedAt": "2026-12-05T12:09:20.990Z",
-  "lastLiveAt": "2026-12-05T12:09:20.990Z",
+  "generatedAt": "2026-12-05T20:38:09.863Z",
+  "checkedAt": "2026-12-05T20:38:09.863Z",
+  "lastLiveAt": "2026-12-05T20:38:09.863Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,46 +10,94 @@
   ],
   "items": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 05 Dec 2026 11:46:11 GMT"
+      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
     },
     {
-      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-      "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 11:08:45 +0000"
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
     },
     {
-      "title": "Gaza families face winter storms in fragile, flooded tents",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 10:54:13 +0000"
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 20:08:19 GMT"
     },
     {
-      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 10:42:21 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 20:06:41 +0000"
     },
     {
-      "title": "Stopping war in Trump’s age of hard power | Episode 3",
-      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 10:39:19 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 19:56:43 +0000"
     },
     {
-      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
-      "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 09:27:29 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 19:42:57 +0000"
     },
     {
-      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-      "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 08:57:59 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 19:24:53 +0000"
+    },
+    {
+      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 19:17:39 +0000"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 16:51:11 +0000"
+    },
+    {
+      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 15:33:49 +0000"
+    },
+    {
+      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 15:20:01 +0000"
+    },
+    {
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 14:15:48 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 14:15:20 +0000"
+    },
+    {
+      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
+      "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 14:00:29 +0000"
     },
     {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -58,46 +106,16 @@
       "publishedAt": "Sat, 05 Dec 2026 08:54:40 GMT"
     },
     {
-      "title": "Why Europe is struggling to contain the rise of the far right",
-      "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 06:08:25 +0000"
-    },
-    {
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 05 Dec 2026 06:05:38 GMT"
     },
     {
-      "title": "At least four people killed in Russian missile attacks on Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 05:28:55 +0000"
-    },
-    {
-      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-      "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 04:42:38 +0000"
-    },
-    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 05 Dec 2026 03:48:08 GMT"
-    },
-    {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 04 Dec 2026 18:34:47 GMT"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 04 Dec 2026 18:19:52 GMT"
     },
     {
       "title": "What we know about deadly accident at Russian nuclear centre",
@@ -170,24 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
       "source": "UN News",
       "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-      "source": "UN News",
-      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-      "source": "UN News",
-      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-      "source": "UN News",
-      "publishedAt": "Mon, 30 Nov 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 9,
+      "items": 11,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-05T12:09:20.990Z"
+      "checkedAt": "2026-12-05T20:38:09.863Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 8,
-      "rawItems": 28,
+      "items": 9,
+      "rawItems": 23,
       "error": "",
-      "checkedAt": "2026-12-05T12:09:20.990Z"
+      "checkedAt": "2026-12-05T20:38:09.863Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-05T12:09:20.990Z"
+      "checkedAt": "2026-12-05T20:38:09.863Z"
     }
   ]
 }
