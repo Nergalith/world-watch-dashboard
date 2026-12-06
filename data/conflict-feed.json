@@ -1,10 +1,10 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-05T20:38:09.863Z",
-  "checkedAt": "2026-12-05T20:38:09.863Z",
-  "lastLiveAt": "2026-12-05T20:38:09.863Z",
+  "generatedAt": "2026-12-06T02:24:04.287Z",
+  "checkedAt": "2026-12-06T02:24:04.287Z",
+  "lastLiveAt": "2026-12-06T02:24:04.287Z",
   "statusLabel": "Live public feeds",
-  "liveItemCount": 126,
+  "liveItemCount": 127,
   "events": [
     {
       "title": "Israel / Gaza: high-signal conflict watch",
@@ -13,14 +13,14 @@
         34.45,
         31.45
       ],
-      "category": "Infrastructure",
+      "category": "Conflict",
       "severity": "Critical",
-      "summary": "Israel / Gaza is active on the public watch board with 26 reports across 3 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "seenDate": "Sat, 05 Dec 2026 19:56:43 +0000",
+      "summary": "Israel / Gaza is active on the public watch board with 29 reports across 3 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "seenDate": "Sat, 05 Dec 2026 23:39:45 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 3,
-      "reportCount": 26,
+      "reportCount": 29,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -29,43 +29,43 @@
       ],
       "reports": [
         {
+          "title": "Bethlehem Christmas tree lights up during troubled times",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 23:39:45 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "How Google Maps is failing Palestinians",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 22:38:26 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 22:16:18 +0000",
+          "category": "Military Hotspots",
+          "severity": "Critical"
+        },
+        {
+          "title": "Iran’s national identity in the face of the US-Israeli War",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 21:11:39 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
           "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
           "sourceName": "Al Jazeera",
           "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
           "seenDate": "Sat, 05 Dec 2026 19:56:43 +0000",
           "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 19:42:57 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 14:15:20 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 03 Dec 2026 14:52:17 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 03 Dec 2026 13:51:18 GMT",
-          "category": "Conflict",
           "severity": "High"
         }
       ]
@@ -77,30 +77,21 @@
         43.33,
         12.58
       ],
-      "category": "Conflict",
+      "category": "Military Hotspots",
       "severity": "Critical",
-      "summary": "Red Sea / Yemen is active on the public watch board with 14 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "seenDate": "Sat, 05 Dec 2026 14:15:48 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 4,
-      "reportCount": 14,
+      "summary": "Red Sea / Yemen is active on the public watch board with 13 reports across 3 sources. Category is currently assessed as Military Hotspots.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Thu, 03 Dec 2026 19:10:57 GMT",
+      "sourceName": "BBC Middle East",
+      "sourceCount": 3,
+      "reportCount": 13,
       "confidence": "High Signal",
       "sources": [
-        "Al Jazeera",
         "BBC Middle East",
         "UN News - Global perspective Human stories",
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
-        {
-          "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 14:15:48 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
         {
           "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
           "sourceName": "BBC Middle East",
@@ -132,6 +123,14 @@
           "seenDate": "Wed, 02 Dec 2026 18:24:51 +0000",
           "category": "Conflict",
           "severity": "High"
+        },
+        {
+          "title": "Yemen’s people need 'more than our words', UN deputy relief chief tells Security Council",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/yemens-people-need-more-our-words-un-deputy-relief-chief-tells-security-council",
+          "seenDate": "Wed, 02 Dec 2026 17:48:10 +0000",
+          "category": "Conflict",
+          "severity": "High"
         }
       ]
     },
@@ -144,12 +143,12 @@
       ],
       "category": "Infrastructure",
       "severity": "Critical",
-      "summary": "Taiwan Strait is active on the public watch board with 13 reports across 5 sources. Category is currently assessed as Infrastructure.",
+      "summary": "Taiwan Strait is active on the public watch board with 12 reports across 5 sources. Category is currently assessed as Infrastructure.",
       "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
       "seenDate": "Sat, 05 Dec 2026 19:35:28 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 5,
-      "reportCount": 13,
+      "reportCount": 12,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -210,14 +209,15 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Ukraine is active on the public watch board with 10 reports across 6 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory-ukraine-0",
-      "seenDate": "Fri, 04 Dec 2026 15:47:15 +0000",
-      "sourceName": "UN OCHA (Humanitarian)",
-      "sourceCount": 6,
-      "reportCount": 10,
+      "summary": "Ukraine is active on the public watch board with 11 reports across 7 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+      "seenDate": "Sun, 06 Dec 2026 01:31:54 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 7,
+      "reportCount": 11,
       "confidence": "High Signal",
       "sources": [
+        "Al Jazeera",
         "BBC Africa",
         "BBC Middle East",
         "BBC World News",
@@ -226,6 +226,14 @@
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
+        {
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+          "seenDate": "Sun, 06 Dec 2026 01:31:54 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
         {
           "title": "Today's top news: Yemen, Occupied Palestinian Territory, Ukraine",
           "sourceName": "UN OCHA (Humanitarian)",
@@ -255,14 +263,6 @@
           "sourceName": "BBC Middle East",
           "sourceUrl": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
           "seenDate": "Wed, 02 Dec 2026 13:50:57 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-          "seenDate": "Mon, 30 Nov 2026 12:00:00 +0000",
           "category": "Conflict",
           "severity": "High"
         }
@@ -332,149 +332,20 @@
       ]
     },
     {
-      "title": "Sahel: high-signal conflict watch",
-      "location": "Sahel",
-      "coords": [
-        2.5,
-        15.6
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Sahel is active on the public watch board with 9 reports across 5 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-      "seenDate": "Sat, 05 Dec 2026 16:51:11 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 5,
-      "reportCount": 9,
-      "confidence": "High Signal",
-      "sources": [
-        "Al Jazeera",
-        "BBC Africa",
-        "International Crisis Group",
-        "UN News - Global perspective Human stories",
-        "UN OCHA (Humanitarian)"
-      ],
-      "reports": [
-        {
-          "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 16:51:11 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 03 Dec 2026 14:20:47 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Nigeria: Mothers draw fathers into tackling child malnutrition",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/nigeria-mothers-draw-fathers-tackling-child-malnutrition",
-          "seenDate": "Wed, 02 Dec 2026 15:45:16 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Tue, 01 Dec 2026 15:17:25 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Has global jihadism failed, or is it simply changing shape?",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 28 Nov 2026 21:38:05 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "Iran: high-signal conflict watch",
-      "location": "Iran",
-      "coords": [
-        53.7,
-        32.4
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Iran is active on the public watch board with 7 reports across 2 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "seenDate": "Sat, 05 Dec 2026 20:06:41 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 2,
-      "reportCount": 7,
-      "confidence": "High Signal",
-      "sources": [
-        "Al Jazeera",
-        "BBC Middle East"
-      ],
-      "reports": [
-        {
-          "title": "Is Iran’s influence weakening in Iraq?",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 20:06:41 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 15:33:49 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 15:20:01 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 26 Nov 2026 21:17:53 GMT",
-          "category": "Uprisings/Protests",
-          "severity": "Critical"
-        },
-        {
-          "title": "Desperate appeals from women on death row in Iran after protests",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 26 Nov 2026 06:01:58 GMT",
-          "category": "Uprisings/Protests",
-          "severity": "High"
-        }
-      ]
-    },
-    {
       "title": "Lebanon / Israel Border: high-signal conflict watch",
       "location": "Lebanon / Israel Border",
       "coords": [
         35.7,
         33.2
       ],
-      "category": "Conflict",
+      "category": "Uprisings/Protests",
       "severity": "Critical",
-      "summary": "Lebanon / Israel Border is active on the public watch board with 6 reports across 5 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Sat, 05 Dec 2026 18:55:01 GMT",
-      "sourceName": "BBC World News",
+      "summary": "Lebanon / Israel Border is active on the public watch board with 8 reports across 5 sources. Category is currently assessed as Uprisings/Protests.",
+      "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "seenDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+      "sourceName": "Al Jazeera",
       "sourceCount": 5,
-      "reportCount": 6,
+      "reportCount": 8,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -485,6 +356,30 @@
       ],
       "reports": [
         {
+          "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+          "seenDate": "Sun, 06 Dec 2026 00:00:00 +0000",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
+        },
+        {
+          "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 21:37:14 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Hezbollah supporters block roads in protest over disarmament",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 20:31:14 +0000",
+          "category": "Uprisings/Protests",
+          "severity": "High"
+        },
+        {
           "title": "Hezbollah says it is launching political movement to defend its existence",
           "sourceName": "BBC World News",
           "sourceUrl": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -493,34 +388,10 @@
           "severity": "High"
         },
         {
-          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 17:15:37 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
           "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
           "sourceName": "BBC Middle East",
           "sourceUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
           "seenDate": "Tue, 01 Dec 2026 17:47:29 GMT",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-          "seenDate": "Tue, 01 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Mon, 30 Nov 2026 19:37:09 GMT",
           "category": "Conflict",
           "severity": "Critical"
         }
@@ -537,7 +408,7 @@
       "severity": "Critical",
       "summary": "Pakistan / Afghanistan is active on the public watch board with 6 reports across 4 sources. Category is currently assessed as Conflict.",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Sat, 05 Dec 2026 20:30:55 GMT",
+      "seenDate": "Sat, 05 Dec 2026 23:09:51 GMT",
       "sourceName": "BBC World News",
       "sourceCount": 4,
       "reportCount": 6,
@@ -553,7 +424,15 @@
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "sourceName": "BBC World News",
           "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 05 Dec 2026 20:30:55 GMT",
+          "seenDate": "Sat, 05 Dec 2026 23:09:51 GMT",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 05 Dec 2026 22:59:01 GMT",
           "category": "Conflict",
           "severity": "Critical"
         },
@@ -564,14 +443,6 @@
           "seenDate": "Sat, 05 Dec 2026 19:17:39 +0000",
           "category": "Conflict",
           "severity": "Critical"
-        },
-        {
-          "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 16:35:31 +0000",
-          "category": "Conflict",
-          "severity": "High"
         },
         {
           "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
@@ -587,6 +458,69 @@
           "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168893",
           "seenDate": "Fri, 27 Nov 2026 12:00:00 +0000",
           "category": "Military Hotspots",
+          "severity": "Critical"
+        }
+      ]
+    },
+    {
+      "title": "Iran: high-signal conflict watch",
+      "location": "Iran",
+      "coords": [
+        53.7,
+        32.4
+      ],
+      "category": "Military Hotspots",
+      "severity": "Critical",
+      "summary": "Iran is active on the public watch board with 6 reports across 2 sources. Category is currently assessed as Military Hotspots.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "seenDate": "Sat, 05 Dec 2026 23:34:18 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 2,
+      "reportCount": 6,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "BBC Middle East"
+      ],
+      "reports": [
+        {
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 23:34:18 +0000",
+          "category": "Military Hotspots",
+          "severity": "Critical"
+        },
+        {
+          "title": "Is Iran’s influence weakening in Iraq?",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+          "seenDate": "Sat, 05 Dec 2026 20:06:41 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Thu, 26 Nov 2026 21:17:53 GMT",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
+        },
+        {
+          "title": "Desperate appeals from women on death row in Iran after protests",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Thu, 26 Nov 2026 06:01:58 GMT",
+          "category": "Uprisings/Protests",
+          "severity": "High"
+        },
+        {
+          "title": "Could Democrats in Congress end the war in Iran?",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/videos/cqg7xkv1rze1o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Wed, 04 Nov 2026 22:14:41 GMT",
+          "category": "Conflict",
           "severity": "Critical"
         }
       ]
@@ -717,6 +651,71 @@
       ]
     },
     {
+      "title": "Sahel: high-signal conflict watch",
+      "location": "Sahel",
+      "coords": [
+        2.5,
+        15.6
+      ],
+      "category": "Conflict",
+      "severity": "High",
+      "summary": "Sahel is active on the public watch board with 8 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Thu, 03 Dec 2026 14:20:47 GMT",
+      "sourceName": "BBC Africa",
+      "sourceCount": 4,
+      "reportCount": 8,
+      "confidence": "High Signal",
+      "sources": [
+        "BBC Africa",
+        "International Crisis Group",
+        "UN News - Global perspective Human stories",
+        "UN OCHA (Humanitarian)"
+      ],
+      "reports": [
+        {
+          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Thu, 03 Dec 2026 14:20:47 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Nigeria: Mothers draw fathers into tackling child malnutrition",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/nigeria-mothers-draw-fathers-tackling-child-malnutrition",
+          "seenDate": "Wed, 02 Dec 2026 15:45:16 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Tue, 01 Dec 2026 15:17:25 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Has global jihadism failed, or is it simply changing shape?",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx2x4e0n5jro?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 21:38:05 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Nigeria's acting legend who was loved across Africa and beyond",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 28 Nov 2026 01:20:35 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        }
+      ]
+    },
+    {
       "title": "Myanmar: high-signal conflict watch",
       "location": "Myanmar",
       "coords": [
@@ -841,36 +840,6 @@
           "severity": "High"
         }
       ]
-    },
-    {
-      "title": "Venezuela / Guyana: public conflict signal",
-      "location": "Venezuela / Guyana",
-      "coords": [
-        -61.7,
-        6.8
-      ],
-      "category": "Conflict",
-      "severity": "High",
-      "summary": "Venezuela / Guyana is active on the public watch board with 1 report across 1 source. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-      "seenDate": "Sat, 05 Dec 2026 17:00:39 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 1,
-      "reportCount": 1,
-      "confidence": "Single Source",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "reports": [
-        {
-          "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-          "seenDate": "Sat, 05 Dec 2026 17:00:39 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
     }
   ],
   "source": "UN News Peace and Security, UN News Africa, International Crisis Group, BBC Africa, BBC Middle East, Al Jazeera, UN OCHA (Humanitarian), BBC World News",
@@ -882,7 +851,7 @@
       "items": 0,
       "rawItems": null,
       "error": "No API key configured (optional)",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "GDELT",
@@ -890,8 +859,8 @@
       "status": "failed",
       "items": 0,
       "rawItems": null,
-      "error": "Unexpected token 'A', \"A maximum \"... is not valid JSON",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "UN News Peace and Security",
@@ -900,7 +869,7 @@
       "items": 25,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "UN News Africa",
@@ -909,7 +878,7 @@
       "items": 21,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "International Crisis Group",
@@ -918,7 +887,7 @@
       "items": 9,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "BBC Africa",
@@ -927,7 +896,7 @@
       "items": 15,
       "rawItems": 31,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "BBC Middle East",
@@ -936,16 +905,16 @@
       "items": 27,
       "rawItems": 32,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "Al Jazeera",
       "kind": "conflict",
       "status": "up",
-      "items": 13,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "UN OCHA (Humanitarian)",
@@ -954,7 +923,7 @@
       "items": 8,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "BBC World News",
@@ -963,7 +932,7 @@
       "items": 8,
       "rawItems": 23,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-05T20:38:09.863Z",
-  "checkedAt": "2026-12-05T20:38:09.863Z",
-  "lastLiveAt": "2026-12-05T20:38:09.863Z",
+  "generatedAt": "2026-12-06T02:24:04.287Z",
+  "checkedAt": "2026-12-06T02:24:04.287Z",
+  "lastLiveAt": "2026-12-06T02:24:04.287Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,22 +10,76 @@
   ],
   "items": [
     {
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 01:04:55 +0000"
+    },
+    {
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 23:39:45 +0000"
+    },
+    {
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 23:34:18 +0000"
+    },
+    {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 05 Dec 2026 20:30:55 GMT"
+      "publishedAt": "Sat, 05 Dec 2026 23:09:51 GMT"
+    },
+    {
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 22:59:01 GMT"
+    },
+    {
+      "title": "How Google Maps is failing Palestinians",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 22:38:26 +0000"
+    },
+    {
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 22:16:18 +0000"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 05 Dec 2026 21:48:29 GMT"
+    },
+    {
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 21:11:39 +0000"
+    },
+    {
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 05 Dec 2026 20:31:14 +0000"
     },
     {
       "title": "Greece tax site temporarily taken offline over cyber-attack",
       "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
-    },
-    {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 05 Dec 2026 20:08:19 GMT"
     },
     {
       "title": "Is Iran’s influence weakening in Iraq?",
@@ -64,42 +118,6 @@
       "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
     },
     {
-      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 16:51:11 +0000"
-    },
-    {
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 15:33:49 +0000"
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 15:20:01 +0000"
-    },
-    {
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 14:15:48 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 14:15:20 +0000"
-    },
-    {
-      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 14:00:29 +0000"
-    },
-    {
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -122,12 +140,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 04 Dec 2026 14:19:25 GMT"
-    },
-    {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 03 Dec 2026 17:17:29 GMT"
     },
     {
       "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
@@ -176,18 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168914",
       "source": "UN News",
       "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-      "source": "UN News",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-      "source": "UN News",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 11,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 9,
       "rawItems": 23,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-05T20:38:09.863Z"
+      "checkedAt": "2026-12-06T02:24:04.287Z"
     }
   ]
 }
