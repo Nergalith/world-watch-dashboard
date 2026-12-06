@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-06T02:24:04.287Z",
-  "checkedAt": "2026-12-06T02:24:04.287Z",
-  "lastLiveAt": "2026-12-06T02:24:04.287Z",
+  "generatedAt": "2026-12-06T12:06:27.334Z",
+  "checkedAt": "2026-12-06T12:06:27.334Z",
+  "lastLiveAt": "2026-12-06T12:06:27.334Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,34 +10,112 @@
   ],
   "items": [
     {
-      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+      "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+      "link": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 06 Dec 2026 01:04:55 +0000"
+      "publishedAt": "Sun, 06 Dec 2026 10:25:33 +0000"
     },
     {
-      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 06 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Sun, 06 Dec 2026 10:23:58 +0000"
     },
     {
-      "title": "Bethlehem Christmas tree lights up during troubled times",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 23:39:45 +0000"
+      "publishedAt": "Sun, 06 Dec 2026 09:54:37 +0000"
     },
     {
-      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 06 Dec 2026 09:08:08 GMT"
+    },
+    {
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 06 Dec 2026 08:58:29 GMT"
+    },
+    {
+      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 23:34:18 +0000"
+      "publishedAt": "Sun, 06 Dec 2026 07:15:07 +0000"
+    },
+    {
+      "title": "Children in war zones cannot wait for another anniversary",
+      "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 06:51:17 +0000"
+    },
+    {
+      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 06:17:58 +0000"
+    },
+    {
+      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 05:48:16 +0000"
+    },
+    {
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 04:11:53 +0000"
     },
     {
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 05 Dec 2026 23:09:51 GMT"
+      "publishedAt": "Sun, 06 Dec 2026 03:21:21 GMT"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 06 Dec 2026 03:04:45 GMT"
+    },
+    {
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 02:51:02 +0000"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 06 Dec 2026 02:39:16 GMT"
+    },
+    {
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 02:28:16 +0000"
+    },
+    {
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 02:19:56 +0000"
+    },
+    {
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 02:02:16 +0000"
+    },
+    {
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 06 Dec 2026 02:00:38 +0000"
     },
     {
       "title": "Watch: What we know about attack on Pakistan mine",
@@ -46,34 +124,10 @@
       "publishedAt": "Sat, 05 Dec 2026 22:59:01 GMT"
     },
     {
-      "title": "How Google Maps is failing Palestinians",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 22:38:26 +0000"
-    },
-    {
-      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 22:16:18 +0000"
-    },
-    {
       "title": "US military executes Fort Hood attacker by firing squad",
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 05 Dec 2026 21:48:29 GMT"
-    },
-    {
-      "title": "Iran’s national identity in the face of the US-Israeli War",
-      "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 21:11:39 +0000"
-    },
-    {
-      "title": "Hezbollah supporters block roads in protest over disarmament",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 20:31:14 +0000"
     },
     {
       "title": "Greece tax site temporarily taken offline over cyber-attack",
@@ -82,37 +136,7 @@
       "publishedAt": "Sat, 05 Dec 2026 20:16:36 GMT"
     },
     {
-      "title": "Is Iran’s influence weakening in Iraq?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 20:06:41 +0000"
-    },
-    {
-      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 19:56:43 +0000"
-    },
-    {
-      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 19:42:57 +0000"
-    },
-    {
-      "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 19:24:53 +0000"
-    },
-    {
-      "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 05 Dec 2026 19:17:39 +0000"
-    },
-    {
-      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
       "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 05 Dec 2026 18:55:01 GMT"
@@ -164,30 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
       "source": "UN News",
       "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-      "source": "UN News",
-      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-      "source": "UN News",
-      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-      "source": "UN News",
-      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-      "source": "UN News",
-      "publishedAt": "Tue, 01 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -198,16 +198,16 @@
       "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-06T02:24:04.287Z"
+      "checkedAt": "2026-12-06T12:06:27.334Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 9,
-      "rawItems": 23,
+      "items": 13,
+      "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-06T02:24:04.287Z"
+      "checkedAt": "2026-12-06T12:06:27.334Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-06T02:24:04.287Z"
+      "checkedAt": "2026-12-06T12:06:27.334Z"
     }
   ]
 }
