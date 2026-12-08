@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-07T13:43:01.891Z",
-  "checkedAt": "2026-12-07T13:43:01.891Z",
-  "lastLiveAt": "2026-12-07T13:43:01.891Z",
+  "generatedAt": "2026-12-08T03:36:00.759Z",
+  "checkedAt": "2026-12-08T03:36:00.759Z",
+  "lastLiveAt": "2026-12-08T03:36:00.759Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,40 +10,82 @@
   ],
   "items": [
     {
-      "title": "China flaunts military hardware in biggest air show",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+      "title": "Australian police arrest citizen accused of spying for China",
+      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 13:35:56 +0000"
+      "publishedAt": "Tue, 08 Dec 2026 02:29:42 +0000"
     },
     {
-      "title": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
-      "link": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 13:33:19 +0000"
+      "publishedAt": "Tue, 08 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "Students’ Day reminds Iranians of the cost of US sanctions on education",
-      "link": "https://www.aljazeera.com/news/2026/12/7/students-day-reminds-iranians-of-the-cost-of-us-sanctions-on-education?traffic_source=rss",
+      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 13:29:16 +0000"
+      "publishedAt": "Mon, 07 Dec 2026 23:28:56 +0000"
+    },
+    {
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 07 Dec 2026 22:59:50 +0000"
+    },
+    {
+      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 07 Dec 2026 21:54:10 +0000"
+    },
+    {
+      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 07 Dec 2026 21:11:38 +0000"
+    },
+    {
+      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 07 Dec 2026 20:07:33 +0000"
     },
     {
       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
       "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 12:48:42 GMT"
+      "publishedAt": "Mon, 07 Dec 2026 15:21:07 GMT"
     },
     {
-      "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 12:33:25 +0000"
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT"
     },
     {
-      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 12:15:33 +0000"
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+      "source": "UN News",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+      "source": "UN News",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Live: Myanmar crisis in the spotlight",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "source": "UN News",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "source": "UN News",
+      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
     },
     {
       "title": "Guterres: International humanitarian law under serious attack worldwide",
@@ -52,28 +94,10 @@
       "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "link": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 11:53:24 +0000"
-    },
-    {
-      "title": "Does the US have an exit strategy for the Iran war?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 11:29:04 +0000"
-    },
-    {
       "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
       "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 07 Dec 2026 11:11:22 GMT"
-    },
-    {
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-      "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 11:02:46 +0000"
     },
     {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -88,64 +112,16 @@
       "publishedAt": "Mon, 07 Dec 2026 10:47:52 GMT"
     },
     {
-      "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
-      "link": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 10:19:08 +0000"
-    },
-    {
-      "title": "Israeli air strike in Gaza kills at least two Palestinians",
-      "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 10:02:39 +0000"
-    },
-    {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 09:27:38 GMT"
-    },
-    {
-      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 09:20:22 +0000"
-    },
-    {
-      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
-      "link": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 09:16:45 +0000"
-    },
-    {
-      "title": "Nepal flood survivors wait for aid as winter sets in",
-      "link": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 09:12:26 +0000"
-    },
-    {
       "title": "Warning ticket prices will rise if more budget airlines collapse",
       "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 07 Dec 2026 09:09:20 GMT"
     },
     {
-      "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 08:53:59 +0000"
-    },
-    {
       "title": "South Africa's ports face fresh disruption after cyber threat",
       "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 07 Dec 2026 08:37:10 GMT"
-    },
-    {
-      "title": "US military attacks LPG tanker in Gulf of Oman",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 08:07:35 +0000"
     },
     {
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -172,22 +148,46 @@
       "publishedAt": "Sun, 06 Dec 2026 18:02:44 GMT"
     },
     {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 06 Dec 2026 17:18:08 GMT"
-    },
-    {
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sun, 06 Dec 2026 14:08:35 GMT"
+      "publishedAt": "Sun, 06 Dec 2026 02:39:16 GMT"
+    },
+    {
+      "title": "‘Paralysed’ Security Council stalls UN chief selection",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "source": "UN News",
+      "publishedAt": "Sat, 05 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+      "source": "UN News",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+      "source": "UN News",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+      "source": "UN News",
+      "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+      "source": "UN News",
+      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 7,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-07T13:43:01.891Z"
+      "checkedAt": "2026-12-08T03:36:00.759Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 17,
-      "rawItems": 31,
+      "items": 13,
+      "rawItems": 33,
       "error": "",
-      "checkedAt": "2026-12-07T13:43:01.891Z"
+      "checkedAt": "2026-12-08T03:36:00.759Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-07T13:43:01.891Z"
+      "checkedAt": "2026-12-08T03:36:00.759Z"
     }
   ]
 }
