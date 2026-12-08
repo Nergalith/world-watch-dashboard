@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-08T03:36:00.759Z",
-  "checkedAt": "2026-12-08T03:36:00.759Z",
-  "lastLiveAt": "2026-12-08T03:36:00.759Z",
+  "generatedAt": "2026-12-08T15:37:07.355Z",
+  "checkedAt": "2026-12-08T15:37:07.355Z",
+  "lastLiveAt": "2026-12-08T15:37:07.355Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,58 +10,112 @@
   ],
   "items": [
     {
-      "title": "Australian police arrest citizen accused of spying for China",
-      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "title": "Indonesia’s military evacuates thousands from Papua after riots",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 02:29:42 +0000"
+      "publishedAt": "Tue, 08 Dec 2026 15:04:42 +0000"
     },
     {
-      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "title": "UN Security Council demands end to attacks on hospitals in war",
+      "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Tue, 08 Dec 2026 15:00:12 +0000"
     },
     {
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 23:28:56 +0000"
-    },
-    {
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 22:59:50 +0000"
-    },
-    {
-      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 21:54:10 +0000"
-    },
-    {
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 21:11:38 +0000"
-    },
-    {
-      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 07 Dec 2026 20:07:33 +0000"
-    },
-    {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 15:21:07 GMT"
+      "publishedAt": "Tue, 08 Dec 2026 15:00:06 GMT"
     },
     {
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+      "link": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 14:33:38 +0000"
+    },
+    {
+      "title": "Former British ambassador smokes shisha at the Strait of Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/former-british-ambassador-smokes-shisha-at-the-strait-of-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 14:09:07 +0000"
+    },
+    {
+      "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 13:43:34 +0000"
+    },
+    {
+      "title": "Gaza’s people with disabilities fight Israel’s genocide through art",
+      "link": "https://www.aljazeera.com/features/2026/12/8/gazas-people-with-disabilities-fight-israels-genocide-through-art?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 13:28:26 +0000"
+    },
+    {
+      "title": "Israeli government rushes through settlement changes to entrench occupation",
+      "link": "https://www.aljazeera.com/news/2026/12/8/israeli-government-rushes-through-settlement-changes-to-entrench-occupation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 13:13:31 +0000"
+    },
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 13:10:26 GMT"
+      "publishedAt": "Tue, 08 Dec 2026 12:18:11 GMT"
+    },
+    {
+      "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
+      "link": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 12:16:23 +0000"
+    },
+    {
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "source": "UN News",
+      "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Far-right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+      "link": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 11:43:48 +0000"
+    },
+    {
+      "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 08 Dec 2026 11:38:49 +0000"
+    },
+    {
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT"
+    },
+    {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT"
+    },
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT"
+    },
+    {
+      "title": "Israel is on the verge of a new government. What next?",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 07 Dec 2026 19:41:02 GMT"
     },
     {
       "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
@@ -94,36 +148,6 @@
       "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 11:11:22 GMT"
-    },
-    {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 10:49:32 GMT"
-    },
-    {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 10:47:52 GMT"
-    },
-    {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 09:09:20 GMT"
-    },
-    {
-      "title": "South Africa's ports face fresh disruption after cyber threat",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 08:37:10 GMT"
-    },
-    {
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -134,24 +158,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 06 Dec 2026 22:51:59 GMT"
-    },
-    {
-      "title": "Gambian president wins third term in tight election",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 06 Dec 2026 18:53:33 GMT"
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 06 Dec 2026 18:02:44 GMT"
-    },
-    {
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 06 Dec 2026 16:45:42 GMT"
     },
     {
       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
@@ -182,12 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
       "source": "UN News",
       "publishedAt": "Thu, 03 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "source": "UN News",
-      "publishedAt": "Wed, 02 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 7,
+      "items": 10,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-08T03:36:00.759Z"
+      "checkedAt": "2026-12-08T15:37:07.355Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 13,
-      "rawItems": 33,
+      "items": 10,
+      "rawItems": 27,
       "error": "",
-      "checkedAt": "2026-12-08T03:36:00.759Z"
+      "checkedAt": "2026-12-08T15:37:07.355Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-08T03:36:00.759Z"
+      "checkedAt": "2026-12-08T15:37:07.355Z"
     }
   ]
 }
