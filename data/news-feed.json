@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-09T01:54:25.500Z",
-  "checkedAt": "2026-12-09T01:54:25.500Z",
-  "lastLiveAt": "2026-12-09T01:54:25.500Z",
+  "generatedAt": "2026-12-09T14:59:26.051Z",
+  "checkedAt": "2026-12-09T14:59:26.051Z",
+  "lastLiveAt": "2026-12-09T14:59:26.051Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,70 +10,136 @@
   ],
   "items": [
     {
-      "title": "Syria lights night sky with joy two years after Assad overthrow",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 01:27:39 +0000"
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 14:14:29 GMT"
     },
     {
-      "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 01:16:30 +0000"
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 14:04:52 GMT"
     },
     {
-      "title": "Nigeria decentralises police in bid to counter armed violence",
-      "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+      "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 00:51:56 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:51:15 +0000"
     },
     {
-      "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-      "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+      "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
+      "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 00:02:21 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:31:14 +0000"
     },
     {
-      "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 00:00:00 +0000"
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 13:08:04 GMT"
     },
     {
-      "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
-      "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+      "title": "Hezbollah supporters block roads in latest protest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 23:49:34 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:06:39 +0000"
     },
     {
-      "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+      "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
+      "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 22:23:32 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:05:41 +0000"
     },
     {
-      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-      "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+      "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 22:18:21 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:05:31 +0000"
     },
     {
-      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+      "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
+      "link": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 21:09:23 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 13:04:14 +0000"
     },
     {
-      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 20:32:03 +0000"
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 12:49:43 GMT"
     },
     {
-      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+      "link": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Tue, 08 Dec 2026 20:29:18 +0000"
+      "publishedAt": "Wed, 09 Dec 2026 12:29:22 +0000"
+    },
+    {
+      "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 12:22:26 +0000"
+    },
+    {
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 12:16:54 GMT"
+    },
+    {
+      "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+      "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 11:49:56 +0000"
+    },
+    {
+      "title": "Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war",
+      "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 11:33:10 +0000"
+    },
+    {
+      "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
+      "link": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 11:23:48 +0000"
+    },
+    {
+      "title": "Netanyahu turns to the streets as his grip on power fades",
+      "link": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 11:13:53 +0000"
+    },
+    {
+      "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
+      "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 10:49:38 +0000"
+    },
+    {
+      "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 10:46:41 +0000"
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 10:33:42 GMT"
+    },
+    {
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 09:31:05 GMT"
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 05:54:58 GMT"
     },
     {
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -92,6 +158,12 @@
       "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT"
+    },
+    {
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 16:34:44 GMT"
     },
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -116,78 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
       "source": "UN News",
       "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-      "source": "UN News",
-      "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT"
-    },
-    {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 10:17:17 GMT"
-    },
-    {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 05:53:15 GMT"
-    },
-    {
-      "title": "North Koreans told to use app to donate for warships",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 04:19:33 GMT"
-    },
-    {
-      "title": "Israel is on the verge of a new government. What next?",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 19:41:02 GMT"
-    },
-    {
-      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-      "source": "UN News",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-      "source": "UN News",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Live: Myanmar crisis in the spotlight",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-      "source": "UN News",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "source": "UN News",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "source": "UN News",
-      "publishedAt": "Mon, 07 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 07 Dec 2026 00:28:13 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 11,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-09T01:54:25.500Z"
+      "checkedAt": "2026-12-09T14:59:26.051Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 12,
-      "rawItems": 31,
+      "items": 18,
+      "rawItems": 37,
       "error": "",
-      "checkedAt": "2026-12-09T01:54:25.500Z"
+      "checkedAt": "2026-12-09T14:59:26.051Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-09T01:54:25.500Z"
+      "checkedAt": "2026-12-09T14:59:26.051Z"
     }
   ]
 }
