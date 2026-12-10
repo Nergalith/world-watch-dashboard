@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-09T14:59:26.051Z",
-  "checkedAt": "2026-12-09T14:59:26.051Z",
-  "lastLiveAt": "2026-12-09T14:59:26.051Z",
+  "generatedAt": "2026-12-10T05:45:57.670Z",
+  "checkedAt": "2026-12-10T05:45:57.670Z",
+  "lastLiveAt": "2026-12-10T05:45:57.670Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,28 +10,88 @@
   ],
   "items": [
     {
-      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 09 Dec 2026 14:14:29 GMT"
+      "title": "Is Lebanon’s political system reaching breaking point?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 05:24:44 +0000"
+    },
+    {
+      "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 05:03:17 +0000"
+    },
+    {
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 04:08:43 +0000"
+    },
+    {
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 04:07:08 +0000"
+    },
+    {
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 02:05:53 +0000"
+    },
+    {
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 02:00:56 +0000"
+    },
+    {
+      "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 01:16:11 +0000"
+    },
+    {
+      "title": "Who are the foreign military contractors operating in eastern DRC?",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 00:06:18 +0000"
+    },
+    {
+      "title": "Iran war live: Trump says US is ‘winning’, cannot ‘quit’ war with Iran",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Colombia’s president says drone attack targeting his helicopter killed one",
+      "link": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 22:26:58 +0000"
+    },
+    {
+      "title": "Haiti gang violence drives families from their homes in Carrefour",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 09 Dec 2026 22:10:12 +0000"
     },
     {
       "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
       "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 09 Dec 2026 14:04:52 GMT"
+      "publishedAt": "Wed, 09 Dec 2026 21:41:34 GMT"
     },
     {
-      "title": "Israel’s Knesset repeals Netanyahu-backed law on judicial appointments",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:51:15 +0000"
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 19:25:51 GMT"
     },
     {
-      "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-      "link": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:31:14 +0000"
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 09 Dec 2026 14:14:29 GMT"
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -40,46 +100,10 @@
       "publishedAt": "Wed, 09 Dec 2026 13:08:04 GMT"
     },
     {
-      "title": "Hezbollah supporters block roads in latest protest",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:06:39 +0000"
-    },
-    {
-      "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-      "link": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:05:41 +0000"
-    },
-    {
-      "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:05:31 +0000"
-    },
-    {
-      "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now?",
-      "link": "https://www.aljazeera.com/news/2026/12/9/a-drone-or-bird-whats-latest-india-bangladesh-spat-about?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 13:04:14 +0000"
-    },
-    {
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 09 Dec 2026 12:49:43 GMT"
-    },
-    {
-      "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
-      "link": "https://www.aljazeera.com/news/2026/12/9/hezbollah-v-the-lebanese-state-key-flashpoints-since-2008?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 12:29:22 +0000"
-    },
-    {
-      "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
-      "link": "https://www.aljazeera.com/economy/2026/12/9/iran-orders-one-day-shutdown-to-curb-flu-surge-and-fuel-shortages?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 12:22:26 +0000"
     },
     {
       "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
@@ -88,40 +112,22 @@
       "publishedAt": "Wed, 09 Dec 2026 12:16:54 GMT"
     },
     {
-      "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
-      "link": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 11:49:56 +0000"
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Putin pledges to take Donetsk, Zaporizhia; US-Europe-Ukraine to discuss war",
-      "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 11:33:10 +0000"
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Iran FM Araghchi’s Iraq visit to discuss borders, oil and Kurdish groups",
-      "link": "https://www.aljazeera.com/news/2026/12/9/iran-fm-araghchis-iraq-visit-to-discuss-borders-oil-and-kurdish-groups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 11:23:48 +0000"
-    },
-    {
-      "title": "Netanyahu turns to the streets as his grip on power fades",
-      "link": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 11:13:53 +0000"
-    },
-    {
-      "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
-      "link": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 10:49:38 +0000"
-    },
-    {
-      "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-      "link": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 09 Dec 2026 10:46:41 +0000"
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     },
     {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -136,12 +142,6 @@
       "publishedAt": "Wed, 09 Dec 2026 09:31:05 GMT"
     },
     {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 09 Dec 2026 05:54:58 GMT"
-    },
-    {
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -152,18 +152,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 08 Dec 2026 17:18:43 GMT"
-    },
-    {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 16:56:50 GMT"
-    },
-    {
-      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-      "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 08 Dec 2026 16:34:44 GMT"
     },
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
       "source": "UN News",
       "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+      "source": "UN News",
+      "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 08 Dec 2026 11:35:44 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 14,
+      "items": 11,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-09T14:59:26.051Z"
+      "checkedAt": "2026-12-10T05:45:57.670Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 18,
+      "items": 15,
       "rawItems": 37,
       "error": "",
-      "checkedAt": "2026-12-09T14:59:26.051Z"
+      "checkedAt": "2026-12-10T05:45:57.670Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-09T14:59:26.051Z"
+      "checkedAt": "2026-12-10T05:45:57.670Z"
     }
   ]
 }
