@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-12T05:56:02.171Z",
-  "checkedAt": "2026-12-12T05:56:02.171Z",
-  "lastLiveAt": "2026-12-12T05:56:02.171Z",
+  "generatedAt": "2026-12-12T22:22:47.240Z",
+  "checkedAt": "2026-12-12T22:22:47.240Z",
+  "lastLiveAt": "2026-12-12T22:22:47.240Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,100 +10,106 @@
   ],
   "items": [
     {
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 04:48:51 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 21:41:21 +0000"
     },
     {
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 04:05:40 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 21:35:21 +0000"
     },
     {
-      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+      "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "link": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 03:41:25 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 20:55:33 +0000"
     },
     {
-      "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
-      "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+      "title": "Syrian activist returns to Sednaya prison where he was detained",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 01:41:48 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 19:33:11 +0000"
     },
     {
-      "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 01:35:57 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 19:31:28 +0000"
+    },
+    {
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 18:28:55 +0000"
+    },
+    {
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 18:12:54 +0000"
+    },
+    {
+      "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+      "link": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 17:56:52 +0000"
+    },
+    {
+      "title": "Iran shuts down schools, offices as energy shortage bites",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 17:02:40 +0000"
+    },
+    {
+      "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 16:58:54 +0000"
+    },
+    {
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 16:27:37 +0000"
+    },
+    {
+      "title": "Serbia factory blast: What we know about the disaster and its implications",
+      "link": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 16:09:54 +0000"
     },
     {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 12 Dec 2026 01:25:30 GMT"
+      "publishedAt": "Sat, 12 Dec 2026 14:21:38 GMT"
     },
     {
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 00:12:08 +0000"
-    },
-    {
-      "title": "Somali military helicopter crash kills 13",
-      "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 00:00:40 +0000"
-    },
-    {
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 12 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 22:21:56 GMT"
+      "publishedAt": "Sat, 12 Dec 2026 12:44:39 GMT"
     },
     {
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 22:08:16 GMT"
+      "publishedAt": "Sat, 12 Dec 2026 06:02:14 GMT"
     },
     {
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 21:26:44 +0000"
-    },
-    {
-      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 21:15:44 +0000"
-    },
-    {
-      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 21:11:36 +0000"
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 23:09:01 GMT"
     },
     {
       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 11 Dec 2026 20:56:01 GMT"
-    },
-    {
-      "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
-      "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 20:32:00 +0000"
     },
     {
       "title": "Eritreans flee to the mountains as military call-up intensifies",
@@ -148,34 +154,10 @@
       "publishedAt": "Fri, 11 Dec 2026 09:45:23 GMT"
     },
     {
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 06:03:06 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 00:12:22 GMT"
-    },
-    {
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 23:43:05 GMT"
-    },
-    {
       "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
       "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 10 Dec 2026 22:12:55 GMT"
-    },
-    {
-      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 21:37:53 GMT"
     },
     {
       "title": "Security Council LIVE: Afghanistan in the spotlight",
@@ -188,6 +170,24 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
       "source": "UN News",
       "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "source": "UN News",
+      "publishedAt": "Tue, 08 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -198,16 +198,16 @@
       "items": 12,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-12T05:56:02.171Z"
+      "checkedAt": "2026-12-12T22:22:47.240Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 13,
-      "rawItems": 28,
+      "items": 10,
+      "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-12T05:56:02.171Z"
+      "checkedAt": "2026-12-12T22:22:47.240Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-12T05:56:02.171Z"
+      "checkedAt": "2026-12-12T22:22:47.240Z"
     }
   ]
 }
