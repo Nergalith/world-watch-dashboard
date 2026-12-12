@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-11T12:05:29.894Z",
-  "checkedAt": "2026-12-11T12:05:29.894Z",
-  "lastLiveAt": "2026-12-11T12:05:29.894Z",
+  "generatedAt": "2026-12-12T05:56:02.171Z",
+  "checkedAt": "2026-12-12T05:56:02.171Z",
+  "lastLiveAt": "2026-12-12T05:56:02.171Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,118 +10,148 @@
   ],
   "items": [
     {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+      "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 04:48:51 +0000"
+    },
+    {
+      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 04:05:40 +0000"
+    },
+    {
+      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 03:41:25 +0000"
+    },
+    {
+      "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+      "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 01:41:48 +0000"
+    },
+    {
+      "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 12 Dec 2026 01:35:57 +0000"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 11:15:53 GMT"
+      "publishedAt": "Sat, 12 Dec 2026 01:25:30 GMT"
     },
     {
-      "title": "Sections of huge medieval church are unearthed in Sudan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 11:11:03 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 00:12:08 +0000"
     },
     {
-      "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+      "title": "Somali military helicopter crash kills 13",
+      "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 11:05:38 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 00:00:40 +0000"
     },
     {
-      "title": "In Gaza, I dream of tomatoes and baby clothes",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/11/in-gaza-i-dream-of-tomatoes-and-baby-clothes?traffic_source=rss",
+      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 10:27:09 +0000"
+      "publishedAt": "Sat, 12 Dec 2026 00:00:00 +0000"
     },
     {
-      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 10:26:24 +0000"
-    },
-    {
-      "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
-      "link": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 09:57:12 +0000"
-    },
-    {
-      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 09:45:23 GMT"
+      "publishedAt": "Fri, 11 Dec 2026 22:21:56 GMT"
     },
     {
-      "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
-      "link": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 09:21:52 +0000"
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 22:08:16 GMT"
     },
     {
-      "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
-      "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 09:13:11 +0000"
+      "publishedAt": "Fri, 11 Dec 2026 21:26:44 +0000"
     },
     {
-      "title": "US chip controls are alienating allies rather than containing China",
-      "link": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 08:30:44 +0000"
+      "publishedAt": "Fri, 11 Dec 2026 21:15:44 +0000"
     },
     {
-      "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
-      "link": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 08:27:52 +0000"
+      "publishedAt": "Fri, 11 Dec 2026 21:11:36 +0000"
     },
     {
-      "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-      "link": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 20:56:01 GMT"
+    },
+    {
+      "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
+      "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 08:21:20 +0000"
+      "publishedAt": "Fri, 11 Dec 2026 20:32:00 +0000"
     },
     {
       "title": "Eritreans flee to the mountains as military call-up intensifies",
       "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 08:02:42 GMT"
+      "publishedAt": "Fri, 11 Dec 2026 18:56:18 GMT"
     },
     {
-      "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
-      "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 07:59:56 +0000"
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 17:03:26 GMT"
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 16:43:48 GMT"
+    },
+    {
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 11 Dec 2026 09:45:23 GMT"
     },
     {
       "title": "Cubans' mental health at breaking point as US blockade bites",
       "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 11 Dec 2026 06:03:06 GMT"
-    },
-    {
-      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 05:04:56 +0000"
-    },
-    {
-      "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-      "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 05:02:53 +0000"
-    },
-    {
-      "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 11 Dec 2026 04:59:58 +0000"
-    },
-    {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 11 Dec 2026 04:17:38 GMT"
     },
     {
       "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
@@ -148,44 +178,14 @@
       "publishedAt": "Thu, 10 Dec 2026 21:37:53 GMT"
     },
     {
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 19:23:11 GMT"
-    },
-    {
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 17:31:39 GMT"
-    },
-    {
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 13:44:50 GMT"
-    },
-    {
       "title": "Security Council LIVE: Afghanistan in the spotlight",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
       "source": "UN News",
       "publishedAt": "Thu, 10 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 10 Dec 2026 11:20:41 GMT"
-    },
-    {
       "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-      "source": "UN News",
-      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
       "source": "UN News",
       "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     }
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 14,
+      "items": 12,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-11T12:05:29.894Z"
+      "checkedAt": "2026-12-12T05:56:02.171Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
       "items": 13,
-      "rawItems": 32,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-11T12:05:29.894Z"
+      "checkedAt": "2026-12-12T05:56:02.171Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-11T12:05:29.894Z"
+      "checkedAt": "2026-12-12T05:56:02.171Z"
     }
   ]
 }
