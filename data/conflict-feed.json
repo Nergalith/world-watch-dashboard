@@ -1,10 +1,10 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-13T10:01:00.664Z",
-  "checkedAt": "2026-12-13T10:01:00.664Z",
-  "lastLiveAt": "2026-12-13T10:01:00.664Z",
+  "generatedAt": "2026-12-14T01:58:40.199Z",
+  "checkedAt": "2026-12-14T01:58:40.199Z",
+  "lastLiveAt": "2026-12-14T01:58:40.199Z",
   "statusLabel": "Live public feeds",
-  "liveItemCount": 124,
+  "liveItemCount": 120,
   "events": [
     {
       "title": "Israel / Gaza: high-signal conflict watch",
@@ -15,12 +15,12 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Israel / Gaza is active on the public watch board with 19 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 06:24:40 +0000",
+      "summary": "Israel / Gaza is active on the public watch board with 18 reports across 3 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+      "seenDate": "Mon, 14 Dec 2026 00:05:57 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 3,
-      "reportCount": 19,
+      "reportCount": 18,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -29,27 +29,19 @@
       ],
       "reports": [
         {
-          "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+          "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 06:24:40 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+          "seenDate": "Mon, 14 Dec 2026 00:05:57 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+          "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 06:06:10 +0000",
+          "sourceUrl": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 19:30:00 +0000",
           "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 02:51:10 +0000",
-          "category": "Uprisings/Protests",
           "severity": "High"
         },
         {
@@ -67,6 +59,14 @@
           "seenDate": "Fri, 11 Dec 2026 11:40:39 GMT",
           "category": "Conflict",
           "severity": "High"
+        },
+        {
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Fri, 11 Dec 2026 00:12:22 GMT",
+          "category": "Conflict",
+          "severity": "High"
         }
       ]
     },
@@ -80,8 +80,8 @@
       "category": "Infrastructure",
       "severity": "Critical",
       "summary": "Taiwan Strait is active on the public watch board with 14 reports across 5 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 09:25:52 +0000",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+      "seenDate": "Sun, 13 Dec 2026 22:29:02 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 5,
       "reportCount": 14,
@@ -95,26 +95,34 @@
       ],
       "reports": [
         {
-          "title": "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+          "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/sports/2026/12/13/australias-mitch-marsh-quits-lengthy-ipl-to-play-5-week-psl-instead?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 09:25:52 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 22:29:02 +0000",
           "category": "Infrastructure",
           "severity": "High"
         },
         {
-          "title": "US Senator displays bomb casing decorated for Christmas",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sun, 13 Dec 2026 20:59:41 GMT",
+          "category": "Military Hotspots",
+          "severity": "Critical"
+        },
+        {
+          "title": "US judge blocks Trump’s plans to redevelop East Potomac golf course",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_us-senator-displays-bomb-casing-for-christmas-131226?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 06:34:03 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 20:30:08 +0000",
           "category": "Infrastructure",
           "severity": "High"
         },
         {
-          "title": "South Africa’s poorest pupils still learning under asbestos roofs",
+          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 05:51:02 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 19:38:50 +0000",
           "category": "Infrastructure",
           "severity": "High"
         },
@@ -123,14 +131,6 @@
           "sourceName": "BBC World News",
           "sourceUrl": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
           "seenDate": "Sun, 13 Dec 2026 00:27:57 GMT",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sun, 13 Dec 2026 00:02:27 GMT",
           "category": "Infrastructure",
           "severity": "High"
         }
@@ -145,29 +145,20 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Sudan is active on the public watch board with 13 reports across 5 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 09:22:37 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 5,
-      "reportCount": 13,
+      "summary": "Sudan is active on the public watch board with 12 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.unocha.org/news/chad-after-fleeing-sudan-nawal-chooses-what-her-family-needs-most",
+      "seenDate": "Fri, 11 Dec 2026 15:25:35 +0000",
+      "sourceName": "UN OCHA (Humanitarian)",
+      "sourceCount": 4,
+      "reportCount": 12,
       "confidence": "High Signal",
       "sources": [
-        "Al Jazeera",
         "BBC Africa",
         "International Crisis Group",
         "UN News - Global perspective Human stories",
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
-        {
-          "title": "Photos: Drought and war leave Darfur struggling for survival",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 09:22:37 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
         {
           "title": "Chad: After fleeing Sudan, Nawal, chooses what her family needs most",
           "sourceName": "UN OCHA (Humanitarian)",
@@ -199,6 +190,14 @@
           "seenDate": "Wed, 09 Dec 2026 16:55:02 GMT",
           "category": "Conflict",
           "severity": "High"
+        },
+        {
+          "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+          "seenDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
         }
       ]
     },
@@ -274,12 +273,12 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Ukraine is active on the public watch board with 10 reports across 6 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 08:07:36 +0000",
+      "summary": "Ukraine is active on the public watch board with 9 reports across 6 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+      "seenDate": "Sun, 13 Dec 2026 19:50:40 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 6,
-      "reportCount": 10,
+      "reportCount": 9,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -291,20 +290,12 @@
       ],
       "reports": [
         {
-          "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+          "title": "Are altered allegiances affecting the Ukraine war?",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 08:07:36 +0000",
+          "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 19:50:40 +0000",
           "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 12 Dec 2026 06:02:14 GMT",
-          "category": "Infrastructure",
-          "severity": "High"
+          "severity": "Critical"
         },
         {
           "title": "Today's top news: Ukraine, Yemen, Haiti",
@@ -329,6 +320,14 @@
           "seenDate": "Wed, 09 Dec 2026 12:00:00 +0000",
           "category": "Infrastructure",
           "severity": "High"
+        },
+        {
+          "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+          "seenDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
         }
       ]
     },
@@ -341,12 +340,12 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Red Sea / Yemen is active on the public watch board with 10 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 08:05:08 +0000",
+      "summary": "Red Sea / Yemen is active on the public watch board with 9 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "seenDate": "Mon, 14 Dec 2026 00:00:00 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 4,
-      "reportCount": 10,
+      "reportCount": 9,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
@@ -356,20 +355,12 @@
       ],
       "reports": [
         {
-          "title": "2026: The year in pictures",
+          "title": "Iran war live: Araghchi says Tehran will never surrender to US pressure",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/gallery/2026/12/13/2026-the-year-in-pictures?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 08:05:08 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+          "seenDate": "Mon, 14 Dec 2026 00:00:00 +0000",
           "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "What the Houthis really want",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 06:28:21 +0000",
-          "category": "Conflict",
-          "severity": "High"
+          "severity": "Critical"
         },
         {
           "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
@@ -394,6 +385,79 @@
           "seenDate": "Wed, 02 Dec 2026 12:00:00 +0000",
           "category": "Conflict",
           "severity": "Critical"
+        },
+        {
+          "title": "November Trends and December Alerts 2026",
+          "sourceName": "International Crisis Group",
+          "sourceUrl": "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026",
+          "seenDate": "Mon, 30 Nov 2026 14:21:19 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        }
+      ]
+    },
+    {
+      "title": "Somalia: high-signal conflict watch",
+      "location": "Somalia",
+      "coords": [
+        45.3,
+        5.2
+      ],
+      "category": "Conflict",
+      "severity": "Critical",
+      "summary": "Somalia is active on the public watch board with 8 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+      "seenDate": "Sun, 13 Dec 2026 21:59:16 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 4,
+      "reportCount": 8,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "International Crisis Group",
+        "UN News - Global perspective Human stories",
+        "UN OCHA (Humanitarian)"
+      ],
+      "reports": [
+        {
+          "title": "Somalia relaunches its national airline after a 35-year hiatus",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 21:59:16 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Somalia relaunches national airline after 35-year absence from the skies",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+          "seenDate": "Sun, 13 Dec 2026 16:58:28 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/todays-top-news-somalia-occupied-palestinian-territory-democratic-republic-congo-cerf",
+          "seenDate": "Tue, 08 Dec 2026 18:10:24 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+          "seenDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
+          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+          "seenDate": "Fri, 04 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "High"
         }
       ]
     },
@@ -525,70 +589,6 @@
       ]
     },
     {
-      "title": "Somalia: high-signal conflict watch",
-      "location": "Somalia",
-      "coords": [
-        45.3,
-        5.2
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Somalia is active on the public watch board with 6 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.unocha.org/news/todays-top-news-somalia-occupied-palestinian-territory-democratic-republic-congo-cerf",
-      "seenDate": "Tue, 08 Dec 2026 18:10:24 +0000",
-      "sourceName": "UN OCHA (Humanitarian)",
-      "sourceCount": 3,
-      "reportCount": 6,
-      "confidence": "High Signal",
-      "sources": [
-        "International Crisis Group",
-        "UN News - Global perspective Human stories",
-        "UN OCHA (Humanitarian)"
-      ],
-      "reports": [
-        {
-          "title": "Today's top news: Somalia, Occupied Palestinian Territory, Democratic Republic of the Congo, CERF allocation",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/todays-top-news-somalia-occupied-palestinian-territory-democratic-republic-congo-cerf",
-          "seenDate": "Tue, 08 Dec 2026 18:10:24 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-          "seenDate": "Tue, 08 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-          "seenDate": "Fri, 04 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "The U.S. Backpedals in Somalia",
-          "sourceName": "International Crisis Group",
-          "sourceUrl": "https://www.crisisgroup.org/pod/africa/somalia/us-backpedals-somalia",
-          "seenDate": "Fri, 04 Dec 2026 11:37:08 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-          "seenDate": "Wed, 02 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        }
-      ]
-    },
-    {
       "title": "Sahel: high-signal conflict watch",
       "location": "Sahel",
       "coords": [
@@ -658,29 +658,20 @@
         -72.3,
         18.9
       ],
-      "category": "Military Hotspots",
+      "category": "Conflict",
       "severity": "Critical",
-      "summary": "Haiti is active on the public watch board with 3 reports across 3 sources. Category is currently assessed as Military Hotspots.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 04:18:59 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 3,
-      "reportCount": 3,
+      "summary": "Haiti is active on the public watch board with 2 reports across 2 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "seenDate": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "sourceName": "UN News - Global perspective Human stories",
+      "sourceCount": 2,
+      "reportCount": 2,
       "confidence": "Corroborated",
       "sources": [
-        "Al Jazeera",
         "International Crisis Group",
         "UN News - Global perspective Human stories"
       ],
       "reports": [
-        {
-          "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 04:18:59 +0000",
-          "category": "Military Hotspots",
-          "severity": "Critical"
-        },
         {
           "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
           "sourceName": "UN News - Global perspective Human stories",
@@ -820,45 +811,6 @@
       ]
     },
     {
-      "title": "Lebanon / Israel Border: corroborated conflict signal",
-      "location": "Lebanon / Israel Border",
-      "coords": [
-        35.7,
-        33.2
-      ],
-      "category": "Uprisings/Protests",
-      "severity": "High",
-      "summary": "Lebanon / Israel Border is active on the public watch board with 2 reports across 2 sources. Category is currently assessed as Uprisings/Protests.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "seenDate": "Sun, 13 Dec 2026 06:25:30 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 2,
-      "reportCount": 2,
-      "confidence": "Corroborated",
-      "sources": [
-        "Al Jazeera",
-        "UN News - Global perspective Human stories"
-      ],
-      "reports": [
-        {
-          "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-          "seenDate": "Sun, 13 Dec 2026 06:25:30 +0000",
-          "category": "Uprisings/Protests",
-          "severity": "High"
-        },
-        {
-          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-          "seenDate": "Tue, 01 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
-    },
-    {
       "title": "Venezuela / Guyana: corroborated conflict signal",
       "location": "Venezuela / Guyana",
       "coords": [
@@ -896,6 +848,36 @@
           "severity": "High"
         }
       ]
+    },
+    {
+      "title": "Lebanon / Israel Border: public conflict signal",
+      "location": "Lebanon / Israel Border",
+      "coords": [
+        35.7,
+        33.2
+      ],
+      "category": "Conflict",
+      "severity": "High",
+      "summary": "Lebanon / Israel Border is active on the public watch board with 1 report across 1 source. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+      "seenDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "sourceName": "UN News - Global perspective Human stories",
+      "sourceCount": 1,
+      "reportCount": 1,
+      "confidence": "Single Source",
+      "sources": [
+        "UN News - Global perspective Human stories"
+      ],
+      "reports": [
+        {
+          "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+          "seenDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        }
+      ]
     }
   ],
   "source": "UN News Peace and Security, UN News Africa, International Crisis Group, BBC Africa, BBC Middle East, Al Jazeera, UN OCHA (Humanitarian), BBC World News",
@@ -907,7 +889,7 @@
       "items": 0,
       "rawItems": null,
       "error": "No API key configured (optional)",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "GDELT",
@@ -915,8 +897,8 @@
       "status": "failed",
       "items": 0,
       "rawItems": null,
-      "error": "fetch failed",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "error": "Unexpected token 'A', \"A maximum \"... is not valid JSON",
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "UN News Peace and Security",
@@ -925,7 +907,7 @@
       "items": 25,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "UN News Africa",
@@ -934,7 +916,7 @@
       "items": 21,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "International Crisis Group",
@@ -943,16 +925,16 @@
       "items": 10,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "BBC Africa",
       "kind": "conflict",
       "status": "up",
       "items": 15,
-      "rawItems": 31,
+      "rawItems": 32,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "BBC Middle East",
@@ -961,16 +943,16 @@
       "items": 22,
       "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "Al Jazeera",
       "kind": "conflict",
       "status": "up",
-      "items": 12,
+      "items": 9,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "UN OCHA (Humanitarian)",
@@ -979,16 +961,16 @@
       "items": 10,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     },
     {
       "name": "BBC World News",
       "kind": "conflict",
       "status": "up",
-      "items": 9,
-      "rawItems": 32,
+      "items": 8,
+      "rawItems": 29,
       "error": "",
-      "checkedAt": "2026-12-13T10:01:00.664Z"
+      "checkedAt": "2026-12-14T01:58:40.199Z"
     }
   ]
 }
