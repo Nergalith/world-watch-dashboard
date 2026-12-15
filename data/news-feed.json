@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-14T17:35:56.070Z",
-  "checkedAt": "2026-12-14T17:35:56.070Z",
-  "lastLiveAt": "2026-12-14T17:35:56.070Z",
+  "generatedAt": "2026-12-15T14:03:30.195Z",
+  "checkedAt": "2026-12-15T14:03:30.195Z",
+  "lastLiveAt": "2026-12-15T14:03:30.195Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,118 +10,136 @@
   ],
   "items": [
     {
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 13:35:13 +0000"
+    },
+    {
+      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 17:17:00 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 13:18:32 GMT"
     },
     {
-      "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "link": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 17:15:12 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 12:18:24 +0000"
     },
     {
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 16:42:25 +0000"
-    },
-    {
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 16:23:19 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 12:17:43 GMT"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "title": "Photographer tells stories of children’s realities in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 11:58:16 +0000"
+    },
+    {
+      "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+      "link": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 11:48:47 +0000"
+    },
+    {
+      "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+      "link": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 11:38:48 +0000"
+    },
+    {
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 16:03:02 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 11:32:52 GMT"
     },
     {
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+      "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+      "link": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 16:02:31 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 11:02:09 +0000"
     },
     {
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+      "link": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 10:47:38 +0000"
+    },
+    {
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 15:59:13 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 10:24:52 GMT"
     },
     {
-      "title": "Several killed as five-storey building collapses in DR Congo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss",
+      "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
+      "link": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 15:42:48 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 09:46:33 +0000"
     },
     {
-      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
+      "link": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 15:31:27 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 09:38:50 +0000"
     },
     {
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
-      "link": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss",
+      "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 15:18:32 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 09:19:24 +0000"
     },
     {
-      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
-      "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss",
+      "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+      "link": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 15:15:27 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 09:18:09 +0000"
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+      "link": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 08:34:38 +0000"
+    },
+    {
+      "title": "Sudan’s army bombs RSF paramilitary headquarters in Nyala",
+      "link": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 08:20:16 +0000"
+    },
+    {
+      "title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+      "link": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:12 +0000"
+    },
+    {
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 15:03:43 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 02:18:29 GMT"
     },
     {
-      "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 14:11:49 +0000"
-    },
-    {
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "title": "How India became the world's 'protest capital'",
+      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 14:11:36 GMT"
+      "publishedAt": "Tue, 15 Dec 2026 00:31:52 GMT"
     },
     {
-      "title": "Drone attack on Sudan’s capital Khartoum kills one",
-      "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 14:02:18 +0000"
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Hezbollah supporters block access to Lebanon’s central bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 13:56:38 +0000"
-    },
-    {
-      "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
-      "link": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 13:44:44 +0000"
-    },
-    {
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 12:36:25 GMT"
-    },
-    {
-      "title": "Players attack referee at a Uganda match over a decision dispute",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/players-attack-referee-at-a-uganda-match-over-a-decision-dispute?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 12:23:52 +0000"
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     },
     {
       "title": "Security Council LIVE: Ukraine under fire",
@@ -136,58 +154,40 @@
       "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
-      "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 11:58:35 +0000"
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-      "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 11:48:32 +0000"
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Israeli activist takes a stand against occupation by refusing army service",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 11:43:37 +0000"
+      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-      "link": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 11:05:12 +0000"
+      "title": "Security Council LIVE: Afghanistan in the spotlight",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+      "source": "UN News",
+      "publishedAt": "Thu, 10 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Six killed in military helicopter crash in Indonesia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 11:00:20 +0000"
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 10:55:44 GMT"
-    },
-    {
-      "title": "Why has Iran struck Kuwait’s airbase again?",
-      "link": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 10:38:50 +0000"
-    },
-    {
-      "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
-      "link": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 14 Dec 2026 10:31:36 +0000"
-    },
-    {
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 14 Dec 2026 09:19:52 GMT"
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "source": "UN News",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 19,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-14T17:35:56.070Z"
+      "checkedAt": "2026-12-15T14:03:30.195Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 13,
-      "rawItems": 22,
+      "items": 6,
+      "rawItems": 26,
       "error": "",
-      "checkedAt": "2026-12-14T17:35:56.070Z"
+      "checkedAt": "2026-12-15T14:03:30.195Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-14T17:35:56.070Z"
+      "checkedAt": "2026-12-15T14:03:30.195Z"
     }
   ]
 }
