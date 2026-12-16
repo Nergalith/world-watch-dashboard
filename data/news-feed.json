@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-16T06:59:59.893Z",
-  "checkedAt": "2026-12-16T06:59:59.893Z",
-  "lastLiveAt": "2026-12-16T06:59:59.893Z",
+  "generatedAt": "2026-12-16T18:03:09.935Z",
+  "checkedAt": "2026-12-16T18:03:09.935Z",
+  "lastLiveAt": "2026-12-16T18:03:09.935Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,52 +10,112 @@
   ],
   "items": [
     {
-      "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 16 Dec 2026 16:46:13 GMT"
+    },
+    {
+      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 06:25:22 +0000"
+      "publishedAt": "Wed, 16 Dec 2026 16:20:50 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 16:15:23 +0000"
+    },
+    {
+      "title": "International coalition appeals to church leaders to act on Palestine",
+      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 16:14:11 +0000"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 16 Dec 2026 16:02:12 GMT"
+    },
+    {
+      "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 15:42:52 +0000"
+    },
+    {
+      "title": "Gaza families struggle to survive winter as rain floods displacement tents",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 15:29:24 +0000"
+    },
+    {
+      "title": "At least two peacekeepers killed as Israeli fire hits UN post in Syria",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 14:53:16 +0000"
+    },
+    {
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 14:25:59 +0000"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT"
+    },
+    {
+      "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+      "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 14:16:44 +0000"
+    },
+    {
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 14:04:07 +0000"
+    },
+    {
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 16 Dec 2026 13:27:46 GMT"
+    },
+    {
+      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 13:09:47 +0000"
+    },
+    {
+      "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+      "link": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 12:49:57 +0000"
+    },
+    {
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 16 Dec 2026 12:36:18 +0000"
     },
     {
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 05:53:15 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 10:02:36 GMT"
     },
     {
-      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-      "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 04:49:01 +0000"
-    },
-    {
-      "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 04:21:37 +0000"
-    },
-    {
-      "title": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-      "link": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 03:06:25 +0000"
-    },
-    {
-      "title": "US Border Patrol agent charged with murder of Alex Pretti",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 02:56:01 +0000"
-    },
-    {
-      "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-      "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 02:07:14 +0000"
-    },
-    {
-      "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-      "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 01:56:16 +0000"
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 16 Dec 2026 02:42:29 GMT"
     },
     {
       "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -64,52 +124,16 @@
       "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
-      "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 01:35:40 +0000"
-    },
-    {
-      "title": "How is Sudan’s war testing regional alliances?",
-      "link": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 00:11:02 +0000"
-    },
-    {
-      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 00:07:01 GMT"
     },
     {
       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
       "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 15 Dec 2026 17:42:03 GMT"
-    },
-    {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 15 Dec 2026 17:32:27 GMT"
-    },
-    {
-      "title": "Belgium confirms raids on houses linked to DR Congo president",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 15 Dec 2026 16:49:17 GMT"
-    },
-    {
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 15 Dec 2026 14:46:47 GMT"
     },
     {
       "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
@@ -128,12 +152,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
       "source": "UN News",
       "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 15 Dec 2026 11:32:52 GMT"
     },
     {
       "title": "How India became the world's 'protest capital'",
@@ -170,24 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
       "source": "UN News",
       "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Syria’s fragile progress",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-      "source": "UN News",
-      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-      "source": "UN News",
-      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Afghanistan in the spotlight",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-      "source": "UN News",
-      "publishedAt": "Thu, 10 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 10,
+      "items": 12,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-16T06:59:59.893Z"
+      "checkedAt": "2026-12-16T18:03:09.935Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 9,
-      "rawItems": 31,
+      "items": 10,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-16T06:59:59.893Z"
+      "checkedAt": "2026-12-16T18:03:09.935Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-16T06:59:59.893Z"
+      "checkedAt": "2026-12-16T18:03:09.935Z"
     }
   ]
 }
