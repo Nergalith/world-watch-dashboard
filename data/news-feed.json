@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-17T06:09:08.700Z",
-  "checkedAt": "2026-12-17T06:09:08.700Z",
-  "lastLiveAt": "2026-12-17T06:09:08.700Z",
+  "generatedAt": "2026-12-17T13:20:36.697Z",
+  "checkedAt": "2026-12-17T13:20:36.697Z",
+  "lastLiveAt": "2026-12-17T13:20:36.697Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,28 +10,94 @@
   ],
   "items": [
     {
-      "title": "Why are the Houthis targeting Yemen’s coastguard?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+      "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+      "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 05:40:54 +0000"
+      "publishedAt": "Thu, 17 Dec 2026 12:30:24 +0000"
     },
     {
-      "title": "Former marine extradited to US over China pilot training allegations",
-      "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+      "title": "‘Streets on fire’: Political violence grips Israel for another night",
+      "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 04:47:38 +0000"
+      "publishedAt": "Thu, 17 Dec 2026 12:27:16 +0000"
     },
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 12:25:37 +0000"
+    },
+    {
+      "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+      "link": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 12:23:30 +0000"
+    },
+    {
+      "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+      "link": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 12:20:40 +0000"
+    },
+    {
+      "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 11:44:57 +0000"
+    },
+    {
+      "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+      "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 11:42:25 +0000"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 04:43:02 GMT"
+      "publishedAt": "Thu, 17 Dec 2026 10:58:14 GMT"
     },
     {
-      "title": "Arabs bear the brunt of anti-govt protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+      "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 04:17:18 +0000"
+      "publishedAt": "Thu, 17 Dec 2026 10:49:08 +0000"
+    },
+    {
+      "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+      "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 10:22:54 +0000"
+    },
+    {
+      "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+      "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 10:20:38 +0000"
+    },
+    {
+      "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 10:10:11 +0000"
+    },
+    {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 10:07:29 +0000"
+    },
+    {
+      "title": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+      "link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 17 Dec 2026 09:07:21 +0000"
+    },
+    {
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 17 Dec 2026 07:58:48 GMT"
     },
     {
       "title": "Former Bachelor Australia star pleads guilty to strangling wife",
@@ -40,28 +106,10 @@
       "publishedAt": "Thu, 17 Dec 2026 02:00:49 GMT"
     },
     {
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 01:48:50 +0000"
-    },
-    {
       "title": "Young Africans hired to play video games for Chinese players",
       "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 17 Dec 2026 01:28:36 GMT"
-    },
-    {
-      "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-      "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 01:24:52 +0000"
-    },
-    {
-      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 01:02:48 +0000"
     },
     {
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
@@ -70,70 +118,10 @@
       "publishedAt": "Thu, 17 Dec 2026 00:30:57 GMT"
     },
     {
-      "title": "Israeli attack on UN troops raises questions over Syria mission",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 00:24:27 +0000"
-    },
-    {
-      "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 00:21:08 +0000"
-    },
-    {
-      "title": "Another miserable night in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 00:07:52 +0000"
-    },
-    {
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 23:57:32 +0000"
-    },
-    {
-      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 16 Dec 2026 22:38:57 +0000"
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 22:15:30 GMT"
-    },
-    {
       "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
       "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 16 Dec 2026 21:30:21 GMT"
-    },
-    {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 16:02:12 GMT"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 14:22:58 GMT"
-    },
-    {
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 13:27:46 GMT"
     },
     {
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
       "source": "UN News",
       "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Ukraine under fire",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 12,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-17T06:09:08.700Z"
+      "checkedAt": "2026-12-17T13:20:36.697Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
-      "rawItems": 28,
+      "items": 7,
+      "rawItems": 27,
       "error": "",
-      "checkedAt": "2026-12-17T06:09:08.700Z"
+      "checkedAt": "2026-12-17T13:20:36.697Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-17T06:09:08.700Z"
+      "checkedAt": "2026-12-17T13:20:36.697Z"
     }
   ]
 }
