@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-18T09:47:13.655Z",
-  "checkedAt": "2026-12-18T09:47:13.655Z",
-  "lastLiveAt": "2026-12-18T09:47:13.655Z",
+  "generatedAt": "2026-12-18T16:20:03.540Z",
+  "checkedAt": "2026-12-18T16:20:03.540Z",
+  "lastLiveAt": "2026-12-18T16:20:03.540Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,22 +10,106 @@
   ],
   "items": [
     {
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 09:47:36 GMT"
+      "title": "Russian strike sets wooden Ukrainian church ablaze",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 16:17:39 +0000"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Argentine lawmaker tears UK flag during Falklands debate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 15:38:16 +0000"
+    },
+    {
+      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 15:33:47 +0000"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 09:30:56 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 15:16:26 GMT"
     },
     {
-      "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+      "title": "Marseille ordered to play European games in empty stadium over fan violence",
+      "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 09:12:12 +0000"
+      "publishedAt": "Fri, 18 Dec 2026 14:49:06 +0000"
+    },
+    {
+      "title": "Garbage piles up in Beirut amid Hezbollah protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 14:22:23 +0000"
+    },
+    {
+      "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 13:54:52 +0000"
+    },
+    {
+      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 13:45:57 +0000"
+    },
+    {
+      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 13:38:16 +0000"
+    },
+    {
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 12:30:46 +0000"
+    },
+    {
+      "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 12:17:57 +0000"
+    },
+    {
+      "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 12:07:17 +0000"
+    },
+    {
+      "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+      "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 12:06:21 +0000"
+    },
+    {
+      "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 12:01:00 +0000"
+    },
+    {
+      "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
+      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 11:31:50 +0000"
+    },
+    {
+      "title": "1-month-old baby dies from extreme cold in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 11:14:11 +0000"
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 10:35:35 +0000"
     },
     {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
@@ -34,58 +118,10 @@
       "publishedAt": "Fri, 18 Dec 2026 08:22:27 GMT"
     },
     {
-      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-      "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 07:57:35 +0000"
-    },
-    {
-      "title": "Expert picks apart Trump’s defence of Epstein files veto",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 07:54:49 +0000"
-    },
-    {
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 07:49:13 +0000"
-    },
-    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
-    },
-    {
-      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 07:30:34 +0000"
-    },
-    {
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 07:23:53 +0000"
-    },
-    {
-      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 06:07:13 +0000"
-    },
-    {
-      "title": "Europe’s far-right movements are gaining power. Can they work together?",
-      "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 05:06:11 +0000"
-    },
-    {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 02:02:10 GMT"
     },
     {
       "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -124,12 +160,6 @@
       "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 00:30:57 GMT"
-    },
-    {
       "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
       "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -158,36 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
       "source": "UN News",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-      "source": "UN News",
-      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "source": "UN News",
-      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "source": "UN News",
-      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-      "source": "UN News",
-      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
-      "source": "UN News",
-      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 8,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-18T09:47:13.655Z"
+      "checkedAt": "2026-12-18T16:20:03.540Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 9,
-      "rawItems": 22,
+      "items": 6,
+      "rawItems": 21,
       "error": "",
-      "checkedAt": "2026-12-18T09:47:13.655Z"
+      "checkedAt": "2026-12-18T16:20:03.540Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-18T09:47:13.655Z"
+      "checkedAt": "2026-12-18T16:20:03.540Z"
     }
   ]
 }
