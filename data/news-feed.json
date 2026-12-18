@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-18T02:27:21.572Z",
-  "checkedAt": "2026-12-18T02:27:21.572Z",
-  "lastLiveAt": "2026-12-18T02:27:21.572Z",
+  "generatedAt": "2026-12-18T09:47:13.655Z",
+  "checkedAt": "2026-12-18T09:47:13.655Z",
+  "lastLiveAt": "2026-12-18T09:47:13.655Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,88 +10,94 @@
   ],
   "items": [
     {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 09:47:36 GMT"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 09:30:56 GMT"
+    },
+    {
+      "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 09:12:12 +0000"
+    },
+    {
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 08:22:27 GMT"
+    },
+    {
+      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 07:57:35 +0000"
+    },
+    {
+      "title": "Expert picks apart Trump’s defence of Epstein files veto",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 07:54:49 +0000"
+    },
+    {
+      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 07:49:13 +0000"
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
+    },
+    {
+      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 07:30:34 +0000"
+    },
+    {
+      "title": "US military strike on boat in the Caribbean kills three people",
+      "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 07:23:53 +0000"
+    },
+    {
+      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+      "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 06:07:13 +0000"
+    },
+    {
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 05:06:11 +0000"
+    },
+    {
       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
       "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 18 Dec 2026 02:02:10 GMT"
     },
     {
-      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 01:28:51 +0000"
-    },
-    {
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 00:32:48 GMT"
+      "publishedAt": "Fri, 18 Dec 2026 01:30:09 GMT"
     },
     {
       "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
       "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 18 Dec 2026 00:17:57 GMT"
-    },
-    {
-      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 00:07:56 +0000"
-    },
-    {
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 23:57:19 GMT"
-    },
-    {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 23:22:33 GMT"
-    },
-    {
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 20:39:15 +0000"
-    },
-    {
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 20:27:04 +0000"
-    },
-    {
-      "title": "Iranian FM visits western Africa to build trade and security relations",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 20:20:31 +0000"
-    },
-    {
-      "title": "Iran attacks most tankers in single day since start of war",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 19:44:09 +0000"
-    },
-    {
-      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-      "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 17 Dec 2026 19:37:13 +0000"
-    },
-    {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 14:55:05 GMT"
     },
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -116,18 +122,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
       "source": "UN News",
       "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 07:58:48 GMT"
-    },
-    {
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 17 Dec 2026 02:00:49 GMT"
     },
     {
       "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
@@ -166,12 +160,6 @@
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 01:44:27 GMT"
-    },
-    {
       "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
       "source": "UN News",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
       "source": "UN News",
       "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -198,16 +198,16 @@
       "items": 8,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-18T02:27:21.572Z"
+      "checkedAt": "2026-12-18T09:47:13.655Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 11,
-      "rawItems": 29,
+      "items": 9,
+      "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-18T02:27:21.572Z"
+      "checkedAt": "2026-12-18T09:47:13.655Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-18T02:27:21.572Z"
+      "checkedAt": "2026-12-18T09:47:13.655Z"
     }
   ]
 }
