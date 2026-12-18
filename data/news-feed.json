@@ -1,14 +1,92 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-18T16:20:03.540Z",
-  "checkedAt": "2026-12-18T16:20:03.540Z",
-  "lastLiveAt": "2026-12-18T16:20:03.540Z",
+  "generatedAt": "2026-12-18T21:12:45.147Z",
+  "checkedAt": "2026-12-18T21:12:45.147Z",
+  "lastLiveAt": "2026-12-18T21:12:45.147Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 20:47:45 +0000"
+    },
+    {
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 20:47:38 +0000"
+    },
+    {
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 20:06:49 +0000"
+    },
+    {
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 20:06:01 +0000"
+    },
+    {
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 19:57:35 GMT"
+    },
+    {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT"
+    },
+    {
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 18:50:52 +0000"
+    },
+    {
+      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 18:46:43 +0000"
+    },
+    {
+      "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 18:45:27 +0000"
+    },
+    {
+      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 18:23:18 +0000"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 18:22:59 GMT"
+    },
+    {
+      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 17:38:45 +0000"
+    },
+    {
+      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 16:35:11 +0000"
+    },
     {
       "title": "Russian strike sets wooden Ukrainian church ablaze",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
@@ -28,12 +106,6 @@
       "publishedAt": "Fri, 18 Dec 2026 15:33:47 +0000"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 15:16:26 GMT"
-    },
-    {
       "title": "Marseille ordered to play European games in empty stadium over fan violence",
       "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
       "source": "Al Jazeera",
@@ -46,88 +118,10 @@
       "publishedAt": "Fri, 18 Dec 2026 14:22:23 +0000"
     },
     {
-      "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 13:54:52 +0000"
-    },
-    {
-      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 13:45:57 +0000"
-    },
-    {
-      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 13:38:16 +0000"
-    },
-    {
-      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
-      "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 12:30:46 +0000"
-    },
-    {
-      "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-      "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 12:17:57 +0000"
-    },
-    {
-      "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-      "link": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 12:07:17 +0000"
-    },
-    {
-      "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-      "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 12:06:21 +0000"
-    },
-    {
-      "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 12:01:00 +0000"
-    },
-    {
-      "title": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
-      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 11:31:50 +0000"
-    },
-    {
-      "title": "1-month-old baby dies from extreme cold in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 11:14:11 +0000"
-    },
-    {
-      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 10:35:35 +0000"
-    },
-    {
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 08:22:27 GMT"
-    },
-    {
       "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
       "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
-    },
-    {
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 01:30:09 GMT"
     },
     {
       "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
@@ -188,6 +182,12 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
       "source": "UN News",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "source": "UN News",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-18T16:20:03.540Z"
+      "checkedAt": "2026-12-18T21:12:45.147Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 6,
       "rawItems": 21,
       "error": "",
-      "checkedAt": "2026-12-18T16:20:03.540Z"
+      "checkedAt": "2026-12-18T21:12:45.147Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-18T16:20:03.540Z"
+      "checkedAt": "2026-12-18T21:12:45.147Z"
     }
   ]
 }
