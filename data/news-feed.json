@@ -1,14 +1,50 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-19T00:37:46.403Z",
-  "checkedAt": "2026-12-19T00:37:46.403Z",
-  "lastLiveAt": "2026-12-19T00:37:46.403Z",
+  "generatedAt": "2026-12-19T06:23:25.042Z",
+  "checkedAt": "2026-12-19T06:23:25.042Z",
+  "lastLiveAt": "2026-12-19T06:23:25.042Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 05:20:28 +0000"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 19 Dec 2026 05:13:33 GMT"
+    },
+    {
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 04:57:37 +0000"
+    },
+    {
+      "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+      "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 04:54:24 +0000"
+    },
+    {
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 19 Dec 2026 03:10:23 GMT"
+    },
+    {
+      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+      "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 02:44:29 +0000"
+    },
     {
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -40,48 +76,6 @@
       "publishedAt": "Fri, 18 Dec 2026 22:02:14 +0000"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 21:45:15 GMT"
-    },
-    {
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 21:34:12 +0000"
-    },
-    {
-      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 21:29:35 +0000"
-    },
-    {
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 20:47:45 +0000"
-    },
-    {
-      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-      "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 20:47:38 +0000"
-    },
-    {
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 20:06:49 +0000"
-    },
-    {
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 20:06:01 +0000"
-    },
-    {
       "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
       "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -92,36 +86,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 18 Dec 2026 19:55:02 GMT"
-    },
-    {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 18:50:52 +0000"
-    },
-    {
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 18:46:43 +0000"
-    },
-    {
-      "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 18:45:27 +0000"
-    },
-    {
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 18:23:18 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 17:38:45 +0000"
     },
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -188,6 +152,42 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
       "source": "UN News",
       "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Ukraine under fire",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
+      "source": "UN News",
+      "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "source": "UN News",
+      "publishedAt": "Fri, 11 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 8,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-19T00:37:46.403Z"
+      "checkedAt": "2026-12-19T06:23:25.042Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 4,
+      "items": 5,
       "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-19T00:37:46.403Z"
+      "checkedAt": "2026-12-19T06:23:25.042Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-19T00:37:46.403Z"
+      "checkedAt": "2026-12-19T06:23:25.042Z"
     }
   ]
 }
