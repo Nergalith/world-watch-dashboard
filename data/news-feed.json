@@ -1,14 +1,62 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-18T21:12:45.147Z",
-  "checkedAt": "2026-12-18T21:12:45.147Z",
-  "lastLiveAt": "2026-12-18T21:12:45.147Z",
+  "generatedAt": "2026-12-19T00:37:46.403Z",
+  "checkedAt": "2026-12-19T00:37:46.403Z",
+  "lastLiveAt": "2026-12-19T00:37:46.403Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 19 Dec 2026 00:33:50 GMT"
+    },
+    {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 23:55:31 +0000"
+    },
+    {
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 23:24:58 +0000"
+    },
+    {
+      "title": "China launches new remote sensing satellite",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 22:02:14 +0000"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 18 Dec 2026 21:45:15 GMT"
+    },
+    {
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 21:34:12 +0000"
+    },
+    {
+      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 18 Dec 2026 21:29:35 +0000"
+    },
     {
       "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
       "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
@@ -70,64 +118,10 @@
       "publishedAt": "Fri, 18 Dec 2026 18:23:18 +0000"
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 18:22:59 GMT"
-    },
-    {
       "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Fri, 18 Dec 2026 17:38:45 +0000"
-    },
-    {
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 16:35:11 +0000"
-    },
-    {
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 16:17:39 +0000"
-    },
-    {
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 15:38:16 +0000"
-    },
-    {
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 15:33:47 +0000"
-    },
-    {
-      "title": "Marseille ordered to play European games in empty stadium over fan violence",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 14:49:06 +0000"
-    },
-    {
-      "title": "Garbage piles up in Beirut amid Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 18 Dec 2026 14:22:23 +0000"
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 07:48:21 GMT"
-    },
-    {
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 18 Dec 2026 00:17:57 GMT"
     },
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -152,12 +146,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
       "source": "UN News",
       "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 16 Dec 2026 21:30:21 GMT"
     },
     {
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
       "source": "UN News",
       "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+      "source": "UN News",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "source": "UN News",
+      "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -198,16 +198,16 @@
       "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-18T21:12:45.147Z"
+      "checkedAt": "2026-12-19T00:37:46.403Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 6,
-      "rawItems": 21,
+      "items": 4,
+      "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-18T21:12:45.147Z"
+      "checkedAt": "2026-12-19T00:37:46.403Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-18T21:12:45.147Z"
+      "checkedAt": "2026-12-19T00:37:46.403Z"
     }
   ]
 }
