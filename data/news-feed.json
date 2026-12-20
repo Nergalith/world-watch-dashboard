@@ -1,14 +1,50 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-19T22:15:19.785Z",
-  "checkedAt": "2026-12-19T22:15:19.785Z",
-  "lastLiveAt": "2026-12-19T22:15:19.785Z",
+  "generatedAt": "2026-12-20T01:07:54.684Z",
+  "checkedAt": "2026-12-20T01:07:54.684Z",
+  "lastLiveAt": "2026-12-20T01:07:54.684Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Anti-govt protests erupt in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 00:04:24 +0000"
+    },
+    {
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 00:00:26 +0000"
+    },
+    {
+      "title": "Why has Nigeria’s national power grid crashed again?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 23:48:26 +0000"
+    },
+    {
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 23:46:30 +0000"
+    },
+    {
+      "title": "Iran claims the US is arming dissidents. Is it true?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 23:44:32 +0000"
+    },
+    {
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 19 Dec 2026 23:11:19 +0000"
+    },
     {
       "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
@@ -82,40 +118,10 @@
       "publishedAt": "Sat, 19 Dec 2026 17:19:35 +0000"
     },
     {
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 19 Dec 2026 16:46:55 +0000"
-    },
-    {
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 19 Dec 2026 15:59:59 GMT"
-    },
-    {
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 19 Dec 2026 15:45:05 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 19 Dec 2026 15:11:58 +0000"
-    },
-    {
-      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 19 Dec 2026 14:07:34 +0000"
-    },
-    {
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 19 Dec 2026 13:41:45 +0000"
     },
     {
       "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
@@ -182,12 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
       "source": "UN News",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: How do we make peace last?",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "source": "UN News",
-      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-19T22:15:19.785Z"
+      "checkedAt": "2026-12-20T01:07:54.684Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 5,
       "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-19T22:15:19.785Z"
+      "checkedAt": "2026-12-20T01:07:54.684Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-19T22:15:19.785Z"
+      "checkedAt": "2026-12-20T01:07:54.684Z"
     }
   ]
 }
