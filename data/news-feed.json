@@ -1,14 +1,56 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-20T18:33:00.544Z",
-  "checkedAt": "2026-12-20T18:33:00.544Z",
-  "lastLiveAt": "2026-12-20T18:33:00.544Z",
+  "generatedAt": "2026-12-20T22:30:52.198Z",
+  "checkedAt": "2026-12-20T22:30:52.198Z",
+  "lastLiveAt": "2026-12-20T22:30:52.198Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 20 Dec 2026 22:19:15 GMT"
+    },
+    {
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 21:16:55 +0000"
+    },
+    {
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 20:47:08 +0000"
+    },
+    {
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 20:40:02 +0000"
+    },
+    {
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 20:19:08 +0000"
+    },
+    {
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 20:01:23 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 18:25:29 +0000"
+    },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -70,52 +112,22 @@
       "publishedAt": "Sun, 20 Dec 2026 15:55:49 +0000"
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 20 Dec 2026 15:50:30 GMT"
-    },
-    {
       "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
       "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sun, 20 Dec 2026 15:29:28 +0000"
     },
     {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 20 Dec 2026 15:29:13 GMT"
+    },
+    {
       "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
       "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sun, 20 Dec 2026 15:16:10 +0000"
-    },
-    {
-      "title": "Explosion near Tehran kills two in suspected assassination",
-      "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 14:58:40 +0000"
-    },
-    {
-      "title": "US border security chief vows to ramp up ICE arrests next year",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 13:35:36 +0000"
-    },
-    {
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "link": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 13:05:44 +0000"
-    },
-    {
-      "title": "India cricket board says funds recovered after bank cyberattack",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 13:01:20 +0000"
-    },
-    {
-      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "link": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 12:46:41 +0000"
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -176,18 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
       "source": "UN News",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-      "source": "UN News",
-      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "source": "UN News",
-      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-20T18:33:00.544Z"
+      "checkedAt": "2026-12-20T22:30:52.198Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 6,
+      "items": 7,
       "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-20T18:33:00.544Z"
+      "checkedAt": "2026-12-20T22:30:52.198Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-20T18:33:00.544Z"
+      "checkedAt": "2026-12-20T22:30:52.198Z"
     }
   ]
 }
