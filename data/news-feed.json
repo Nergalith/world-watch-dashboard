@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-21T09:12:11.286Z",
-  "checkedAt": "2026-12-21T09:12:11.286Z",
-  "lastLiveAt": "2026-12-21T09:12:11.286Z",
+  "generatedAt": "2026-12-21T19:08:22.582Z",
+  "checkedAt": "2026-12-21T19:08:22.582Z",
+  "lastLiveAt": "2026-12-21T19:08:22.582Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,46 +10,136 @@
   ],
   "items": [
     {
-      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-      "link": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+      "title": "Will Benjamin Netanyahu be able to make a comeback?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 08:37:50 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 18:41:17 +0000"
     },
     {
-      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
-      "link": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+      "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 08:28:59 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 18:26:21 +0000"
     },
     {
-      "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 08:24:17 +0000"
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 21 Dec 2026 17:47:35 GMT"
     },
     {
-      "title": "Iran’s security establishment is taking over rationing and losing cover",
-      "link": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+      "title": "Sudan gold mine collapse kills at least 30 people",
+      "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 08:03:43 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 17:32:06 +0000"
     },
     {
-      "title": "China confirms three MERS cases to WHO",
-      "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+      "title": "Russia accused of involvement in deadly Serbia factory blasts",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 07:58:16 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 17:08:05 +0000"
     },
     {
-      "title": "How Israel turned Jordan’s water scarcity into political dependency",
-      "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+      "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 07:58:14 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 16:51:09 +0000"
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "title": "France’s foreign minister briefly visits Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 16:47:53 +0000"
+    },
+    {
+      "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 16:08:03 +0000"
+    },
+    {
+      "title": "At least three killed after Israel shells UNRWA building in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 16:01:21 +0000"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 21 Dec 2026 15:54:41 GMT"
+    },
+    {
+      "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 15:48:12 +0000"
+    },
+    {
+      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 14:34:22 +0000"
+    },
+    {
+      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+      "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 13:40:58 +0000"
+    },
+    {
+      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+      "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 13:24:24 +0000"
+    },
+    {
+      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "link": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 13:13:56 +0000"
+    },
+    {
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 21 Dec 2026 13:08:30 GMT"
+    },
+    {
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 21 Dec 2026 12:47:35 GMT"
+    },
+    {
+      "title": "French FM enters Gaza, calls on Israel to lift blockade",
+      "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 12:12:28 +0000"
+    },
+    {
+      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 12:12:28 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 11:59:08 +0000"
+    },
+    {
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 21 Dec 2026 06:32:34 GMT"
+      "publishedAt": "Mon, 21 Dec 2026 09:41:29 GMT"
     },
     {
       "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
@@ -64,58 +154,16 @@
       "publishedAt": "Mon, 21 Dec 2026 05:29:11 GMT"
     },
     {
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 21 Dec 2026 05:14:59 GMT"
-    },
-    {
       "title": "China detains 60 people in diseased pork scandal",
       "link": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 21 Dec 2026 05:06:46 GMT"
     },
     {
-      "title": "Israel suspected in Iranian scientist assassination",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 04:47:03 +0000"
-    },
-    {
-      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 04:34:18 +0000"
-    },
-    {
-      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-      "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 03:41:30 +0000"
-    },
-    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 21 Dec 2026 03:20:39 GMT"
-    },
-    {
-      "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 02:25:07 +0000"
-    },
-    {
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 21 Dec 2026 02:09:25 GMT"
-    },
-    {
-      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 00:51:23 +0000"
     },
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
@@ -130,18 +178,6 @@
       "publishedAt": "Mon, 21 Dec 2026 00:12:22 GMT"
     },
     {
-      "title": "Iran war live: IRGC threatens to break US blockade ‘whenever we decide’",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Students narrowly escape university fire in Hama, Syria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 23:46:22 +0000"
-    },
-    {
       "title": "Storm to cause 'problems with Christmas travel' in the US",
       "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -152,42 +188,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 20 Dec 2026 16:23:27 GMT"
-    },
-    {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "source": "UN News",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "source": "UN News",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-      "source": "UN News",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-      "source": "UN News",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "source": "UN News",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "source": "UN News",
-      "publishedAt": "Thu, 17 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-21T09:12:11.286Z"
+      "checkedAt": "2026-12-21T19:08:22.582Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 11,
-      "rawItems": 25,
+      "items": 13,
+      "rawItems": 33,
       "error": "",
-      "checkedAt": "2026-12-21T09:12:11.286Z"
+      "checkedAt": "2026-12-21T19:08:22.582Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-21T09:12:11.286Z"
+      "checkedAt": "2026-12-21T19:08:22.582Z"
     }
   ]
 }
