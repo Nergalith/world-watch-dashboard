@@ -1,14 +1,38 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-20T22:30:52.198Z",
-  "checkedAt": "2026-12-20T22:30:52.198Z",
-  "lastLiveAt": "2026-12-20T22:30:52.198Z",
+  "generatedAt": "2026-12-21T02:16:26.371Z",
+  "checkedAt": "2026-12-21T02:16:26.371Z",
+  "lastLiveAt": "2026-12-21T02:16:26.371Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 00:51:23 +0000"
+    },
+    {
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 23:46:22 +0000"
+    },
+    {
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 20 Dec 2026 23:32:15 +0000"
+    },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -88,46 +112,10 @@
       "publishedAt": "Sun, 20 Dec 2026 16:23:27 GMT"
     },
     {
-      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "link": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 16:17:54 +0000"
-    },
-    {
-      "title": "Fourth baby dies from severe cold in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 16:02:09 +0000"
-    },
-    {
-      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 15:57:23 +0000"
-    },
-    {
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "link": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 15:55:49 +0000"
-    },
-    {
-      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 15:29:28 +0000"
-    },
-    {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 20 Dec 2026 15:29:13 GMT"
-    },
-    {
-      "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 20 Dec 2026 15:16:10 +0000"
     },
     {
       "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
       "source": "UN News",
       "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "source": "UN News",
+      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "source": "UN News",
+      "publishedAt": "Wed, 16 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-20T22:30:52.198Z"
+      "checkedAt": "2026-12-21T02:16:26.371Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 7,
       "rawItems": 22,
       "error": "",
-      "checkedAt": "2026-12-20T22:30:52.198Z"
+      "checkedAt": "2026-12-21T02:16:26.371Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-20T22:30:52.198Z"
+      "checkedAt": "2026-12-21T02:16:26.371Z"
     }
   ]
 }
