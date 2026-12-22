@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-22T16:54:42.006Z",
-  "checkedAt": "2026-12-22T16:54:42.006Z",
-  "lastLiveAt": "2026-12-22T16:54:42.006Z",
+  "generatedAt": "2026-12-22T22:05:47.815Z",
+  "checkedAt": "2026-12-22T22:05:47.815Z",
+  "lastLiveAt": "2026-12-22T22:05:47.815Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,34 +10,88 @@
   ],
   "items": [
     {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 22 Dec 2026 21:32:03 GMT"
+    },
+    {
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 21:31:52 +0000"
+    },
+    {
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 21:09:30 +0000"
+    },
+    {
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 20:57:23 +0000"
+    },
+    {
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 20:27:52 +0000"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 22 Dec 2026 20:04:03 GMT"
+    },
+    {
+      "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 20:01:27 +0000"
+    },
+    {
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 19:40:30 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 19:39:23 +0000"
+    },
+    {
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 18:29:48 +0000"
+    },
+    {
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 22 Dec 2026 17:38:10 GMT"
+    },
+    {
+      "title": "Israeli attacks kill five Palestinians across Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 22 Dec 2026 17:15:14 +0000"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 22 Dec 2026 17:11:51 GMT"
+    },
+    {
       "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
       "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Tue, 22 Dec 2026 16:35:18 +0000"
-    },
-    {
-      "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 15:50:33 +0000"
-    },
-    {
-      "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 15:22:51 +0000"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 15:18:27 GMT"
-    },
-    {
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 15:06:08 +0000"
     },
     {
       "title": "China and EU criticise US move to restrict AI chip exports",
@@ -46,52 +100,10 @@
       "publishedAt": "Tue, 22 Dec 2026 14:38:28 GMT"
     },
     {
-      "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-      "link": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 14:37:56 +0000"
-    },
-    {
       "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 22 Dec 2026 14:07:48 GMT"
-    },
-    {
-      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-      "link": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 13:45:41 +0000"
-    },
-    {
-      "title": "Israeli drone strike kills three in central Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 13:36:01 +0000"
-    },
-    {
-      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 13:31:45 +0000"
-    },
-    {
-      "title": "China warns the US over threats to Cuba. What can it do?",
-      "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 13:05:01 +0000"
-    },
-    {
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 13:00:55 +0000"
-    },
-    {
-      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-      "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 12:58:29 +0000"
     },
     {
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -104,30 +116,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 22 Dec 2026 12:47:13 GMT"
-    },
-    {
-      "title": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-      "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 12:13:59 +0000"
-    },
-    {
-      "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 12:12:33 +0000"
-    },
-    {
-      "title": "China decries US disruption of its Latin America ties after visas revoked",
-      "link": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 22 Dec 2026 11:45:55 +0000"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 11:40:09 GMT"
     },
     {
       "title": "India bans foreigners from joining anti-government protests",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 21 Dec 2026 06:24:40 GMT"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 20 Dec 2026 16:23:27 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 14,
+      "items": 10,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-22T16:54:42.006Z"
+      "checkedAt": "2026-12-22T22:05:47.815Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 14,
-      "rawItems": 28,
+      "items": 16,
+      "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-22T16:54:42.006Z"
+      "checkedAt": "2026-12-22T22:05:47.815Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-22T16:54:42.006Z"
+      "checkedAt": "2026-12-22T22:05:47.815Z"
     }
   ]
 }
