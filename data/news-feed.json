@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-23T17:55:51.846Z",
-  "checkedAt": "2026-12-23T17:55:51.846Z",
-  "lastLiveAt": "2026-12-23T17:55:51.846Z",
+  "generatedAt": "2026-12-23T23:09:33.599Z",
+  "checkedAt": "2026-12-23T23:09:33.599Z",
+  "lastLiveAt": "2026-12-23T23:09:33.599Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,10 +10,100 @@
   ],
   "items": [
     {
-      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 22:32:54 +0000"
+    },
+    {
+      "title": "South Korean students protest ousting of Supreme Court chief justice",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 21:43:40 +0000"
+    },
+    {
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 21:43:13 +0000"
+    },
+    {
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 21:34:45 +0000"
+    },
+    {
+      "title": "Beirut port blast: Are victims’ families closer to justice?",
+      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 21:33:30 +0000"
+    },
+    {
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 21:33:27 +0000"
+    },
+    {
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 20:45:07 +0000"
+    },
+    {
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 20:42:49 +0000"
+    },
+    {
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 20:29:35 +0000"
+    },
+    {
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:07 +0000"
+    },
+    {
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 19:50:40 +0000"
+    },
+    {
+      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+      "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 19:34:01 +0000"
+    },
+    {
+      "title": "Six killed in South Africa by lightning strike during football match",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 19:19:48 +0000"
+    },
+    {
+      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 19:10:14 +0000"
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT"
+    },
+    {
+      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+      "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 18:39:31 +0000"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -22,82 +112,16 @@
       "publishedAt": "Wed, 23 Dec 2026 16:54:36 GMT"
     },
     {
-      "title": "People in Lebanon adapt to protests and road closures",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 16:38:11 +0000"
-    },
-    {
-      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 16:34:23 +0000"
-    },
-    {
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 16:12:58 +0000"
-    },
-    {
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 15:52:23 +0000"
-    },
-    {
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 15:43:05 +0000"
-    },
-    {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
-      "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 15:03:08 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 14:16:50 +0000"
-    },
-    {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 23 Dec 2026 14:08:12 GMT"
-    },
-    {
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 13:53:39 +0000"
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 13:37:26 GMT"
-    },
-    {
-      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-      "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 12:58:12 +0000"
-    },
-    {
-      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 12:55:20 +0000"
     },
     {
       "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
@@ -142,12 +166,6 @@
       "publishedAt": "Tue, 22 Dec 2026 07:35:32 GMT"
     },
     {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 06:00:17 GMT"
-    },
-    {
       "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
       "source": "UN News",
@@ -170,24 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "source": "UN News",
-      "publishedAt": "Sun, 20 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "source": "UN News",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "source": "UN News",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 11,
+      "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-23T17:55:51.846Z"
+      "checkedAt": "2026-12-23T23:09:33.599Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 9,
-      "rawItems": 27,
+      "items": 8,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-23T17:55:51.846Z"
+      "checkedAt": "2026-12-23T23:09:33.599Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-23T17:55:51.846Z"
+      "checkedAt": "2026-12-23T23:09:33.599Z"
     }
   ]
 }
