@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-23T10:19:07.922Z",
-  "checkedAt": "2026-12-23T10:19:07.922Z",
-  "lastLiveAt": "2026-12-23T10:19:07.922Z",
+  "generatedAt": "2026-12-23T17:55:51.846Z",
+  "checkedAt": "2026-12-23T17:55:51.846Z",
+  "lastLiveAt": "2026-12-23T17:55:51.846Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,94 +10,100 @@
   ],
   "items": [
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 10:15:38 GMT"
+      "publishedAt": "Wed, 23 Dec 2026 16:54:36 GMT"
     },
     {
-      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "People in Lebanon adapt to protests and road closures",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 09:22:23 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 16:38:11 +0000"
     },
     {
-      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 08:33:21 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 16:34:23 +0000"
     },
     {
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 07:55:25 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 16:12:58 +0000"
     },
     {
-      "title": "Pakistan launches deadly air raids on Afghanistan",
-      "link": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 07:05:53 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 15:52:23 +0000"
     },
     {
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "title": "Iran’s strategy for a wider war and building economic resilience",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 06:49:52 +0000"
-    },
-    {
-      "title": "Mexican fisherman says SpaceX is hurting his catch",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 06:43:04 +0000"
-    },
-    {
-      "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-      "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 06:18:09 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 15:43:05 +0000"
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 06:15:28 GMT"
+      "publishedAt": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
-      "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
-      "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+      "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 06:07:12 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 15:03:08 +0000"
     },
     {
-      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-      "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 05:14:58 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 14:16:50 +0000"
     },
     {
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 01:49:45 +0000"
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 23 Dec 2026 14:08:12 GMT"
     },
     {
-      "title": "Anti-Eisenkot government protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+      "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 01:48:47 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 13:53:39 +0000"
     },
     {
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 01:20:45 +0000"
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 23 Dec 2026 13:37:26 GMT"
     },
     {
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+      "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 01:08:42 +0000"
+      "publishedAt": "Wed, 23 Dec 2026 12:58:12 +0000"
+    },
+    {
+      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 12:55:20 +0000"
+    },
+    {
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "source": "UN News",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -110,30 +116,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 22 Dec 2026 20:04:03 GMT"
-    },
-    {
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 17:38:10 GMT"
-    },
-    {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 17:11:51 GMT"
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 12:57:35 GMT"
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 12:47:13 GMT"
     },
     {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
@@ -166,18 +148,6 @@
       "publishedAt": "Tue, 22 Dec 2026 06:00:17 GMT"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 02:55:57 GMT"
-    },
-    {
-      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Mon, 21 Dec 2026 17:38:19 GMT"
-    },
-    {
       "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
       "source": "UN News",
@@ -188,6 +158,36 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+      "source": "UN News",
+      "publishedAt": "Sun, 20 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "source": "UN News",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "source": "UN News",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 11,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-23T10:19:07.922Z"
+      "checkedAt": "2026-12-23T17:55:51.846Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 15,
-      "rawItems": 37,
+      "items": 9,
+      "rawItems": 27,
       "error": "",
-      "checkedAt": "2026-12-23T10:19:07.922Z"
+      "checkedAt": "2026-12-23T17:55:51.846Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-23T10:19:07.922Z"
+      "checkedAt": "2026-12-23T17:55:51.846Z"
     }
   ]
 }
