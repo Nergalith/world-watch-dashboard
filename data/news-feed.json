@@ -1,14 +1,68 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-23T23:09:33.599Z",
-  "checkedAt": "2026-12-23T23:09:33.599Z",
-  "lastLiveAt": "2026-12-23T23:09:33.599Z",
+  "generatedAt": "2026-12-24T03:24:11.677Z",
+  "checkedAt": "2026-12-24T03:24:11.677Z",
+  "lastLiveAt": "2026-12-24T03:24:11.677Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 02:10:17 +0000"
+    },
+    {
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 01:12:41 +0000"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 00:39:29 GMT"
+    },
+    {
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 00:30:20 +0000"
+    },
+    {
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 00:01:20 +0000"
+    },
+    {
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 23 Dec 2026 23:54:02 GMT"
+    },
+    {
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 23:36:16 +0000"
+    },
+    {
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 23 Dec 2026 23:23:27 +0000"
+    },
     {
       "title": "Chile shuts down major copper mine amid environmental contamination crisis",
       "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
@@ -76,34 +130,10 @@
       "publishedAt": "Wed, 23 Dec 2026 19:50:40 +0000"
     },
     {
-      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
-      "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 19:34:01 +0000"
-    },
-    {
-      "title": "Six killed in South Africa by lightning strike during football match",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 19:19:48 +0000"
-    },
-    {
-      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 19:10:14 +0000"
-    },
-    {
       "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT"
-    },
-    {
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 18:39:31 +0000"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -124,6 +154,12 @@
       "publishedAt": "Wed, 23 Dec 2026 14:08:12 GMT"
     },
     {
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "source": "UN News",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
+    },
+    {
       "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
       "source": "UN News",
@@ -134,12 +170,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 22 Dec 2026 22:17:03 GMT"
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 20:04:03 GMT"
     },
     {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
@@ -154,40 +184,10 @@
       "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "India bans foreigners from joining anti-government protests",
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 07:46:08 GMT"
-    },
-    {
       "title": "Inside the fight to stop Ebola spreading in DR Congo",
       "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 22 Dec 2026 07:35:32 GMT"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Famine projected in three areas of South Sudan by March",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 18,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-23T23:09:33.599Z"
+      "checkedAt": "2026-12-24T03:24:11.677Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 8,
       "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-23T23:09:33.599Z"
+      "checkedAt": "2026-12-24T03:24:11.677Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-23T23:09:33.599Z"
+      "checkedAt": "2026-12-24T03:24:11.677Z"
     }
   ]
 }
