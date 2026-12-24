@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-24T03:24:11.677Z",
-  "checkedAt": "2026-12-24T03:24:11.677Z",
-  "lastLiveAt": "2026-12-24T03:24:11.677Z",
+  "generatedAt": "2026-12-24T11:38:19.326Z",
+  "checkedAt": "2026-12-24T11:38:19.326Z",
+  "lastLiveAt": "2026-12-24T11:38:19.326Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,130 +10,124 @@
   ],
   "items": [
     {
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 02:10:17 +0000"
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 11:15:33 GMT"
     },
     {
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 10:53:36 GMT"
+    },
+    {
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 01:12:41 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 10:46:42 +0000"
+    },
+    {
+      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 10:44:22 +0000"
+    },
+    {
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 10:34:32 +0000"
+    },
+    {
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 08:57:40 +0000"
+    },
+    {
+      "title": "Suicide attack kills several at funeral in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 08:46:50 +0000"
+    },
+    {
+      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 08:25:13 +0000"
+    },
+    {
+      "title": "Church vandalised ahead of Christmas in Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 08:22:59 +0000"
+    },
+    {
+      "title": "South Korean students protest against chief justice’s impeachment",
+      "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 08:07:24 +0000"
+    },
+    {
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 07:46:27 +0000"
+    },
+    {
+      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 07:41:07 +0000"
+    },
+    {
+      "title": "Why I find little comfort in the Christmas truce in Ukraine",
+      "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 06:46:27 +0000"
+    },
+    {
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 06:29:52 +0000"
+    },
+    {
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 05:45:04 +0000"
+    },
+    {
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 05:21:14 +0000"
     },
     {
       "title": "US and China agree to extend trade truce by six months",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 00:39:29 GMT"
+      "publishedAt": "Thu, 24 Dec 2026 04:50:47 GMT"
     },
     {
-      "title": "US and China extend trade truce by 6 months, Trump administration says",
-      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 00:30:20 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 04:36:40 +0000"
     },
     {
-      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 00:01:20 +0000"
-    },
-    {
-      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 03:46:57 +0000"
     },
     {
       "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 23 Dec 2026 23:54:02 GMT"
-    },
-    {
-      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 23:36:16 +0000"
-    },
-    {
-      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 23:23:27 +0000"
-    },
-    {
-      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-      "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 22:32:54 +0000"
-    },
-    {
-      "title": "South Korean students protest ousting of Supreme Court chief justice",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 21:43:40 +0000"
-    },
-    {
-      "title": "International force to deploy to Gaza by February: Board of Peace official",
-      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 21:43:13 +0000"
-    },
-    {
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 21:34:45 +0000"
-    },
-    {
-      "title": "Beirut port blast: Are victims’ families closer to justice?",
-      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 21:33:30 +0000"
-    },
-    {
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 21:33:27 +0000"
-    },
-    {
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 20:45:07 +0000"
-    },
-    {
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 20:42:49 +0000"
-    },
-    {
-      "title": "Is Iran’s influence in the Middle East waning?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 20:29:35 +0000"
-    },
-    {
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 20:01:07 +0000"
-    },
-    {
-      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-      "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 23 Dec 2026 19:50:40 +0000"
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 18:43:15 GMT"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -166,12 +160,6 @@
       "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 22:17:03 GMT"
-    },
-    {
       "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "source": "UN News",
@@ -184,10 +172,22 @@
       "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     },
     {
-      "title": "Inside the fight to stop Ebola spreading in DR Congo",
-      "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 22 Dec 2026 07:35:32 GMT"
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 18,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-24T03:24:11.677Z"
+      "checkedAt": "2026-12-24T11:38:19.326Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 8,
-      "rawItems": 28,
+      "items": 7,
+      "rawItems": 29,
       "error": "",
-      "checkedAt": "2026-12-24T03:24:11.677Z"
+      "checkedAt": "2026-12-24T11:38:19.326Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-24T03:24:11.677Z"
+      "checkedAt": "2026-12-24T11:38:19.326Z"
     }
   ]
 }
