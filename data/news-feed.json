@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-24T11:38:19.326Z",
-  "checkedAt": "2026-12-24T11:38:19.326Z",
-  "lastLiveAt": "2026-12-24T11:38:19.326Z",
+  "generatedAt": "2026-12-24T18:52:26.866Z",
+  "checkedAt": "2026-12-24T18:52:26.866Z",
+  "lastLiveAt": "2026-12-24T18:52:26.866Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,142 +10,136 @@
   ],
   "items": [
     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 11:15:33 GMT"
+      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 18:38:02 +0000"
     },
     {
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 18:08:52 GMT"
+    },
+    {
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 18:01:52 +0000"
+    },
+    {
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 17:38:04 +0000"
+    },
+    {
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 10:53:36 GMT"
-    },
-    {
-      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 10:46:42 +0000"
-    },
-    {
-      "title": "International Stabilisation Force to deploy in Gaza by February",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 10:44:22 +0000"
-    },
-    {
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 10:34:32 +0000"
-    },
-    {
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 08:57:40 +0000"
-    },
-    {
-      "title": "Suicide attack kills several at funeral in Pakistan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 08:46:50 +0000"
-    },
-    {
-      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 08:25:13 +0000"
-    },
-    {
-      "title": "Church vandalised ahead of Christmas in Syria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 08:22:59 +0000"
-    },
-    {
-      "title": "South Korean students protest against chief justice’s impeachment",
-      "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 08:07:24 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 17:14:35 GMT"
     },
     {
       "title": "Can India challenge China’s manufacturing dominance?",
       "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 07:46:27 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 17:00:00 +0000"
     },
     {
-      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
-      "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 07:41:07 +0000"
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT"
     },
     {
-      "title": "Why I find little comfort in the Christmas truce in Ukraine",
-      "link": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 06:46:27 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 16:04:11 +0000"
     },
     {
-      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 06:29:52 +0000"
+      "title": "Why talk of US military action against Cuba is growing",
+      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 15:55:15 GMT"
     },
     {
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 05:45:04 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 15:55:10 +0000"
     },
     {
-      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 05:21:14 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 15:00:34 +0000"
+    },
+    {
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 14:39:19 +0000"
+    },
+    {
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 14:36:36 +0000"
     },
     {
       "title": "US and China agree to extend trade truce by six months",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 04:50:47 GMT"
+      "publishedAt": "Thu, 24 Dec 2026 14:25:11 GMT"
     },
     {
-      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 04:36:40 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 14:19:26 +0000"
     },
     {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+      "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 03:46:57 +0000"
+      "publishedAt": "Thu, 24 Dec 2026 13:54:46 +0000"
     },
     {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 13:00:19 +0000"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 23:54:02 GMT"
+      "publishedAt": "Thu, 24 Dec 2026 12:52:12 GMT"
+    },
+    {
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 12:22:55 GMT"
+    },
+    {
+      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 12:00:14 +0000"
+    },
+    {
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 11:43:44 +0000"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 23 Dec 2026 16:54:36 GMT"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 14:08:12 GMT"
     },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -188,6 +182,12 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-24T11:38:19.326Z"
+      "checkedAt": "2026-12-24T18:52:26.866Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 7,
-      "rawItems": 29,
+      "items": 8,
+      "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-24T11:38:19.326Z"
+      "checkedAt": "2026-12-24T18:52:26.866Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-24T11:38:19.326Z"
+      "checkedAt": "2026-12-24T18:52:26.866Z"
     }
   ]
 }
