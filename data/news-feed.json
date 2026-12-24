@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-24T18:52:26.866Z",
-  "checkedAt": "2026-12-24T18:52:26.866Z",
-  "lastLiveAt": "2026-12-24T18:52:26.866Z",
+  "generatedAt": "2026-12-24T23:32:29.652Z",
+  "checkedAt": "2026-12-24T23:32:29.652Z",
+  "lastLiveAt": "2026-12-24T23:32:29.652Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,76 @@
   ],
   "items": [
     {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 23:14:29 GMT"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 22:55:49 GMT"
+    },
+    {
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 21:29:16 +0000"
+    },
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 20:56:02 GMT"
+    },
+    {
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 20:24:59 +0000"
+    },
+    {
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 20:19:29 +0000"
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 19:53:56 GMT"
+    },
+    {
+      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 19:36:19 +0000"
+    },
+    {
+      "title": "Why talk of US military action against Cuba is growing",
+      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 19:30:36 GMT"
+    },
+    {
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 24 Dec 2026 19:28:18 +0000"
+    },
+    {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
+    },
+    {
       "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
       "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Thu, 24 Dec 2026 18:38:02 +0000"
-    },
-    {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 18:08:52 GMT"
     },
     {
       "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
@@ -58,12 +118,6 @@
       "publishedAt": "Thu, 24 Dec 2026 16:04:11 +0000"
     },
     {
-      "title": "Why talk of US military action against Cuba is growing",
-      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 15:55:15 GMT"
-    },
-    {
       "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
       "source": "Al Jazeera",
@@ -92,54 +146,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 24 Dec 2026 14:25:11 GMT"
-    },
-    {
-      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 14:19:26 +0000"
-    },
-    {
-      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-      "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 13:54:46 +0000"
-    },
-    {
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 13:00:19 +0000"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 12:52:12 GMT"
-    },
-    {
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 12:22:55 GMT"
-    },
-    {
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 12:00:14 +0000"
-    },
-    {
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 24 Dec 2026 11:43:44 +0000"
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 23 Dec 2026 16:54:36 GMT"
     },
     {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
@@ -182,12 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -198,16 +198,16 @@
       "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-24T18:52:26.866Z"
+      "checkedAt": "2026-12-24T23:32:29.652Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 8,
+      "items": 9,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-24T18:52:26.866Z"
+      "checkedAt": "2026-12-24T23:32:29.652Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-24T18:52:26.866Z"
+      "checkedAt": "2026-12-24T23:32:29.652Z"
     }
   ]
 }
