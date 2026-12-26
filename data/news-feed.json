@@ -1,14 +1,38 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T19:27:03.389Z",
-  "checkedAt": "2026-12-26T19:27:03.389Z",
-  "lastLiveAt": "2026-12-26T19:27:03.389Z",
+  "generatedAt": "2026-12-26T23:43:44.080Z",
+  "checkedAt": "2026-12-26T23:43:44.080Z",
+  "lastLiveAt": "2026-12-26T23:43:44.080Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 23:05:52 +0000"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 21:38:10 GMT"
+    },
+    {
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 21:37:24 +0000"
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 21:25:48 +0000"
+    },
     {
       "title": "Can the US block China’s access to AI chips?",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
@@ -94,40 +118,10 @@
       "publishedAt": "Sat, 26 Dec 2026 14:30:37 +0000"
     },
     {
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 13:13:59 +0000"
-    },
-    {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT"
-    },
-    {
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 13:00:57 +0000"
-    },
-    {
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 12:38:46 +0000"
-    },
-    {
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 12:17:42 +0000"
-    },
-    {
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 11:35:49 +0000"
     },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
@@ -188,6 +182,12 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
       "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+      "source": "UN News",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 11,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T19:27:03.389Z"
+      "checkedAt": "2026-12-26T23:43:44.080Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 15,
-      "rawItems": 30,
+      "items": 16,
+      "rawItems": 31,
       "error": "",
-      "checkedAt": "2026-12-26T19:27:03.389Z"
+      "checkedAt": "2026-12-26T23:43:44.080Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T19:27:03.389Z"
+      "checkedAt": "2026-12-26T23:43:44.080Z"
     }
   ]
 }
