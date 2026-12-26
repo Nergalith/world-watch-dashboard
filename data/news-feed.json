@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T14:56:45.358Z",
-  "checkedAt": "2026-12-26T14:56:45.358Z",
-  "lastLiveAt": "2026-12-26T14:56:45.358Z",
+  "generatedAt": "2026-12-26T19:27:03.389Z",
+  "checkedAt": "2026-12-26T19:27:03.389Z",
+  "lastLiveAt": "2026-12-26T19:27:03.389Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,88 @@
   ],
   "items": [
     {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "title": "Can the US block China’s access to AI chips?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 14:30:37 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 19:04:00 +0000"
+    },
+    {
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
+    },
+    {
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 18:44:12 +0000"
+    },
+    {
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 17:54:47 +0000"
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 17:10:46 GMT"
+    },
+    {
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 16:55:29 +0000"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 13:50:26 GMT"
+      "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT"
+    },
+    {
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 16:39:26 +0000"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
+    },
+    {
+      "title": "Ukrainian war widow joins border guards after husband’s death",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 15:27:40 +0000"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT"
+    },
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 15:12:08 GMT"
+    },
+    {
+      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 15:04:20 +0000"
+    },
+    {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 14:30:37 +0000"
     },
     {
       "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
@@ -28,7 +100,7 @@
       "publishedAt": "Sat, 26 Dec 2026 13:13:59 +0000"
     },
     {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT"
@@ -58,64 +130,10 @@
       "publishedAt": "Sat, 26 Dec 2026 11:35:49 +0000"
     },
     {
-      "title": "China says US must ‘stop threatening Cuba’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 10:24:52 +0000"
-    },
-    {
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 09:48:32 +0000"
-    },
-    {
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 09:35:41 +0000"
-    },
-    {
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 09:08:28 +0000"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 08:34:20 GMT"
-    },
-    {
-      "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
-      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 07:55:15 +0000"
-    },
-    {
-      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 07:22:36 +0000"
-    },
-    {
       "title": "Al Jazeera network banned from operating in Pakistan",
       "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 07:05:51 GMT"
-    },
-    {
-      "title": "Humiliation is a pillar of Zionism",
-      "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 07:00:34 +0000"
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 06:26:45 +0000"
     },
     {
       "title": "Japan's defence minister admits failures over soldier's death",
@@ -128,12 +146,6 @@
       "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 25 Dec 2026 16:09:00 GMT"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 25 Dec 2026 14:55:53 GMT"
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -176,18 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
       "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "source": "UN News",
-      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "source": "UN News",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,28 +195,28 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 14,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T14:56:45.358Z"
+      "checkedAt": "2026-12-26T19:27:03.389Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 12,
-      "rawItems": 28,
+      "items": 15,
+      "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T14:56:45.358Z"
+      "checkedAt": "2026-12-26T19:27:03.389Z"
     },
     {
       "name": "UN News",
       "kind": "news",
       "status": "up",
-      "items": 30,
+      "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T14:56:45.358Z"
+      "checkedAt": "2026-12-26T19:27:03.389Z"
     }
   ]
 }
