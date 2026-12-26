@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T01:16:39.897Z",
-  "checkedAt": "2026-12-26T01:16:39.897Z",
-  "lastLiveAt": "2026-12-26T01:16:39.897Z",
+  "generatedAt": "2026-12-26T07:24:49.430Z",
+  "checkedAt": "2026-12-26T07:24:49.430Z",
+  "lastLiveAt": "2026-12-26T07:24:49.430Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,64 +10,94 @@
   ],
   "items": [
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 07:05:51 GMT"
+    },
+    {
+      "title": "Humiliation is a pillar of Zionism",
+      "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 07:00:34 +0000"
+    },
+    {
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 06:26:45 +0000"
+    },
+    {
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 06:09:11 +0000"
+    },
+    {
+      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 05:32:04 +0000"
+    },
+    {
+      "title": "US warship spotted near Cuba as military tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 05:16:38 +0000"
+    },
+    {
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 05:10:00 GMT"
+    },
+    {
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 01:15:47 GMT"
+      "publishedAt": "Sat, 26 Dec 2026 04:59:12 GMT"
     },
     {
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 04:19:01 +0000"
     },
     {
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 22:13:39 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 03:26:31 +0000"
     },
     {
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+      "title": "Families in DR Congo grieve over Christmas after deadly floods",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 20:51:52 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 02:48:15 +0000"
     },
     {
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "title": "US warship spotted off Cuban coast as fears of a strike grow",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 20:18:38 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 02:38:16 +0000"
     },
     {
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 20:12:52 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 01:27:27 +0000"
     },
     {
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 19:45:43 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 01:08:32 +0000"
     },
     {
-      "title": "Israeli strikes leave widespread destruction across Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 19:15:44 +0000"
-    },
-    {
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 18:18:20 +0000"
-    },
-    {
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 17:51:58 +0000"
+      "publishedAt": "Sat, 26 Dec 2026 01:01:03 +0000"
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -76,34 +106,10 @@
       "publishedAt": "Fri, 25 Dec 2026 16:09:00 GMT"
     },
     {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 15:10:00 +0000"
-    },
-    {
-      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 15:02:20 +0000"
-    },
-    {
       "title": "Why are tensions high between the US and Cuba right now?",
       "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 25 Dec 2026 14:55:53 GMT"
-    },
-    {
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 14:29:32 +0000"
-    },
-    {
-      "title": "China launches remote-sensing satellites",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 25 Dec 2026 14:28:11 +0000"
     },
     {
       "title": "China warns of global economic chaos over US chip law",
@@ -142,24 +148,6 @@
       "publishedAt": "Thu, 24 Dec 2026 19:53:56 GMT"
     },
     {
-      "title": "Why talk of US military action against Cuba is growing",
-      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 19:30:36 GMT"
-    },
-    {
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 19:16:27 GMT"
-    },
-    {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 16:58:08 GMT"
-    },
-    {
       "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
@@ -188,6 +176,18 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
       "source": "UN News",
       "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "source": "UN News",
+      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 12,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T01:16:39.897Z"
+      "checkedAt": "2026-12-26T07:24:49.430Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 11,
-      "rawItems": 23,
+      "items": 10,
+      "rawItems": 24,
       "error": "",
-      "checkedAt": "2026-12-26T01:16:39.897Z"
+      "checkedAt": "2026-12-26T07:24:49.430Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T01:16:39.897Z"
+      "checkedAt": "2026-12-26T07:24:49.430Z"
     }
   ]
 }
