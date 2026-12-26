@@ -1,14 +1,104 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T07:24:49.430Z",
-  "checkedAt": "2026-12-26T07:24:49.430Z",
-  "lastLiveAt": "2026-12-26T07:24:49.430Z",
+  "generatedAt": "2026-12-26T14:56:45.358Z",
+  "checkedAt": "2026-12-26T14:56:45.358Z",
+  "lastLiveAt": "2026-12-26T14:56:45.358Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 14:30:37 +0000"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 13:50:26 GMT"
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 13:13:59 +0000"
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT"
+    },
+    {
+      "title": "What to expect as Serbia heads to key presidential election?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 13:00:57 +0000"
+    },
+    {
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 12:38:46 +0000"
+    },
+    {
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 12:17:42 +0000"
+    },
+    {
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 11:35:49 +0000"
+    },
+    {
+      "title": "China says US must ‘stop threatening Cuba’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 10:24:52 +0000"
+    },
+    {
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 09:48:32 +0000"
+    },
+    {
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 09:35:41 +0000"
+    },
+    {
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 09:08:28 +0000"
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 26 Dec 2026 08:34:20 GMT"
+    },
+    {
+      "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
+      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 07:55:15 +0000"
+    },
+    {
+      "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 07:22:36 +0000"
+    },
     {
       "title": "Al Jazeera network banned from operating in Pakistan",
       "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
@@ -28,76 +118,10 @@
       "publishedAt": "Sat, 26 Dec 2026 06:26:45 +0000"
     },
     {
-      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 06:09:11 +0000"
-    },
-    {
-      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-      "link": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 05:32:04 +0000"
-    },
-    {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 05:16:38 +0000"
-    },
-    {
-      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "title": "Japan's defence minister admits failures over soldier's death",
       "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 05:10:00 GMT"
-    },
-    {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 04:59:12 GMT"
-    },
-    {
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 04:19:01 +0000"
-    },
-    {
-      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 03:26:31 +0000"
-    },
-    {
-      "title": "Families in DR Congo grieve over Christmas after deadly floods",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 02:48:15 +0000"
-    },
-    {
-      "title": "US warship spotted off Cuban coast as fears of a strike grow",
-      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 02:38:16 +0000"
-    },
-    {
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-      "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 01:27:27 +0000"
-    },
-    {
-      "title": "Israeli military officer tells class to shoot four-year-old children",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 01:08:32 +0000"
-    },
-    {
-      "title": "Iranians mark Christmas amid war and economic hardship",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 01:01:03 +0000"
     },
     {
       "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -164,30 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "source": "UN News",
       "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "source": "UN News",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Famine projected in three areas of South Sudan by March",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "source": "UN News",
-      "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 12,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
-      "rawItems": 24,
+      "items": 12,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 30,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     }
   ]
 }

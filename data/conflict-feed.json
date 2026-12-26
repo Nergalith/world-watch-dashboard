@@ -1,139 +1,141 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T07:24:49.430Z",
-  "checkedAt": "2026-12-26T07:24:49.430Z",
-  "lastLiveAt": "2026-12-26T07:24:49.430Z",
+  "generatedAt": "2026-12-26T14:56:45.358Z",
+  "checkedAt": "2026-12-26T14:56:45.358Z",
+  "lastLiveAt": "2026-12-26T14:56:45.358Z",
   "statusLabel": "Live public feeds",
-  "liveItemCount": 131,
+  "liveItemCount": 133,
   "events": [
     {
-      "title": "Israel / Gaza: high-signal conflict watch",
-      "location": "Israel / Gaza",
+      "title": "Taiwan Strait: high-signal conflict watch",
+      "location": "Taiwan Strait",
       "coords": [
-        34.45,
-        31.45
+        121,
+        24
       ],
-      "category": "Conflict",
+      "category": "Uprisings/Protests",
       "severity": "Critical",
-      "summary": "Israel / Gaza is active on the public watch board with 16 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 07:00:34 +0000",
+      "summary": "Taiwan Strait is active on the public watch board with 16 reports across 7 sources. Category is currently assessed as Uprisings/Protests.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 10:25:09 +0000",
       "sourceName": "Al Jazeera",
-      "sourceCount": 4,
+      "sourceCount": 7,
       "reportCount": 16,
       "confidence": "High Signal",
       "sources": [
         "Al Jazeera",
-        "BBC Middle East",
-        "International Crisis Group",
-        "UN News - Global perspective Human stories"
-      ],
-      "reports": [
-        {
-          "title": "Humiliation is a pillar of Zionism",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 07:00:34 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 05:01:44 +0000",
-          "category": "Military Hotspots",
-          "severity": "High"
-        },
-        {
-          "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 04:53:51 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Israeli military officer tells class to shoot four-year-old children",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 01:08:32 +0000",
-          "category": "Military Hotspots",
-          "severity": "High"
-        },
-        {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Wed, 23 Dec 2026 15:26:37 GMT",
-          "category": "Military Hotspots",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "Ukraine: high-signal conflict watch",
-      "location": "Ukraine",
-      "coords": [
-        36.23,
-        49.99
-      ],
-      "category": "Uprisings/Protests",
-      "severity": "Critical",
-      "summary": "Ukraine is active on the public watch board with 14 reports across 5 sources. Category is currently assessed as Uprisings/Protests.",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Sat, 26 Dec 2026 04:59:12 GMT",
-      "sourceName": "BBC World News",
-      "sourceCount": 5,
-      "reportCount": 14,
-      "confidence": "High Signal",
-      "sources": [
-        "Al Jazeera",
         "BBC Africa",
+        "BBC Middle East",
         "BBC World News",
+        "International Crisis Group",
         "UN News - Global perspective Human stories",
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
         {
-          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-          "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Sat, 26 Dec 2026 04:59:12 GMT",
+          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 10:25:09 +0000",
           "category": "Uprisings/Protests",
-          "severity": "Critical"
+          "severity": "High"
         },
         {
-          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "title": "China says US must ‘stop threatening Cuba’",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 03:26:31 +0000",
-          "category": "Military Hotspots",
-          "severity": "Critical"
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 10:24:52 +0000",
+          "category": "Infrastructure",
+          "severity": "High"
         },
         {
-          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 01:27:27 +0000",
-          "category": "Military Hotspots",
-          "severity": "Critical"
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 08:46:41 +0000",
+          "category": "Infrastructure",
+          "severity": "High"
         },
         {
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "title": "China warns of global economic chaos over US chip law",
           "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Fri, 25 Dec 2026 16:09:00 GMT",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Fri, 25 Dec 2026 14:01:20 GMT",
+          "category": "Infrastructure",
+          "severity": "Critical"
+        },
+        {
+          "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Thu, 24 Dec 2026 06:01:20 GMT",
+          "category": "Infrastructure",
+          "severity": "High"
+        }
+      ]
+    },
+    {
+      "title": "Sudan: high-signal conflict watch",
+      "location": "Sudan",
+      "coords": [
+        30.2,
+        15.7
+      ],
+      "category": "Conflict",
+      "severity": "Critical",
+      "summary": "Sudan is active on the public watch board with 14 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 09:48:32 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 4,
+      "reportCount": 14,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "BBC Africa",
+        "UN News - Global perspective Human stories",
+        "UN OCHA (Humanitarian)"
+      ],
+      "reports": [
+        {
+          "title": "What’s happening along the Sudan-Ethiopia border?",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 09:48:32 +0000",
           "category": "Conflict",
           "severity": "High"
         },
         {
-          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-          "seenDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-          "category": "Uprisings/Protests",
+          "title": "Sudan says Ethiopia ‘aggression’ through RSF is a ‘declaration of war’",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 07:55:15 +0000",
+          "category": "Conflict",
           "severity": "Critical"
+        },
+        {
+          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+          "seenDate": "Thu, 24 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
+          "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+          "seenDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "As famine is projected in parts of South Sudan, drought pushes Lafon communities to the brink",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/famine-projected-parts-south-sudan-drought-pushes-lafon-communities-brink",
+          "seenDate": "Mon, 21 Dec 2026 16:44:16 +0000",
+          "category": "Conflict",
+          "severity": "High"
         }
       ]
     },
@@ -147,8 +149,8 @@
       "category": "Conflict",
       "severity": "Critical",
       "summary": "Democratic Republic of Congo is active on the public watch board with 14 reports across 4 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 02:48:15 +0000",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 11:35:49 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 4,
       "reportCount": 14,
@@ -161,10 +163,10 @@
       ],
       "reports": [
         {
-          "title": "Families in DR Congo grieve over Christmas after deadly floods",
+          "title": "Ebola death toll surpasses 7,000 in DR Congo",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 02:48:15 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 11:35:49 +0000",
           "category": "Conflict",
           "severity": "High"
         },
@@ -199,6 +201,71 @@
           "seenDate": "Fri, 18 Dec 2026 13:01:22 +0000",
           "category": "Conflict",
           "severity": "High"
+        }
+      ]
+    },
+    {
+      "title": "Israel / Gaza: high-signal conflict watch",
+      "location": "Israel / Gaza",
+      "coords": [
+        34.45,
+        31.45
+      ],
+      "category": "Conflict",
+      "severity": "Critical",
+      "summary": "Israel / Gaza is active on the public watch board with 14 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 13:13:59 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 4,
+      "reportCount": 14,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "BBC Middle East",
+        "International Crisis Group",
+        "UN News - Global perspective Human stories"
+      ],
+      "reports": [
+        {
+          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 13:13:59 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
+        },
+        {
+          "title": "Humiliation is a pillar of Zionism",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 07:00:34 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Wed, 23 Dec 2026 15:26:37 GMT",
+          "category": "Military Hotspots",
+          "severity": "High"
+        },
+        {
+          "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Wed, 23 Dec 2026 13:44:37 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Mon, 21 Dec 2026 22:44:35 GMT",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
         }
       ]
     },
@@ -268,132 +335,66 @@
       ]
     },
     {
-      "title": "Taiwan Strait: high-signal conflict watch",
-      "location": "Taiwan Strait",
+      "title": "Ukraine: high-signal conflict watch",
+      "location": "Ukraine",
       "coords": [
-        121,
-        24
+        36.23,
+        49.99
       ],
-      "category": "Infrastructure",
+      "category": "Military Hotspots",
       "severity": "Critical",
-      "summary": "Taiwan Strait is active on the public watch board with 13 reports across 6 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Fri, 25 Dec 2026 14:01:20 GMT",
+      "summary": "Ukraine is active on the public watch board with 13 reports across 4 sources. Category is currently assessed as Military Hotspots.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Sat, 26 Dec 2026 13:50:26 GMT",
       "sourceName": "BBC World News",
-      "sourceCount": 6,
+      "sourceCount": 4,
       "reportCount": 13,
       "confidence": "High Signal",
       "sources": [
         "BBC Africa",
-        "BBC Middle East",
         "BBC World News",
-        "International Crisis Group",
         "UN News - Global perspective Human stories",
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
         {
-          "title": "China warns of global economic chaos over US chip law",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
           "sourceName": "BBC World News",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Fri, 25 Dec 2026 14:01:20 GMT",
-          "category": "Infrastructure",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 26 Dec 2026 13:50:26 GMT",
+          "category": "Military Hotspots",
           "severity": "Critical"
         },
         {
-          "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 24 Dec 2026 06:01:20 GMT",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Kenya: A safe place to live with dignity, a chance to start over",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/kenya-safe-place-live-dignity-chance-start-over",
-          "seenDate": "Wed, 23 Dec 2026 21:35:35 +0000",
-          "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Buzz off! Swarm of bees stops game in Benin",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Mon, 21 Dec 2026 13:11:29 GMT",
-          "category": "Infrastructure",
-          "severity": "Critical"
-        },
-        {
-          "title": "Young Africans hired to play video games for Chinese players",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 17 Dec 2026 01:28:36 GMT",
-          "category": "Infrastructure",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "Sudan: high-signal conflict watch",
-      "location": "Sudan",
-      "coords": [
-        30.2,
-        15.7
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Sudan is active on the public watch board with 12 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "seenDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "sourceName": "UN News - Global perspective Human stories",
-      "sourceCount": 3,
-      "reportCount": 12,
-      "confidence": "High Signal",
-      "sources": [
-        "BBC Africa",
-        "UN News - Global perspective Human stories",
-        "UN OCHA (Humanitarian)"
-      ],
-      "reports": [
-        {
-          "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-          "seenDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-          "seenDate": "Wed, 23 Dec 2026 12:00:00 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "As famine is projected in parts of South Sudan, drought pushes Lafon communities to the brink",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/famine-projected-parts-south-sudan-drought-pushes-lafon-communities-brink",
-          "seenDate": "Mon, 21 Dec 2026 16:44:16 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Sudan’s people “cannot afford another year of war”, UN deputy relief chief tells Security Council",
-          "sourceName": "UN OCHA (Humanitarian)",
-          "sourceUrl": "https://www.unocha.org/news/sudans-people-cannot-afford-another-year-war-un-deputy-relief-chief-tells-security-council",
-          "seenDate": "Mon, 21 Dec 2026 15:50:28 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Famine projected in three areas of South Sudan by March",
-          "sourceName": "UN News - Global perspective Human stories",
-          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-          "seenDate": "Mon, 21 Dec 2026 12:00:00 +0000",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 26 Dec 2026 13:05:14 GMT",
           "category": "Uprisings/Protests",
+          "severity": "Critical"
+        },
+        {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "sourceName": "BBC World News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Fri, 25 Dec 2026 16:09:00 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+          "sourceName": "UN News - Global perspective Human stories",
+          "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+          "seenDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+          "category": "Uprisings/Protests",
+          "severity": "Critical"
+        },
+        {
+          "title": "Ukraine: Keeping the stove lit in a home away from home",
+          "sourceName": "UN OCHA (Humanitarian)",
+          "sourceUrl": "https://www.unocha.org/news/ukraine-keeping-stove-lit-home-away-home",
+          "seenDate": "Tue, 22 Dec 2026 14:23:48 +0000",
+          "category": "Conflict",
           "severity": "High"
         }
       ]
@@ -405,11 +406,11 @@
         35.7,
         33.2
       ],
-      "category": "Conflict",
+      "category": "Infrastructure",
       "severity": "Critical",
-      "summary": "Lebanon / Israel Border is active on the public watch board with 9 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 06:09:11 +0000",
+      "summary": "Lebanon / Israel Border is active on the public watch board with 9 reports across 3 sources. Category is currently assessed as Infrastructure.",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 07:22:36 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 3,
       "reportCount": 9,
@@ -421,11 +422,11 @@
       ],
       "reports": [
         {
-          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+          "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 06:09:11 +0000",
-          "category": "Conflict",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 07:22:36 +0000",
+          "category": "Infrastructure",
           "severity": "High"
         },
         {
@@ -469,12 +470,12 @@
         2.5,
         15.6
       ],
-      "category": "Infrastructure",
+      "category": "Military Hotspots",
       "severity": "Critical",
-      "summary": "Sahel is active on the public watch board with 6 reports across 3 sources. Category is currently assessed as Infrastructure.",
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "seenDate": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "sourceName": "UN News - Global perspective Human stories",
+      "summary": "Sahel is active on the public watch board with 6 reports across 3 sources. Category is currently assessed as Military Hotspots.",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "seenDate": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "sourceName": "BBC Africa",
       "sourceCount": 3,
       "reportCount": 6,
       "confidence": "High Signal",
@@ -485,19 +486,19 @@
       ],
       "reports": [
         {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "sourceName": "BBC Africa",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Sat, 26 Dec 2026 08:34:20 GMT",
+          "category": "Military Hotspots",
+          "severity": "High"
+        },
+        {
           "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
           "sourceName": "UN News - Global perspective Human stories",
           "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169073",
           "seenDate": "Thu, 24 Dec 2026 12:00:00 +0000",
           "category": "Infrastructure",
-          "severity": "High"
-        },
-        {
-          "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-          "sourceName": "BBC Africa",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Wed, 23 Dec 2026 16:21:39 GMT",
-          "category": "Conflict",
           "severity": "High"
         },
         {
@@ -590,69 +591,6 @@
       ]
     },
     {
-      "title": "Iran: high-signal conflict watch",
-      "location": "Iran",
-      "coords": [
-        53.7,
-        32.4
-      ],
-      "category": "Conflict",
-      "severity": "Critical",
-      "summary": "Iran is active on the public watch board with 6 reports across 2 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 06:26:45 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 2,
-      "reportCount": 6,
-      "confidence": "High Signal",
-      "sources": [
-        "Al Jazeera",
-        "BBC Middle East"
-      ],
-      "reports": [
-        {
-          "title": "War and inflation define uncertain future prospects for Iranians",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 06:26:45 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Iranians mark Christmas amid war and economic hardship",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 01:01:03 +0000",
-          "category": "Conflict",
-          "severity": "Critical"
-        },
-        {
-          "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Wed, 23 Dec 2026 13:54:28 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Tue, 22 Dec 2026 06:00:17 GMT",
-          "category": "Conflict",
-          "severity": "High"
-        },
-        {
-          "title": "Desperate appeals from women on death row in Iran after protests",
-          "sourceName": "BBC Middle East",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
-          "seenDate": "Thu, 26 Nov 2026 06:01:58 GMT",
-          "category": "Uprisings/Protests",
-          "severity": "High"
-        }
-      ]
-    },
-    {
       "title": "Pakistan / Afghanistan: high-signal conflict watch",
       "location": "Pakistan / Afghanistan",
       "coords": [
@@ -661,19 +599,28 @@
       ],
       "category": "Conflict",
       "severity": "Critical",
-      "summary": "Pakistan / Afghanistan is active on the public watch board with 5 reports across 3 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "seenDate": "Sat, 26 Dec 2026 07:05:51 GMT",
-      "sourceName": "BBC World News",
-      "sourceCount": 3,
-      "reportCount": 5,
+      "summary": "Pakistan / Afghanistan is active on the public watch board with 6 reports across 4 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 11:50:13 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 4,
+      "reportCount": 6,
       "confidence": "High Signal",
       "sources": [
+        "Al Jazeera",
         "BBC World News",
         "International Crisis Group",
         "UN OCHA (Humanitarian)"
       ],
       "reports": [
+        {
+          "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 11:50:13 +0000",
+          "category": "Conflict",
+          "severity": "High"
+        },
         {
           "title": "Al Jazeera network banned from operating in Pakistan",
           "sourceName": "BBC World News",
@@ -705,14 +652,69 @@
           "seenDate": "Wed, 23 Dec 2026 17:51:47 +0000",
           "category": "Conflict",
           "severity": "High"
+        }
+      ]
+    },
+    {
+      "title": "Iran: high-signal conflict watch",
+      "location": "Iran",
+      "coords": [
+        53.7,
+        32.4
+      ],
+      "category": "Conflict",
+      "severity": "Critical",
+      "summary": "Iran is active on the public watch board with 5 reports across 2 sources. Category is currently assessed as Conflict.",
+      "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 06:26:45 +0000",
+      "sourceName": "Al Jazeera",
+      "sourceCount": 2,
+      "reportCount": 5,
+      "confidence": "High Signal",
+      "sources": [
+        "Al Jazeera",
+        "BBC Middle East"
+      ],
+      "reports": [
+        {
+          "title": "War and inflation define uncertain future prospects for Iranians",
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 06:26:45 +0000",
+          "category": "Conflict",
+          "severity": "Critical"
         },
         {
-          "title": "On Our Radar",
-          "sourceName": "International Crisis Group",
-          "sourceUrl": "https://www.crisisgroup.org/sco/global/our-radar",
-          "seenDate": "Thu, 17 Dec 2026 23:00:00 +0000",
+          "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Wed, 23 Dec 2026 13:54:28 GMT",
           "category": "Conflict",
           "severity": "High"
+        },
+        {
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Tue, 22 Dec 2026 06:00:17 GMT",
+          "category": "Conflict",
+          "severity": "High"
+        },
+        {
+          "title": "Desperate appeals from women on death row in Iran after protests",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Thu, 26 Nov 2026 06:01:58 GMT",
+          "category": "Uprisings/Protests",
+          "severity": "High"
+        },
+        {
+          "title": "Iran killed her teenage daughter - now she is facing up to the regime",
+          "sourceName": "BBC Middle East",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c3qjn8117kwjo?at_medium=RSS&at_campaign=rss",
+          "seenDate": "Mon, 02 Nov 2026 06:00:54 GMT",
+          "category": "Conflict",
+          "severity": "Critical"
         }
       ]
     },
@@ -764,8 +766,8 @@
       "category": "Conflict",
       "severity": "Critical",
       "summary": "Iraq is active on the public watch board with 2 reports across 2 sources. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 00:28:49 +0000",
+      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 12:38:46 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 2,
       "reportCount": 2,
@@ -776,10 +778,10 @@
       ],
       "reports": [
         {
-          "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+          "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 00:28:49 +0000",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 12:38:46 +0000",
           "category": "Conflict",
           "severity": "High"
         },
@@ -858,8 +860,8 @@
       "category": "Conflict",
       "severity": "High",
       "summary": "Korean Peninsula is active on the public watch board with 1 report across 1 source. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 05:32:04 +0000",
+      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+      "seenDate": "Sat, 26 Dec 2026 14:30:37 +0000",
       "sourceName": "Al Jazeera",
       "sourceCount": 1,
       "reportCount": 1,
@@ -869,40 +871,10 @@
       ],
       "reports": [
         {
-          "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+          "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
           "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 05:32:04 +0000",
-          "category": "Conflict",
-          "severity": "High"
-        }
-      ]
-    },
-    {
-      "title": "South China Sea: public conflict signal",
-      "location": "South China Sea",
-      "coords": [
-        114.2,
-        12.2
-      ],
-      "category": "Conflict",
-      "severity": "High",
-      "summary": "South China Sea is active on the public watch board with 1 report across 1 source. Category is currently assessed as Conflict.",
-      "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-      "seenDate": "Sat, 26 Dec 2026 03:30:33 +0000",
-      "sourceName": "Al Jazeera",
-      "sourceCount": 1,
-      "reportCount": 1,
-      "confidence": "Single Source",
-      "sources": [
-        "Al Jazeera"
-      ],
-      "reports": [
-        {
-          "title": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-          "sourceName": "Al Jazeera",
-          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-          "seenDate": "Sat, 26 Dec 2026 03:30:33 +0000",
+          "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
+          "seenDate": "Sat, 26 Dec 2026 14:30:37 +0000",
           "category": "Conflict",
           "severity": "High"
         }
@@ -918,7 +890,7 @@
       "items": 0,
       "rawItems": null,
       "error": "No API key configured (optional)",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "GDELT",
@@ -927,7 +899,7 @@
       "items": 0,
       "rawItems": null,
       "error": "HTTP 429",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "UN News Peace and Security",
@@ -936,7 +908,7 @@
       "items": 27,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "UN News Africa",
@@ -945,7 +917,7 @@
       "items": 25,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "International Crisis Group",
@@ -954,16 +926,16 @@
       "items": 10,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "BBC Africa",
       "kind": "conflict",
       "status": "up",
       "items": 16,
-      "rawItems": 35,
+      "rawItems": 34,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "BBC Middle East",
@@ -972,7 +944,7 @@
       "items": 25,
       "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "Al Jazeera",
@@ -981,7 +953,7 @@
       "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "UN OCHA (Humanitarian)",
@@ -990,16 +962,16 @@
       "items": 9,
       "rawItems": 10,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     },
     {
       "name": "BBC World News",
       "kind": "conflict",
       "status": "up",
-      "items": 6,
-      "rawItems": 24,
+      "items": 8,
+      "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-26T07:24:49.430Z"
+      "checkedAt": "2026-12-26T14:56:45.358Z"
     }
   ]
 }
