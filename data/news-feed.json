@@ -1,14 +1,44 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-27T18:55:12.848Z",
-  "checkedAt": "2026-12-27T18:55:12.848Z",
-  "lastLiveAt": "2026-12-27T18:55:12.848Z",
+  "generatedAt": "2026-12-27T22:56:13.666Z",
+  "checkedAt": "2026-12-27T22:56:13.666Z",
+  "lastLiveAt": "2026-12-27T22:56:13.666Z",
   "sources": [
     "Al Jazeera",
     "BBC",
     "UN News"
   ],
   "items": [
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 21:08:48 GMT"
+    },
+    {
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 20:50:19 +0000"
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 20:37:26 +0000"
+    },
+    {
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 19:27:35 +0000"
+    },
+    {
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 19:20:39 +0000"
+    },
     {
       "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
@@ -52,7 +82,7 @@
       "publishedAt": "Sun, 27 Dec 2026 16:31:03 +0000"
     },
     {
-      "title": "Russian attacks kill at least 12 across Ukraine",
+      "title": "Russian attacks kill at least 13 across Ukraine",
       "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sun, 27 Dec 2026 16:30:35 +0000"
@@ -88,30 +118,6 @@
       "publishedAt": "Sun, 27 Dec 2026 14:54:31 +0000"
     },
     {
-      "title": "Israeli forces bombard several areas of southern Syria",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 13:09:16 +0000"
-    },
-    {
-      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 13:07:15 +0000"
-    },
-    {
-      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 13:03:18 +0000"
-    },
-    {
-      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-      "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 12:35:57 +0000"
-    },
-    {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -122,12 +128,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
       "source": "UN News",
       "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 11:34:26 +0000"
     },
     {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -166,12 +166,6 @@
       "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 13:05:14 GMT"
-    },
-    {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
       "source": "UN News",
@@ -188,6 +182,12 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
       "source": "UN News",
       "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "source": "UN News",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-27T18:55:12.848Z"
+      "checkedAt": "2026-12-27T22:56:13.666Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 10,
       "rawItems": 24,
       "error": "",
-      "checkedAt": "2026-12-27T18:55:12.848Z"
+      "checkedAt": "2026-12-27T22:56:13.666Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-27T18:55:12.848Z"
+      "checkedAt": "2026-12-27T22:56:13.666Z"
     }
   ]
 }
