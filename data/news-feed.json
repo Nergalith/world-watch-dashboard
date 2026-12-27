@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-27T05:55:49.286Z",
-  "checkedAt": "2026-12-27T05:55:49.286Z",
-  "lastLiveAt": "2026-12-27T05:55:49.286Z",
+  "generatedAt": "2026-12-27T13:30:53.227Z",
+  "checkedAt": "2026-12-27T13:30:53.227Z",
+  "lastLiveAt": "2026-12-27T13:30:53.227Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,88 +10,94 @@
   ],
   "items": [
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 13:09:16 +0000"
+    },
+    {
+      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 13:07:15 +0000"
+    },
+    {
+      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 13:03:18 +0000"
+    },
+    {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sun, 27 Dec 2026 05:17:18 GMT"
+      "publishedAt": "Sun, 27 Dec 2026 12:53:59 GMT"
     },
     {
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 04:11:01 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 12:35:57 +0000"
     },
     {
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 03:21:40 +0000"
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 12:01:12 GMT"
     },
     {
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 03:11:59 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 11:34:26 +0000"
     },
     {
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 02:30:37 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 11:24:35 +0000"
     },
     {
-      "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
-      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 01:53:44 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 11:16:44 +0000"
     },
     {
-      "title": "Clashes erupt at anti-government protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 01:37:04 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 11:11:06 +0000"
     },
     {
-      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 11:09:07 +0000"
     },
     {
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 23:53:03 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 09:41:08 +0000"
     },
     {
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 23:26:07 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 09:15:20 +0000"
     },
     {
-      "title": "How Europe’s security organisation narrowly avoided a breakdown",
-      "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 23:05:52 +0000"
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 08:33:11 GMT"
     },
     {
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 21:37:24 +0000"
-    },
-    {
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 21:25:48 +0000"
-    },
-    {
-      "title": "Can the US block China’s access to AI chips?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 19:04:00 +0000"
+      "publishedAt": "Sun, 27 Dec 2026 08:23:42 +0000"
     },
     {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -182,12 +188,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 24 Dec 2026 19:53:56 GMT"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "source": "UN News",
-      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 12,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-27T05:55:49.286Z"
+      "checkedAt": "2026-12-27T13:30:53.227Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 15,
-      "rawItems": 31,
+      "items": 17,
+      "rawItems": 33,
       "error": "",
-      "checkedAt": "2026-12-27T05:55:49.286Z"
+      "checkedAt": "2026-12-27T13:30:53.227Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-27T05:55:49.286Z"
+      "checkedAt": "2026-12-27T13:30:53.227Z"
     }
   ]
 }
