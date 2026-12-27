@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-26T23:43:44.080Z",
-  "checkedAt": "2026-12-26T23:43:44.080Z",
-  "lastLiveAt": "2026-12-26T23:43:44.080Z",
+  "generatedAt": "2026-12-27T05:55:49.286Z",
+  "checkedAt": "2026-12-27T05:55:49.286Z",
+  "lastLiveAt": "2026-12-27T05:55:49.286Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,70 @@
   ],
   "items": [
     {
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 05:17:18 GMT"
+    },
+    {
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 04:11:01 +0000"
+    },
+    {
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 03:21:40 +0000"
+    },
+    {
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 03:11:59 +0000"
+    },
+    {
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 02:30:37 +0000"
+    },
+    {
+      "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 01:53:44 +0000"
+    },
+    {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 01:37:04 +0000"
+    },
+    {
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 23:53:03 +0000"
+    },
+    {
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 26 Dec 2026 23:26:07 +0000"
+    },
+    {
       "title": "How Europe’s security organisation narrowly avoided a breakdown",
       "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sat, 26 Dec 2026 23:05:52 +0000"
-    },
-    {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 21:38:10 GMT"
     },
     {
       "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
@@ -46,28 +100,10 @@
       "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 18:44:12 +0000"
-    },
-    {
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 17:54:47 +0000"
-    },
-    {
       "title": "Why are tensions high between the US and Cuba right now?",
       "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 17:10:46 GMT"
-    },
-    {
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 16:55:29 +0000"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -76,22 +112,10 @@
       "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 16:39:26 +0000"
-    },
-    {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
-    },
-    {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 15:27:40 +0000"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -104,18 +128,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 15:12:08 GMT"
-    },
-    {
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 15:04:20 +0000"
-    },
-    {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 26 Dec 2026 14:30:37 +0000"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -160,12 +172,6 @@
       "publishedAt": "Fri, 25 Dec 2026 00:22:28 GMT"
     },
     {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 24 Dec 2026 23:14:26 GMT"
-    },
-    {
       "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
       "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -182,12 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "source": "UN News",
       "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "source": "UN News",
-      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 11,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-26T23:43:44.080Z"
+      "checkedAt": "2026-12-27T05:55:49.286Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 15,
       "rawItems": 31,
       "error": "",
-      "checkedAt": "2026-12-26T23:43:44.080Z"
+      "checkedAt": "2026-12-27T05:55:49.286Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-26T23:43:44.080Z"
+      "checkedAt": "2026-12-27T05:55:49.286Z"
     }
   ]
 }
