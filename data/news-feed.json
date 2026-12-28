@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-28T11:45:32.333Z",
-  "checkedAt": "2026-12-28T11:45:32.333Z",
-  "lastLiveAt": "2026-12-28T11:45:32.333Z",
+  "generatedAt": "2026-12-28T22:37:02.083Z",
+  "checkedAt": "2026-12-28T22:37:02.083Z",
+  "lastLiveAt": "2026-12-28T22:37:02.083Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,28 +10,124 @@
   ],
   "items": [
     {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 21:59:32 +0000"
+    },
+    {
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 21:57:04 +0000"
+    },
+    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Mon, 28 Dec 2026 11:41:32 GMT"
+      "publishedAt": "Mon, 28 Dec 2026 20:28:25 GMT"
     },
     {
-      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 11:00:17 +0000"
+      "publishedAt": "Mon, 28 Dec 2026 20:28:00 +0000"
     },
     {
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 10:29:32 +0000"
+      "publishedAt": "Mon, 28 Dec 2026 20:02:11 +0000"
     },
     {
-      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 10:15:52 +0000"
+      "publishedAt": "Mon, 28 Dec 2026 19:57:42 +0000"
+    },
+    {
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 18:41:07 +0000"
+    },
+    {
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 18:40:56 +0000"
+    },
+    {
+      "title": "Damage and destruction at Cuban site after US strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 18:20:01 +0000"
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 18:15:48 +0000"
+    },
+    {
+      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 17:52:55 +0000"
+    },
+    {
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 17:12:17 +0000"
+    },
+    {
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 16:53:12 +0000"
+    },
+    {
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 16:39:37 +0000"
+    },
+    {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 16:35:06 +0000"
+    },
+    {
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 16:06:56 +0000"
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 14:47:15 GMT"
+    },
+    {
+      "title": "Why has the US launched an attack on Cuba?",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 14:19:07 GMT"
+    },
+    {
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 12:07:00 GMT"
+    },
+    {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "source": "UN News",
+      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000"
     },
     {
       "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
@@ -40,76 +136,10 @@
       "publishedAt": "Mon, 28 Dec 2026 09:35:35 GMT"
     },
     {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 09:06:26 +0000"
-    },
-    {
-      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 08:55:21 +0000"
-    },
-    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT"
-    },
-    {
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:51:47 +0000"
-    },
-    {
-      "title": "US strikes Cuba live: Trump announces Havana port attacks",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:15:58 +0000"
-    },
-    {
-      "title": "US launches strike against Cuba, Trump says",
-      "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:14:26 +0000"
-    },
-    {
-      "title": "Israeli air strike interrupts live report in eastern Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:12:14 +0000"
-    },
-    {
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:11:29 +0000"
-    },
-    {
-      "title": "Glimmer of hope for Manchester United amid fan protests",
-      "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 07:10:07 +0000"
-    },
-    {
-      "title": "2026 was the year of protest; 2027 can be the year of solutions",
-      "link": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 06:52:20 +0000"
-    },
-    {
-      "title": "Red rebellion: Fans protest as United climb off bottom of table",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 05:19:36 +0000"
-    },
-    {
-      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 03:55:21 +0000"
     },
     {
       "title": "Serbia's student-led movement declares victory in presidential election",
@@ -136,12 +166,6 @@
       "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 27 Dec 2026 16:40:24 GMT"
-    },
-    {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -164,30 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
       "source": "UN News",
       "publishedAt": "Fri, 25 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-      "source": "UN News",
-      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-      "source": "UN News",
-      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "source": "UN News",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "source": "UN News",
-      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 14,
+      "items": 15,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-28T11:45:32.333Z"
+      "checkedAt": "2026-12-28T22:37:02.083Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
+      "items": 12,
       "rawItems": 23,
       "error": "",
-      "checkedAt": "2026-12-28T11:45:32.333Z"
+      "checkedAt": "2026-12-28T22:37:02.083Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-28T11:45:32.333Z"
+      "checkedAt": "2026-12-28T22:37:02.083Z"
     }
   ]
 }
