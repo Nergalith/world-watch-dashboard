@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-27T22:56:13.666Z",
-  "checkedAt": "2026-12-27T22:56:13.666Z",
-  "lastLiveAt": "2026-12-27T22:56:13.666Z",
+  "generatedAt": "2026-12-28T02:53:54.897Z",
+  "checkedAt": "2026-12-28T02:53:54.897Z",
+  "lastLiveAt": "2026-12-28T02:53:54.897Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,13 +10,73 @@
   ],
   "items": [
     {
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 02:04:35 +0000"
+    },
+    {
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 01:52:16 +0000"
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 01:13:42 GMT"
+    },
+    {
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 00:37:14 +0000"
+    },
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 00:17:14 +0000"
+    },
+    {
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 00:09:28 +0000"
+    },
+    {
+      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 22:57:46 GMT"
+    },
+    {
+      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sun, 27 Dec 2026 22:41:07 +0000"
+    },
+    {
       "title": "Serbia's student-led movement declares victory in presidential election",
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 27 Dec 2026 21:08:48 GMT"
     },
     {
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
       "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Sun, 27 Dec 2026 20:50:19 +0000"
@@ -58,64 +118,10 @@
       "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 17:00:00 +0000"
-    },
-    {
       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 27 Dec 2026 16:40:24 GMT"
-    },
-    {
-      "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 16:36:01 +0000"
-    },
-    {
-      "title": "Gaza’s displaced children share their wishes for 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 16:31:03 +0000"
-    },
-    {
-      "title": "Russian attacks kill at least 13 across Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 16:30:35 +0000"
-    },
-    {
-      "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 16:17:30 +0000"
-    },
-    {
-      "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 15:23:16 +0000"
-    },
-    {
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 15:06:02 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 15:00:43 +0000"
-    },
-    {
-      "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 14:54:31 +0000"
     },
     {
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -148,22 +154,10 @@
       "publishedAt": "Sat, 26 Dec 2026 17:10:46 GMT"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT"
-    },
-    {
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT"
     },
     {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
@@ -188,6 +182,12 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
       "source": "UN News",
       "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+      "source": "UN News",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 15,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-27T22:56:13.666Z"
+      "checkedAt": "2026-12-28T02:53:54.897Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
+      "items": 11,
       "rawItems": 24,
       "error": "",
-      "checkedAt": "2026-12-27T22:56:13.666Z"
+      "checkedAt": "2026-12-28T02:53:54.897Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-27T22:56:13.666Z"
+      "checkedAt": "2026-12-28T02:53:54.897Z"
     }
   ]
 }
