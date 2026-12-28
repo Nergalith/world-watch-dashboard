@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-28T02:53:54.897Z",
-  "checkedAt": "2026-12-28T02:53:54.897Z",
-  "lastLiveAt": "2026-12-28T02:53:54.897Z",
+  "generatedAt": "2026-12-28T11:45:32.333Z",
+  "checkedAt": "2026-12-28T11:45:32.333Z",
+  "lastLiveAt": "2026-12-28T11:45:32.333Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,112 @@
   ],
   "items": [
     {
-      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 02:04:35 +0000"
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 11:41:32 GMT"
     },
     {
-      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-      "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 01:52:16 +0000"
+      "publishedAt": "Mon, 28 Dec 2026 11:00:17 +0000"
+    },
+    {
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 10:29:32 +0000"
+    },
+    {
+      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 10:15:52 +0000"
+    },
+    {
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 09:35:35 GMT"
+    },
+    {
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 09:06:26 +0000"
+    },
+    {
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 08:55:21 +0000"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 08:29:23 GMT"
+    },
+    {
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:51:47 +0000"
+    },
+    {
+      "title": "US strikes Cuba live: Trump announces Havana port attacks",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:15:58 +0000"
+    },
+    {
+      "title": "US launches strike against Cuba, Trump says",
+      "link": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:14:26 +0000"
+    },
+    {
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:12:14 +0000"
+    },
+    {
+      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:11:29 +0000"
+    },
+    {
+      "title": "Glimmer of hope for Manchester United amid fan protests",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 07:10:07 +0000"
+    },
+    {
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "link": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 06:52:20 +0000"
+    },
+    {
+      "title": "Red rebellion: Fans protest as United climb off bottom of table",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 05:19:36 +0000"
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Mon, 28 Dec 2026 03:55:21 +0000"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT"
     },
     {
       "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
@@ -28,88 +124,10 @@
       "publishedAt": "Mon, 28 Dec 2026 01:13:42 GMT"
     },
     {
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 00:37:14 +0000"
-    },
-    {
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 00:17:14 +0000"
-    },
-    {
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 00:09:28 +0000"
-    },
-    {
-      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Mon, 28 Dec 2026 00:00:00 +0000"
-    },
-    {
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 27 Dec 2026 22:57:46 GMT"
-    },
-    {
-      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 22:41:07 +0000"
-    },
-    {
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sun, 27 Dec 2026 21:08:48 GMT"
-    },
-    {
-      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 20:50:19 +0000"
-    },
-    {
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 20:37:26 +0000"
-    },
-    {
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 19:27:35 +0000"
-    },
-    {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 19:20:39 +0000"
-    },
-    {
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 18:04:36 +0000"
-    },
-    {
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sun, 27 Dec 2026 18:01:45 +0000"
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -140,24 +158,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sun, 27 Dec 2026 08:33:11 GMT"
-    },
-    {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 17:10:46 GMT"
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT"
     },
     {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-28T02:53:54.897Z"
+      "checkedAt": "2026-12-28T11:45:32.333Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 11,
-      "rawItems": 24,
+      "items": 10,
+      "rawItems": 23,
       "error": "",
-      "checkedAt": "2026-12-28T02:53:54.897Z"
+      "checkedAt": "2026-12-28T11:45:32.333Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-28T02:53:54.897Z"
+      "checkedAt": "2026-12-28T11:45:32.333Z"
     }
   ]
 }
