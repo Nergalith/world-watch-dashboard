@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-30T01:57:41.297Z",
-  "checkedAt": "2026-12-30T01:57:41.297Z",
-  "lastLiveAt": "2026-12-30T01:57:41.297Z",
+  "generatedAt": "2026-12-30T09:27:31.575Z",
+  "checkedAt": "2026-12-30T09:27:31.575Z",
+  "lastLiveAt": "2026-12-30T09:27:31.575Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,58 +10,70 @@
   ],
   "items": [
     {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 09:16:55 +0000"
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 09:10:03 +0000"
+    },
+    {
+      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 08:56:02 +0000"
+    },
+    {
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 08:07:37 +0000"
+    },
+    {
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 08:06:36 +0000"
+    },
+    {
+      "title": "Israel considers 427 new settlement homes in occupied West Bank",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 07:59:31 +0000"
+    },
+    {
+      "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+      "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 07:24:08 +0000"
+    },
+    {
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 01:21:28 GMT"
+      "publishedAt": "Wed, 30 Dec 2026 06:10:02 GMT"
     },
     {
-      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-      "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "link": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 00:45:12 +0000"
+      "publishedAt": "Wed, 30 Dec 2026 06:05:55 +0000"
     },
     {
-      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 00:01:08 +0000"
+      "publishedAt": "Wed, 30 Dec 2026 05:46:39 +0000"
     },
     {
-      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+      "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 23:44:52 +0000"
-    },
-    {
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 23:42:03 +0000"
-    },
-    {
-      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 23:24:49 +0000"
-    },
-    {
-      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 23:12:08 +0000"
-    },
-    {
-      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 21:44:57 +0000"
+      "publishedAt": "Wed, 30 Dec 2026 04:59:25 +0000"
     },
     {
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -70,52 +82,16 @@
       "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
-      "title": "Why has Trump attacked Cuba now?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 20:42:46 +0000"
-    },
-    {
-      "title": "MSF suspends South Sudan clinics after staff attacks",
-      "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 20:01:23 +0000"
-    },
-    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 29 Dec 2026 19:26:38 GMT"
     },
     {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 19:15:05 +0000"
-    },
-    {
-      "title": "Israel joining UNICEF board despite killing over 20,000 children",
-      "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 19:13:28 +0000"
-    },
-    {
-      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 18:52:52 +0000"
-    },
-    {
       "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 29 Dec 2026 16:44:33 GMT"
-    },
-    {
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 15:02:48 GMT"
     },
     {
       "title": "US strike on Havana in maps and images",
@@ -160,12 +136,6 @@
       "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT"
     },
     {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 01:01:47 GMT"
-    },
-    {
       "title": "How we got here: 7 moments that explain US-Cuba relations",
       "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -188,6 +158,36 @@
       "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT"
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 01:13:42 GMT"
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sun, 27 Dec 2026 17:51:10 GMT"
+    },
+    {
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+      "source": "UN News",
+      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "source": "UN News",
+      "publishedAt": "Fri, 25 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "source": "UN News",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 10,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-30T01:57:41.297Z"
+      "checkedAt": "2026-12-30T09:27:31.575Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 14,
-      "rawItems": 28,
+      "items": 12,
+      "rawItems": 31,
       "error": "",
-      "checkedAt": "2026-12-30T01:57:41.297Z"
+      "checkedAt": "2026-12-30T09:27:31.575Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-30T01:57:41.297Z"
+      "checkedAt": "2026-12-30T09:27:31.575Z"
     }
   ]
 }
