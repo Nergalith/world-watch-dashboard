@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-30T17:43:28.618Z",
-  "checkedAt": "2026-12-30T17:43:28.618Z",
-  "lastLiveAt": "2026-12-30T17:43:28.618Z",
+  "generatedAt": "2026-12-30T23:42:35.632Z",
+  "checkedAt": "2026-12-30T23:42:35.632Z",
+  "lastLiveAt": "2026-12-30T23:42:35.632Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,10 +10,112 @@
   ],
   "items": [
     {
-      "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 23:29:19 +0000"
+    },
+    {
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 22:42:02 +0000"
+    },
+    {
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 21:48:32 +0000"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 30 Dec 2026 21:03:27 GMT"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 21:02:50 +0000"
+    },
+    {
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 21:00:10 +0000"
+    },
+    {
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 20:55:39 +0000"
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 20:41:40 +0000"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 20:40:36 +0000"
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 20:26:15 +0000"
+    },
+    {
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 19:59:29 +0000"
+    },
+    {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 30 Dec 2026 19:59:03 GMT"
+    },
+    {
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 19:32:35 +0000"
+    },
+    {
+      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 19:21:54 +0000"
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 30 Dec 2026 19:17:46 GMT"
+    },
+    {
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 19:08:05 +0000"
+    },
+    {
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 17:35:51 GMT"
+      "publishedAt": "Wed, 30 Dec 2026 18:49:24 GMT"
+    },
+    {
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 30 Dec 2026 18:09:22 GMT"
     },
     {
       "title": "Record crises, eroding rules: Is the world becoming more unstable?",
@@ -34,12 +136,6 @@
       "publishedAt": "Wed, 30 Dec 2026 16:51:37 +0000"
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 16:25:19 GMT"
-    },
-    {
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
@@ -58,70 +154,16 @@
       "publishedAt": "Wed, 30 Dec 2026 15:31:35 +0000"
     },
     {
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 15:25:56 +0000"
-    },
-    {
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 15:00:00 +0000"
-    },
-    {
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 14:05:55 +0000"
-    },
-    {
-      "title": "Which countries support US aggression towards Cuba, and why?",
-      "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 14:02:56 +0000"
-    },
-    {
-      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 13:56:46 +0000"
-    },
-    {
-      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-      "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 13:51:50 +0000"
-    },
-    {
       "title": "New Dune film to be released in China despite cancellation of premiere",
       "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 30 Dec 2026 12:51:21 GMT"
     },
     {
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 12:23:20 +0000"
-    },
-    {
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 12:01:59 GMT"
-    },
-    {
       "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
       "source": "UN News",
       "publishedAt": "Wed, 30 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Giant hailstones pelt Argentina during severe storm",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Wed, 30 Dec 2026 11:59:18 +0000"
     },
     {
       "title": "What reasons are US leaders giving for Cuba strikes?",
@@ -136,18 +178,6 @@
       "publishedAt": "Wed, 30 Dec 2026 06:10:02 GMT"
     },
     {
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 16:44:33 GMT"
-    },
-    {
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 13:34:52 GMT"
-    },
-    {
       "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
       "source": "UN News",
@@ -158,36 +188,6 @@
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
       "source": "UN News",
       "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: US attack on Cuba",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "source": "UN News",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Haitians want ‘future with hope’: UN deputy chief",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-      "source": "UN News",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 01:41:10 GMT"
-    },
-    {
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "source": "UN News",
-      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "source": "UN News",
-      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 18,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-30T17:43:28.618Z"
+      "checkedAt": "2026-12-30T23:42:35.632Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 10,
-      "rawItems": 32,
+      "items": 9,
+      "rawItems": 27,
       "error": "",
-      "checkedAt": "2026-12-30T17:43:28.618Z"
+      "checkedAt": "2026-12-30T23:42:35.632Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-30T17:43:28.618Z"
+      "checkedAt": "2026-12-30T23:42:35.632Z"
     }
   ]
 }
