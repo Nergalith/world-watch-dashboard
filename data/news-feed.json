@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-29T21:16:36.560Z",
-  "checkedAt": "2026-12-29T21:16:36.560Z",
-  "lastLiveAt": "2026-12-29T21:16:36.560Z",
+  "generatedAt": "2026-12-30T01:57:41.297Z",
+  "checkedAt": "2026-12-30T01:57:41.297Z",
+  "lastLiveAt": "2026-12-30T01:57:41.297Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,70 @@
   ],
   "items": [
     {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Wed, 30 Dec 2026 01:21:28 GMT"
+    },
+    {
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 00:45:12 +0000"
+    },
+    {
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 00:01:08 +0000"
+    },
+    {
+      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Wed, 30 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 29 Dec 2026 23:44:52 +0000"
+    },
+    {
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 29 Dec 2026 23:42:03 +0000"
+    },
+    {
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 29 Dec 2026 23:24:49 +0000"
+    },
+    {
+      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 29 Dec 2026 23:12:08 +0000"
+    },
+    {
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Tue, 29 Dec 2026 21:44:57 +0000"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Tue, 29 Dec 2026 21:34:32 GMT"
+    },
+    {
       "title": "Why has Trump attacked Cuba now?",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "Tue, 29 Dec 2026 20:42:46 +0000"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Tue, 29 Dec 2026 20:40:58 GMT"
     },
     {
       "title": "MSF suspends South Sudan clinics after staff attacks",
@@ -52,88 +106,16 @@
       "publishedAt": "Tue, 29 Dec 2026 18:52:52 +0000"
     },
     {
-      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
-      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 18:43:30 +0000"
-    },
-    {
-      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 18:01:22 +0000"
-    },
-    {
-      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 17:43:02 +0000"
-    },
-    {
-      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 17:04:51 +0000"
-    },
-    {
-      "title": "Russian attack on Ukraine kills three people",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 16:44:59 +0000"
-    },
-    {
       "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 29 Dec 2026 16:44:33 GMT"
     },
     {
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 16:39:01 +0000"
-    },
-    {
-      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 16:15:34 +0000"
-    },
-    {
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 15:53:32 +0000"
-    },
-    {
-      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 15:50:54 +0000"
-    },
-    {
-      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 15:32:13 +0000"
-    },
-    {
-      "title": "Protests erupt across US against attack on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 15:07:20 +0000"
-    },
-    {
       "title": "How the rivalry between the US and Cuba began",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Tue, 29 Dec 2026 15:02:48 GMT"
-    },
-    {
-      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Tue, 29 Dec 2026 14:41:51 +0000"
     },
     {
       "title": "US strike on Havana in maps and images",
@@ -188,6 +170,24 @@
       "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Mon, 28 Dec 2026 19:52:02 GMT"
+    },
+    {
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "source": "UN News",
+      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "source": "UN News",
+      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,10 +195,10 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 17,
+      "items": 13,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-29T21:16:36.560Z"
+      "checkedAt": "2026-12-30T01:57:41.297Z"
     },
     {
       "name": "BBC",
@@ -207,7 +207,7 @@
       "items": 14,
       "rawItems": 28,
       "error": "",
-      "checkedAt": "2026-12-29T21:16:36.560Z"
+      "checkedAt": "2026-12-30T01:57:41.297Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 29,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-29T21:16:36.560Z"
+      "checkedAt": "2026-12-30T01:57:41.297Z"
     }
   ]
 }
