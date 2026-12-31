@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2026-12-31T15:23:14.621Z",
-  "checkedAt": "2026-12-31T15:23:14.621Z",
-  "lastLiveAt": "2026-12-31T15:23:14.621Z",
+  "generatedAt": "2026-12-31T21:54:37.724Z",
+  "checkedAt": "2026-12-31T21:54:37.724Z",
+  "lastLiveAt": "2026-12-31T21:54:37.724Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,34 +10,112 @@
   ],
   "items": [
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 21:17:56 +0000"
+    },
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 20:46:16 +0000"
+    },
+    {
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 20:34:16 +0000"
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 14:55:56 GMT"
+      "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT"
+    },
+    {
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 19:24:50 +0000"
+    },
+    {
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 19:18:22 +0000"
     },
     {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 14:48:18 GMT"
+      "publishedAt": "Thu, 31 Dec 2026 18:59:27 GMT"
     },
     {
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 13:48:53 +0000"
+      "publishedAt": "Thu, 31 Dec 2026 18:20:35 +0000"
     },
     {
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 13:42:20 +0000"
+      "publishedAt": "Thu, 31 Dec 2026 18:16:35 +0000"
     },
     {
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 12:59:41 +0000"
+      "publishedAt": "Thu, 31 Dec 2026 18:13:52 +0000"
+    },
+    {
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 17:06:28 +0000"
+    },
+    {
+      "title": "What’s next for the global economy in 2027?",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 16:33:09 +0000"
+    },
+    {
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 16:12:15 +0000"
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 16:05:31 +0000"
+    },
+    {
+      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 16:03:24 +0000"
+    },
+    {
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 15:49:08 +0000"
+    },
+    {
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Thu, 31 Dec 2026 15:44:30 +0000"
     },
     {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -46,70 +124,10 @@
       "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-      "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 12:29:02 +0000"
-    },
-    {
-      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 12:12:55 +0000"
-    },
-    {
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 11:29:04 +0000"
-    },
-    {
-      "title": "What happened to the year of peacemaking?",
-      "link": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 11:01:45 +0000"
-    },
-    {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 31 Dec 2026 10:52:37 GMT"
-    },
-    {
-      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 10:37:01 +0000"
-    },
-    {
-      "title": "What’s next for the global economy in 2027?",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 09:56:11 +0000"
-    },
-    {
-      "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 09:51:41 +0000"
-    },
-    {
-      "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 09:50:37 +0000"
-    },
-    {
-      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 08:39:21 +0000"
-    },
-    {
-      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-      "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 08:36:54 +0000"
     },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -170,24 +188,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 30 Dec 2026 06:10:02 GMT"
-    },
-    {
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "source": "UN News",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-      "source": "UN News",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Security Council LIVE: US attack on Cuba",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-      "source": "UN News",
-      "publishedAt": "Tue, 29 Dec 2026 12:00:00 +0000"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 16,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2026-12-31T15:23:14.621Z"
+      "checkedAt": "2026-12-31T21:54:37.724Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
       "items": 13,
-      "rawItems": 33,
+      "rawItems": 35,
       "error": "",
-      "checkedAt": "2026-12-31T15:23:14.621Z"
+      "checkedAt": "2026-12-31T21:54:37.724Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2026-12-31T15:23:14.621Z"
+      "checkedAt": "2026-12-31T21:54:37.724Z"
     }
   ]
 }
