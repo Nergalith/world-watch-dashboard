@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2027-01-01T02:48:58.685Z",
-  "checkedAt": "2027-01-01T02:48:58.685Z",
-  "lastLiveAt": "2027-01-01T02:48:58.685Z",
+  "generatedAt": "2027-01-01T11:18:22.809Z",
+  "checkedAt": "2027-01-01T11:18:22.809Z",
+  "lastLiveAt": "2027-01-01T11:18:22.809Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,16 +10,118 @@
   ],
   "items": [
     {
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 01 Jan 2027 11:03:29 GMT"
+    },
+    {
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 10:43:59 +0000"
+    },
+    {
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 10:37:01 +0000"
+    },
+    {
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 10:31:00 +0000"
+    },
+    {
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 08:36:29 +0000"
+    },
+    {
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 08:12:45 +0000"
+    },
+    {
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 08:07:19 +0000"
+    },
+    {
+      "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 07:10:41 +0000"
+    },
+    {
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 07:10:27 +0000"
+    },
+    {
+      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 07:06:38 +0000"
+    },
+    {
+      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 06:48:22 +0000"
+    },
+    {
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 01 Jan 2027 06:13:43 GMT"
+    },
+    {
+      "title": "Putin hails war effort as Russians wish for peace",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 06:01:15 +0000"
+    },
+    {
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 05:54:42 +0000"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Fri, 01 Jan 2027 02:52:11 GMT"
+    },
+    {
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 02:47:11 +0000"
+    },
+    {
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Fri, 01 Jan 2027 02:45:44 +0000"
+    },
+    {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 01 Jan 2027 02:43:08 GMT"
-    },
-    {
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 02:18:25 +0000"
     },
     {
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -28,100 +130,16 @@
       "publishedAt": "Fri, 01 Jan 2027 01:08:55 GMT"
     },
     {
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 01:05:39 +0000"
-    },
-    {
-      "title": "Betting on the Cuba strike: What we know",
-      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 00:58:06 +0000"
-    },
-    {
       "title": "South Africans turn to drones to help tackle sky-high crime rate",
       "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 01 Jan 2027 00:38:44 GMT"
     },
     {
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 00:32:37 +0000"
-    },
-    {
-      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 00:16:17 +0000"
-    },
-    {
-      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 +0000"
-    },
-    {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 23:47:25 +0000"
-    },
-    {
-      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 23:45:46 +0000"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 21:46:27 GMT"
-    },
-    {
-      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 21:17:56 +0000"
-    },
-    {
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 20:46:16 +0000"
-    },
-    {
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 20:34:16 +0000"
-    },
-    {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 19:24:50 +0000"
-    },
-    {
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 31 Dec 2026 19:18:22 +0000"
     },
     {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -170,24 +188,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Wed, 30 Dec 2026 16:12:12 GMT"
-    },
-    {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 12:51:21 GMT"
-    },
-    {
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-      "source": "UN News",
-      "publishedAt": "Wed, 30 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Wed, 30 Dec 2026 06:10:02 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 13,
+      "items": 14,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2027-01-01T02:48:58.685Z"
+      "checkedAt": "2027-01-01T11:18:22.809Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 17,
       "rawItems": 37,
       "error": "",
-      "checkedAt": "2027-01-01T02:48:58.685Z"
+      "checkedAt": "2027-01-01T11:18:22.809Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2027-01-01T02:48:58.685Z"
+      "checkedAt": "2027-01-01T11:18:22.809Z"
     }
   ]
 }
