@@ -1,8 +1,8 @@
 {
   "mode": "live",
-  "generatedAt": "2027-01-02T07:51:08.481Z",
-  "checkedAt": "2027-01-02T07:51:08.481Z",
-  "lastLiveAt": "2027-01-02T07:51:08.481Z",
+  "generatedAt": "2027-01-02T15:26:19.063Z",
+  "checkedAt": "2027-01-02T15:26:19.063Z",
+  "lastLiveAt": "2027-01-02T15:26:19.063Z",
   "sources": [
     "Al Jazeera",
     "BBC",
@@ -10,64 +10,154 @@
   ],
   "items": [
     {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 02 Jan 2027 15:20:32 GMT"
+    },
+    {
+      "title": "Falling Iranian missile debris kills several across the Middle East",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 15:08:54 +0000"
+    },
+    {
+      "title": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:48:19 +0000"
+    },
+    {
+      "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:48:11 +0000"
+    },
+    {
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:43:40 +0000"
+    },
+    {
+      "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:35:18 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:29:26 +0000"
+    },
+    {
+      "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:25:09 +0000"
+    },
+    {
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 14:25:03 +0000"
+    },
+    {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 02 Jan 2027 07:48:16 GMT"
+      "publishedAt": "Sat, 02 Jan 2027 14:05:09 GMT"
     },
     {
-      "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-      "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 07:00:26 +0000"
+      "publishedAt": "Sat, 02 Jan 2027 14:01:19 +0000"
     },
     {
-      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 07:00:06 +0000"
-    },
-    {
-      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
-      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
-      "publishedAt": "Sat, 02 Jan 2027 06:53:12 GMT"
+      "publishedAt": "Sat, 02 Jan 2027 13:33:15 GMT"
     },
     {
-      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 13:24:32 +0000"
+    },
+    {
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 13:10:36 +0000"
+    },
+    {
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 12:36:43 +0000"
+    },
+    {
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 12:08:01 +0000"
+    },
+    {
+      "title": "Iran’s top security official vows retaliation",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 11:38:43 +0000"
+    },
+    {
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 11:19:59 +0000"
+    },
+    {
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "publishedAt": "Sat, 02 Jan 2027 11:15:04 GMT"
+    },
+    {
+      "title": "America’s military supremacy is exposing the limits of its power",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 11:02:26 +0000"
+    },
+    {
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 10:43:57 +0000"
+    },
+    {
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 10:00:45 +0000"
+    },
+    {
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 09:48:13 +0000"
+    },
+    {
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "Sat, 02 Jan 2027 09:43:48 +0000"
+    },
+    {
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
       "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Sat, 02 Jan 2027 06:01:22 GMT"
-    },
-    {
-      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 06:01:19 +0000"
-    },
-    {
-      "title": "Why did Trump attack Iran now?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 05:47:36 +0000"
-    },
-    {
-      "title": "US and Israel attack Iran again: What we know so far",
-      "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 04:35:53 +0000"
-    },
-    {
-      "title": "Eyewitness captures moment US-Israel strike hits Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 04:03:12 +0000"
-    },
-    {
-      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-      "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 03:52:07 +0000"
     },
     {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
@@ -82,67 +172,13 @@
       "publishedAt": "Sat, 02 Jan 2027 02:33:52 GMT"
     },
     {
-      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 02:06:00 +0000"
-    },
-    {
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 01:30:16 +0000"
-    },
-    {
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 01:29:08 +0000"
-    },
-    {
-      "title": "California hit by flash floods on New Year’s Day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 01:07:09 +0000"
-    },
-    {
-      "title": "Explosions reported in Tel Aviv and Jerusalem",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 00:24:43 +0000"
-    },
-    {
-      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Sat, 02 Jan 2027 00:00:00 +0000"
-    },
-    {
-      "title": "Trump says US and Israel have resumed strikes on Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 23:42:40 +0000"
-    },
-    {
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 23:37:25 +0000"
-    },
-    {
-      "title": "Iran fires missiles in response to new joint US-Israeli attack",
-      "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "Fri, 01 Jan 2027 23:14:56 +0000"
-    },
-    {
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 01 Jan 2027 22:20:53 GMT"
     },
     {
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
       "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 01 Jan 2027 18:18:02 GMT"
@@ -152,42 +188,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "publishedAt": "Fri, 01 Jan 2027 17:12:38 GMT"
-    },
-    {
-      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 01 Jan 2027 14:39:55 GMT"
-    },
-    {
-      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 01 Jan 2027 12:16:53 GMT"
-    },
-    {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 01 Jan 2027 01:08:55 GMT"
-    },
-    {
-      "title": "South Africans turn to drones to help tackle sky-high crime rate",
-      "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Fri, 01 Jan 2027 00:38:44 GMT"
-    },
-    {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "publishedAt": "Thu, 31 Dec 2026 12:33:17 GMT"
     }
   ],
   "sourceStatus": [
@@ -195,19 +195,19 @@
       "name": "Al Jazeera",
       "kind": "news",
       "status": "up",
-      "items": 16,
+      "items": 20,
       "rawItems": 25,
       "error": "",
-      "checkedAt": "2027-01-02T07:51:08.481Z"
+      "checkedAt": "2027-01-02T15:26:19.063Z"
     },
     {
       "name": "BBC",
       "kind": "news",
       "status": "up",
-      "items": 21,
-      "rawItems": 41,
+      "items": 20,
+      "rawItems": 42,
       "error": "",
-      "checkedAt": "2027-01-02T07:51:08.481Z"
+      "checkedAt": "2027-01-02T15:26:19.063Z"
     },
     {
       "name": "UN News",
@@ -216,7 +216,7 @@
       "items": 28,
       "rawItems": 30,
       "error": "",
-      "checkedAt": "2027-01-02T07:51:08.481Z"
+      "checkedAt": "2027-01-02T15:26:19.063Z"
     }
   ]
 }
